@@ -32099,13 +32099,13 @@
         },
         {
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json",
-          "raw_entries": 114,
-          "normalized_entries": 114,
+          "raw_entries": 113,
+          "normalized_entries": 113,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 114,
-            "output_entries": 114,
+            "input_entries": 113,
+            "output_entries": 113,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32115,8 +32115,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 9924,
-        "output_entries": 9924,
+        "input_entries": 9923,
+        "output_entries": 9923,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32124,13 +32124,13 @@
         "cidr_collapsed": 0
       },
       "output_entries_by_field": {
-        "domain": 655,
+        "domain": 654,
         "domain_regex": 10,
         "domain_suffix": 8710
       },
       "provenance": {
-        "tracked_normalized_entries": 9924,
-        "published_entries": 9924,
+        "tracked_normalized_entries": 9923,
+        "published_entries": 9923,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
@@ -32141,7 +32141,7 @@
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
-          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 114
+          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 113
         },
         "source_pair_overlaps": [
           {
@@ -32235,8 +32235,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 9904,
-        "output_entries": 9375,
+        "input_entries": 9903,
+        "output_entries": 9374,
         "removed_entries": 529,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 75,
@@ -33913,9 +33913,6 @@
           "tr.abiir.top": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
-          "tr.abir.ga": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
           "tr.burnabyhighstar.com": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -33923,6 +33920,9 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tr.nyacat.pw": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
+          "tr3.ysagin.top": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tr4ck3r.duckdns.org": [
@@ -34058,9 +34058,6 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.t-rb.org": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "tracker.theoks.net": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.torrent.eu.org": [

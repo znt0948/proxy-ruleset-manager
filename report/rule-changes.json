@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-11-27T21:45:35Z",
-  "base_commit": "92264a33e9a78c2a9a62f38ae81d565a90b1b3d3",
-  "summary": "direct@light +4/-3",
+  "generated_at": "2026-11-28T20:36:24Z",
+  "base_commit": "44db603cae6a30881917a163a6971bc5a66797d5",
+  "summary": "direct@light +1/-2",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -359,31 +359,13 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 4,
-      "removed_count": 3,
+      "added_count": 1,
+      "removed_count": 2,
       "fields": {
         "domain": {
           "added": [
             {
-              "value": "hidden.torrentonline.cc",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "opentracker2.lain.moscow",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "su-data.com",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tr.abir.ga",
+              "value": "tr3.ysagin.top",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
@@ -391,26 +373,20 @@
           ],
           "removed": [
             {
-              "value": "lattice.peerrelay.workers.dev",
+              "value": "tr.abir.ga",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "tr3.ysagin.top",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.bluefrog.pw",
+              "value": "tracker.theoks.net",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "added_count": 4,
-          "removed_count": 3,
+          "added_count": 1,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },
