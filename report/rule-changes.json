@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T20:36:24Z",
-  "base_commit": "44db603cae6a30881917a163a6971bc5a66797d5",
-  "summary": "direct@light +1/-2",
+  "generated_at": "2026-11-29T20:53:43Z",
+  "base_commit": "490f0995fd54aef77053d1b356738e0a44ea11ef",
+  "summary": "no changes",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -358,35 +358,15 @@
     },
     {
       "ruleset": "geosite-category-direct@light",
-      "status": "changed",
-      "added_count": 1,
-      "removed_count": 2,
+      "status": "unchanged",
+      "added_count": 0,
+      "removed_count": 0,
       "fields": {
         "domain": {
-          "added": [
-            {
-              "value": "tr3.ysagin.top",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "tr.abir.ga",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.theoks.net",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "added_count": 1,
-          "removed_count": 2,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
