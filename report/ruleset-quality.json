@@ -9,8 +9,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
-          "raw_entries": 1380,
-          "normalized_entries": 1235
+          "raw_entries": 1381,
+          "normalized_entries": 1236
         },
         {
           "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
@@ -21,16 +21,16 @@
       "merge_deduplication": {},
       "output_entries_by_field": {
         "domain_regex": 129,
-        "domain_suffix": 1937
+        "domain_suffix": 1938
       },
       "provenance": {
-        "tracked_normalized_entries": 2082,
-        "published_entries": 2066,
+        "tracked_normalized_entries": 2083,
+        "published_entries": 2067,
         "published_entries_with_multiple_exact_sources": 74,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 74,
         "source_output_contribution": {
-          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1228,
+          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1229,
           "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt": 912
         },
         "source_pair_overlaps": [
@@ -446,8 +446,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 2066,
-        "output_entries": 2066,
+        "input_entries": 2067,
+        "output_entries": 2067,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -4124,6 +4124,9 @@
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "mobiletelemetry.ebay.com": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+          ],
+          "model-api.learnings.ai": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "mon-sg.capcutapi.com": [
@@ -31987,13 +31990,13 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "raw_entries": 9659,
-          "normalized_entries": 9659,
+          "raw_entries": 9682,
+          "normalized_entries": 9682,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 9659,
-            "output_entries": 9659,
+            "input_entries": 9682,
+            "output_entries": 9682,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32051,13 +32054,13 @@
         },
         {
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json",
-          "raw_entries": 116,
-          "normalized_entries": 116,
+          "raw_entries": 119,
+          "normalized_entries": 119,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 116,
-            "output_entries": 116,
+            "input_entries": 119,
+            "output_entries": 119,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32067,8 +32070,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10022,
-        "output_entries": 10022,
+        "input_entries": 10048,
+        "output_entries": 10048,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32076,24 +32079,24 @@
         "cidr_collapsed": 0
       },
       "output_entries_by_field": {
-        "domain": 657,
+        "domain": 660,
         "domain_regex": 10,
-        "domain_suffix": 8805
+        "domain_suffix": 8828
       },
       "provenance": {
-        "tracked_normalized_entries": 10022,
-        "published_entries": 10022,
+        "tracked_normalized_entries": 10048,
+        "published_entries": 10048,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
         "source_output_contribution": {
           "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 50,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs": 133,
-          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9659,
+          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9682,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
-          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 116
+          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 119
         },
         "source_pair_overlaps": [
           {
@@ -32187,8 +32190,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10002,
-        "output_entries": 9472,
+        "input_entries": 10028,
+        "output_entries": 9498,
         "removed_entries": 530,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 76,
@@ -33871,6 +33874,12 @@
           "tr.abiir.top": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
+          "tr.abir.ga": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
+          "tr.burnabyhighstar.com": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
           "tr.highstar.shop": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -33949,6 +33958,9 @@
           "tracker.flatuslifir.is": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
+          "tracker.fnix.net": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
           "tracker.foreverpirates.co": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -33962,9 +33974,6 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.ixuexi.click": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "tracker.jdx3.org": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.k.vu": [
@@ -34022,6 +34031,9 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.t-rb.org": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
+          "tracker.theoks.net": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.torrent.eu.org": [
@@ -35896,6 +35908,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs"
           ],
           "962.net": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "96225.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "97.100.in-addr.arpa": [
@@ -43155,6 +43170,12 @@
           "cybtc.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "cyctapp.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "cyctapp.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "cydiabc.top": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -44137,6 +44158,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "dongguantoday.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "dongguantong.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "dongjiao.cc": [
@@ -45774,6 +45798,9 @@
           "fm365.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "fmetro.net": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "fn-mart.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -46231,6 +46258,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "fzfinancing.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "fzmtr.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "fzwqq.com": [
@@ -47228,6 +47258,12 @@
           "gzwanju.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "gzyct.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "gzyctyxgs.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "gzyowin.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -47805,6 +47841,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "hm.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "hmhpay.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "hmma.baidu.com": [
@@ -48528,6 +48567,21 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "hzman.net": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "hzmetro.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "hzmetro.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "hzmetro.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "hzmetro.net": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "i-amtr.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "i-bestmind.com": [
@@ -54136,7 +54190,13 @@
           "mtj.baidu.com": [
             "unknown"
           ],
+          "mtr.bj.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "mtrace.qq.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "mtrsz.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "mtt.org": [
@@ -57816,6 +57876,9 @@
           "shanghaidisneyresort.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "shanghaipass.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "shanghairc.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -59101,6 +59164,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "szlcsc.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "szlhtram.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "szmc.net": [
@@ -63759,9 +63825,6 @@
           "xiguavideo.net": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
-          "xihuan": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
           "xilu.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -63924,6 +63987,18 @@
           "xmcimg.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "xmecard.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "xmgdjt.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "xmgdjt.net": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "xmgdjt.net.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "xmhouse.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -63937,6 +64012,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "xn--9krt00a": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "xn--ces58mzziik1c.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "xn--czrs0t4phtr3a.cn": [
@@ -64175,6 +64253,9 @@
           ],
           "yang-1989.eu.org": [
             "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
+          "yangct.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "yangkeduo.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -69520,6 +69601,9 @@
             "unknown"
           ],
           "962.net": [
+            "unknown"
+          ],
+          "96225.com": [
             "unknown"
           ],
           "97.100.in-addr.arpa": [
@@ -76998,6 +77082,12 @@
           "cybtc.com": [
             "unknown"
           ],
+          "cyctapp.cn": [
+            "unknown"
+          ],
+          "cyctapp.com": [
+            "unknown"
+          ],
           "cydiabc.top": [
             "unknown"
           ],
@@ -77986,6 +78076,9 @@
             "unknown"
           ],
           "dongguantoday.com": [
+            "unknown"
+          ],
+          "dongguantong.com.cn": [
             "unknown"
           ],
           "dongjiao.cc": [
@@ -79677,6 +79770,9 @@
           "fm365.com": [
             "unknown"
           ],
+          "fmetro.net": [
+            "unknown"
+          ],
           "fn-mart.com": [
             "unknown"
           ],
@@ -80134,6 +80230,9 @@
             "unknown"
           ],
           "fzfinancing.com": [
+            "unknown"
+          ],
+          "fzmtr.com": [
             "unknown"
           ],
           "fzwqq.com": [
@@ -81126,6 +81225,12 @@
           "gzwanju.com": [
             "unknown"
           ],
+          "gzyct.com": [
+            "unknown"
+          ],
+          "gzyctyxgs.cn": [
+            "unknown"
+          ],
           "gzyowin.com": [
             "unknown"
           ],
@@ -81712,6 +81817,9 @@
             "unknown"
           ],
           "hm.com.cn": [
+            "unknown"
+          ],
+          "hmhpay.com": [
             "unknown"
           ],
           "hmma.baidu.com": [
@@ -82441,6 +82549,21 @@
             "unknown"
           ],
           "hzman.net": [
+            "unknown"
+          ],
+          "hzmetro.cn": [
+            "unknown"
+          ],
+          "hzmetro.com": [
+            "unknown"
+          ],
+          "hzmetro.com.cn": [
+            "unknown"
+          ],
+          "hzmetro.net": [
+            "unknown"
+          ],
+          "i-amtr.com": [
             "unknown"
           ],
           "i-bestmind.com": [
@@ -87900,6 +88023,9 @@
           "modaiyun.com": [
             "unknown"
           ],
+          "model-api.learnings.ai": [
+            "unknown"
+          ],
           "modelarts-infer.cn": [
             "unknown"
           ],
@@ -88227,7 +88353,13 @@
           "mtj.baidu.com": [
             "unknown"
           ],
+          "mtr.bj.cn": [
+            "unknown"
+          ],
           "mtrace.qq.com": [
+            "unknown"
+          ],
+          "mtrsz.com.cn": [
             "unknown"
           ],
           "mtt.org": [
@@ -91962,6 +92094,9 @@
           "shanghaidisneyresort.com": [
             "unknown"
           ],
+          "shanghaipass.com.cn": [
+            "unknown"
+          ],
           "shanghairc.com": [
             "unknown"
           ],
@@ -93253,6 +93388,9 @@
             "unknown"
           ],
           "szlcsc.com": [
+            "unknown"
+          ],
+          "szlhtram.com": [
             "unknown"
           ],
           "szmc.net": [
@@ -97986,9 +98124,6 @@
           "xiguavideo.net": [
             "unknown"
           ],
-          "xihuan": [
-            "unknown"
-          ],
           "xilu.com": [
             "unknown"
           ],
@@ -98151,6 +98286,18 @@
           "xmcimg.com": [
             "unknown"
           ],
+          "xmecard.com": [
+            "unknown"
+          ],
+          "xmgdjt.com.cn": [
+            "unknown"
+          ],
+          "xmgdjt.net": [
+            "unknown"
+          ],
+          "xmgdjt.net.cn": [
+            "unknown"
+          ],
           "xmhouse.com": [
             "unknown"
           ],
@@ -98164,6 +98311,9 @@
             "unknown"
           ],
           "xn--9krt00a": [
+            "unknown"
+          ],
+          "xn--ces58mzziik1c.com": [
             "unknown"
           ],
           "xn--czrs0t4phtr3a.cn": [
@@ -98401,6 +98551,9 @@
             "unknown"
           ],
           "yang-1989.eu.org": [
+            "unknown"
+          ],
+          "yangct.cn": [
             "unknown"
           ],
           "yangkeduo.com": [
@@ -100567,10 +100720,10 @@
   "published_inventory": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "entries": 2066,
+      "entries": 2067,
       "entries_by_field": {
         "domain_regex": 129,
-        "domain_suffix": 1937
+        "domain_suffix": 1938
       }
     },
     {
