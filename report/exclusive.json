@@ -14,12 +14,6 @@
     },
     {
       "field": "domain_suffix",
-      "value": "analytics.tiktok.com",
-      "kept_in": "adguard-blocker@mobile.json",
-      "removed_from": "geosite-category-direct@light.json"
-    },
-    {
-      "field": "domain_suffix",
       "value": "cnzz.com",
       "kept_in": "adguard-blocker@mobile.json",
       "removed_from": "geosite-category-direct@light.json"
@@ -2040,15 +2034,6 @@
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
         "domain_suffix": "douyucdn.cn"
-      }
-    },
-    {
-      "field": "domain_suffix",
-      "value": "datacollector-drru.dt.dbankcloud.ru",
-      "kept_in": "adguard-blocker@mobile.json",
-      "carved_from": "geosite-category-direct@light.json",
-      "covering": {
-        "domain_suffix": "dt.dbankcloud.ru"
       }
     },
     {
@@ -8031,7 +8016,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "geosite-category-direct@light.json",
-      "carved_entries": 8793
+      "carved_entries": 8791
     },
     {
       "pattern": {
@@ -11318,8 +11303,8 @@
       "carved": 43
     },
     "geosite-category-direct@light.json": {
-      "removed": 44,
-      "carved": 1926
+      "removed": 43,
+      "carved": 1925
     },
     "geosite-category-download@!cn.json": {
       "removed": 3,
@@ -11327,7 +11312,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 10964
+      "carved": 10962
     }
   },
   "remaining": [],
@@ -28868,6 +28853,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-datacollector-drru.dt.dbankcloud.ru",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-datacon.org.cn",
       "before": "download",
       "after": null,
@@ -30807,12 +30798,6 @@
     },
     {
       "name": "archive-dt.beyla.site",
-      "before": "download",
-      "after": null,
-      "reason": "correction"
-    },
-    {
-      "name": "archive-dt.dbankcloud.ru",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -37893,12 +37878,6 @@
     },
     {
       "name": "archive-htjsq.mobi",
-      "before": "download",
-      "after": null,
-      "reason": "correction"
-    },
-    {
-      "name": "archive-htrace.wetvinfo.com",
       "before": "download",
       "after": null,
       "reason": "correction"

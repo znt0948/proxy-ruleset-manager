@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T21:19:02Z",
-  "base_commit": "e24bdc501f9d15888ebada6880478a5b108d81e7",
-  "summary": "adguard-blocker@mobile +1/-0, direct@light +28/-2, filter-downloadKeywords@!cn +25/-1",
+  "generated_at": "2026-12-05T21:00:43Z",
+  "base_commit": "82f6b006f5ac956b8687e350ae242db0053fa52b",
+  "summary": "direct@light +3/-7, filter-downloadKeywords@!cn +0/-2",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "status": "changed",
-      "added_count": 1,
+      "status": "unchanged",
+      "added_count": 0,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -19,16 +19,9 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [
-            {
-              "value": "model-api.learnings.ai",
-              "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-              ]
-            }
-          ],
+          "added": [],
           "removed": [],
-          "added_count": 1,
+          "added_count": 0,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -366,11 +359,37 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 28,
-      "removed_count": 2,
+      "added_count": 3,
+      "removed_count": 7,
       "fields": {
         "domain": {
           "added": [
+            {
+              "value": "tracker.jdx3.org",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.startwork.cv",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "whybother.torrentonline.cc",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "hidden.torrentonline.cc",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
             {
               "value": "tr.abir.ga",
               "sources": [
@@ -378,194 +397,47 @@
               ]
             },
             {
-              "value": "tr.burnabyhighstar.com",
+              "value": "tracker.waaa.moe",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "tracker.fnix.net",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.theoks.net",
+              "value": "tracker.xn--djrq4gl4hvoi.top",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "removed": [
-            {
-              "value": "tracker.jdx3.org",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "added_count": 4,
-          "removed_count": 1,
+          "added_count": 3,
+          "removed_count": 4,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [
-            {
-              "value": "96225.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "cyctapp.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "cyctapp.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "dongguantong.com.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "fmetro.net",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "fzmtr.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "gzyct.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "gzyctyxgs.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "hmhpay.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "hzmetro.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "hzmetro.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "hzmetro.com.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "hzmetro.net",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "i-amtr.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "mtr.bj.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "mtrsz.com.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "shanghaipass.com.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "szlhtram.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "xmecard.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "xmgdjt.com.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "xmgdjt.net",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "xmgdjt.net.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "xn--ces58mzziik1c.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "yangct.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            }
-          ],
+          "added": [],
           "removed": [
             {
-              "value": "xihuan",
+              "value": "datacollector-drru.dt.dbankcloud.ru",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "dt.dbankcloud.ru",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "htrace.wetvinfo.com",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             }
           ],
-          "added_count": 24,
-          "removed_count": 1,
+          "added_count": 0,
+          "removed_count": 3,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -662,8 +534,8 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 25,
-      "removed_count": 1,
+      "added_count": 0,
+      "removed_count": 2,
       "fields": {
         "domain": {
           "added": [],
@@ -674,168 +546,23 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [
-            {
-              "value": "96225.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "cyctapp.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "cyctapp.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "dongguantong.com.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "fmetro.net",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "fzmtr.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "gzyct.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "gzyctyxgs.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "hmhpay.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "hzmetro.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "hzmetro.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "hzmetro.com.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "hzmetro.net",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "i-amtr.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "model-api.learnings.ai",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "mtr.bj.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "mtrsz.com.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "shanghaipass.com.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "szlhtram.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "xmecard.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "xmgdjt.com.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "xmgdjt.net",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "xmgdjt.net.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "xn--ces58mzziik1c.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "yangct.cn",
-              "sources": [
-                "unknown"
-              ]
-            }
-          ],
+          "added": [],
           "removed": [
             {
-              "value": "xihuan",
+              "value": "dt.dbankcloud.ru",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "htrace.wetvinfo.com",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "added_count": 25,
-          "removed_count": 1,
+          "added_count": 0,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },
