@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T21:00:43Z",
-  "base_commit": "82f6b006f5ac956b8687e350ae242db0053fa52b",
-  "summary": "direct@light +3/-7, filter-downloadKeywords@!cn +0/-2",
+  "generated_at": "2026-12-06T21:02:23Z",
+  "base_commit": "ac6a9d9bcb1e0e86ce68f3a0c9b041270276b700",
+  "summary": "direct@light +1/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -359,85 +359,29 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 3,
-      "removed_count": 7,
+      "added_count": 1,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [
             {
-              "value": "tracker.jdx3.org",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.startwork.cv",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "whybother.torrentonline.cc",
+              "value": "tracker.gcrenwp.top",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "removed": [
-            {
-              "value": "hidden.torrentonline.cc",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tr.abir.ga",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.waaa.moe",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.xn--djrq4gl4hvoi.top",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "added_count": 3,
-          "removed_count": 4,
+          "removed": [],
+          "added_count": 1,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
           "added": [],
-          "removed": [
-            {
-              "value": "datacollector-drru.dt.dbankcloud.ru",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "dt.dbankcloud.ru",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "htrace.wetvinfo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            }
-          ],
+          "removed": [],
           "added_count": 0,
-          "removed_count": 3,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -533,9 +477,9 @@
     },
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
-      "status": "changed",
+      "status": "unchanged",
       "added_count": 0,
-      "removed_count": 2,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -547,22 +491,9 @@
         },
         "domain_suffix": {
           "added": [],
-          "removed": [
-            {
-              "value": "dt.dbankcloud.ru",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "htrace.wetvinfo.com",
-              "sources": [
-                "unknown"
-              ]
-            }
-          ],
+          "removed": [],
           "added_count": 0,
-          "removed_count": 2,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },

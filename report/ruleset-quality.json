@@ -32054,13 +32054,13 @@
         },
         {
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json",
-          "raw_entries": 118,
-          "normalized_entries": 118,
+          "raw_entries": 119,
+          "normalized_entries": 119,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 118,
-            "output_entries": 118,
+            "input_entries": 119,
+            "output_entries": 119,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32070,8 +32070,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10044,
-        "output_entries": 10044,
+        "input_entries": 10045,
+        "output_entries": 10045,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32079,13 +32079,13 @@
         "cidr_collapsed": 0
       },
       "output_entries_by_field": {
-        "domain": 659,
+        "domain": 660,
         "domain_regex": 10,
         "domain_suffix": 8825
       },
       "provenance": {
-        "tracked_normalized_entries": 10044,
-        "published_entries": 10044,
+        "tracked_normalized_entries": 10045,
+        "published_entries": 10045,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
@@ -32096,7 +32096,7 @@
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
-          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 118
+          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 119
         },
         "source_pair_overlaps": [
           {
@@ -32190,8 +32190,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10024,
-        "output_entries": 9494,
+        "input_entries": 10025,
+        "output_entries": 9495,
         "removed_entries": 530,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 76,
@@ -33956,6 +33956,9 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.foreverpirates.co": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
+          "tracker.gcrenwp.top": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.gmi.gd": [
