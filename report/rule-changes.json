@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T21:02:23Z",
-  "base_commit": "ac6a9d9bcb1e0e86ce68f3a0c9b041270276b700",
-  "summary": "direct@light +1/-0",
+  "generated_at": "2026-12-07T04:09:13Z",
+  "base_commit": "791f4c15672e5a9db7a21bdc02ae77b60d8e785a",
+  "summary": "direct@light +8/-2, filter-downloadKeywords@!cn +3/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -359,28 +359,84 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 1,
-      "removed_count": 0,
+      "added_count": 8,
+      "removed_count": 2,
       "fields": {
         "domain": {
           "added": [
             {
-              "value": "tracker.gcrenwp.top",
+              "value": "static.nyap2p.com",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tr.abir.ga",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tr.btube3.com",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.fastpeer.top",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tycho.sytes.net",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "removed": [],
-          "added_count": 1,
-          "removed_count": 0,
+          "removed": [
+            {
+              "value": "tracker.flatuslifir.is",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.theoks.net",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "added_count": 5,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
+          "added": [
+            {
+              "value": "pubs.acs.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "pubs.rsc.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "wiley.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 3,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -477,8 +533,8 @@
     },
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
-      "status": "unchanged",
-      "added_count": 0,
+      "status": "changed",
+      "added_count": 3,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -490,9 +546,28 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
+          "added": [
+            {
+              "value": "pubs.acs.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "pubs.rsc.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "wiley.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 3,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false

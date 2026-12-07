@@ -8016,7 +8016,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "geosite-category-direct@light.json",
-      "carved_entries": 8791
+      "carved_entries": 8794
     },
     {
       "pattern": {
@@ -11312,7 +11312,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 10962
+      "carved": 10965
     }
   },
   "remaining": [],
@@ -53273,6 +53273,18 @@
       "reason": "correction"
     },
     {
+      "name": "archive-pubs.acs.org",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-pubs.rsc.org",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-pubyun.com",
       "before": "download",
       "after": null,
@@ -65958,6 +65970,12 @@
     },
     {
       "name": "archive-wildfirechat.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-wiley.com",
       "before": "download",
       "after": null,
       "reason": "correction"
