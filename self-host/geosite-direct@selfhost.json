@@ -58,11 +58,16 @@
         "geforce.cn",
         "gputechconf.cn",
         "2000.run",
-        "rednotecdn.com"
+        "rednotecdn.com",
+        "wiley.com",
+        "pubs.acs.org",
+        "pubs.rsc.org"
       ]
     },
     {
-      "domain_regex": ["^.*\\.fastly-edge\\.com$"]
+      "domain_regex": [
+        "^.*\\.fastly-edge\\.com$"
+      ]
     }
   ]
 }
