@@ -31958,13 +31958,13 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json",
-          "raw_entries": 54,
-          "normalized_entries": 53,
+          "raw_entries": 65,
+          "normalized_entries": 64,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 53,
-            "output_entries": 53,
+            "input_entries": 64,
+            "output_entries": 64,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32070,8 +32070,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10051,
-        "output_entries": 10051,
+        "input_entries": 10062,
+        "output_entries": 10062,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32081,16 +32081,16 @@
       "output_entries_by_field": {
         "domain": 663,
         "domain_regex": 10,
-        "domain_suffix": 8828
+        "domain_suffix": 8839
       },
       "provenance": {
-        "tracked_normalized_entries": 10051,
-        "published_entries": 10051,
+        "tracked_normalized_entries": 10062,
+        "published_entries": 10062,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
         "source_output_contribution": {
-          "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 53,
+          "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 64,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs": 133,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9679,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
@@ -32190,8 +32190,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10031,
-        "output_entries": 9501,
+        "input_entries": 10042,
+        "output_entries": 9512,
         "removed_entries": 530,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 76,
@@ -36143,6 +36143,9 @@
           ],
           "acloudrender.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "acs.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "activity-dy.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -41319,6 +41322,9 @@
           "chememall.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "chemrxiv.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
           "cheng.xin": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -41612,6 +41618,9 @@
           ],
           "chinazns.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "chinesechemsoc.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "chinesemooc.org": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -42833,6 +42842,9 @@
           ],
           "cri.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "crossref.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "crscm.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -44145,6 +44157,9 @@
           "doh.pub": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "doi.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
           "domain.aishengji.com": [
             "unknown"
           ],
@@ -45152,6 +45167,9 @@
           ],
           "eufymake.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "europepmc.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "event-api-cs.stardust-tv.com": [
             "unknown"
@@ -49377,6 +49395,9 @@
           "invalid": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs"
           ],
+          "iop.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
           "ioppo.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -53191,6 +53212,9 @@
           "mdpda.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "mdpi.com": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
           "me1.ltd": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -54506,6 +54530,9 @@
           "nattest-china.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "nature.com": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
           "nbd.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -54526,6 +54553,9 @@
           ],
           "nbyzfeyy.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "ncbi.nlm.nih.gov": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "ncss.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -55244,6 +55274,9 @@
           ],
           "openadapi.fancydsp.com": [
             "unknown"
+          ],
+          "openalex.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "openapp.run": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -56174,12 +56207,6 @@
           ],
           "publisher-event.ads.prd.ie.internal.unity3d.com": [
             "unknown"
-          ],
-          "pubs.acs.org": [
-            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-          ],
-          "pubs.rsc.org": [
-            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "pubyun.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -57201,6 +57228,9 @@
           "rrsp.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "rsc.org": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
           "rsproxy.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -57475,6 +57505,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "sciencedirect.com": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
+          "sciencedirectassets.com": [
             "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "sciencenet.cn": [
@@ -69840,6 +69873,9 @@
           "acloudrender.com": [
             "unknown"
           ],
+          "acs.org": [
+            "unknown"
+          ],
           "activity-dy.com": [
             "unknown"
           ],
@@ -75186,6 +75222,9 @@
           "chememall.com": [
             "unknown"
           ],
+          "chemrxiv.org": [
+            "unknown"
+          ],
           "cheng.xin": [
             "unknown"
           ],
@@ -75478,6 +75517,9 @@
             "unknown"
           ],
           "chinazns.com": [
+            "unknown"
+          ],
+          "chinesechemsoc.org": [
             "unknown"
           ],
           "chinesemooc.org": [
@@ -76738,6 +76780,9 @@
             "unknown"
           ],
           "cri.cn": [
+            "unknown"
+          ],
+          "crossref.org": [
             "unknown"
           ],
           "crs-event.line.me": [
@@ -78066,6 +78111,9 @@
           "doh.pub": [
             "unknown"
           ],
+          "doi.org": [
+            "unknown"
+          ],
           "domain.aishengji.com": [
             "unknown"
           ],
@@ -79075,6 +79123,9 @@
             "unknown"
           ],
           "eufymake.com.cn": [
+            "unknown"
+          ],
+          "europepmc.org": [
             "unknown"
           ],
           "event-api-cs.stardust-tv.com": [
@@ -83403,6 +83454,9 @@
           "invalid": [
             "unknown"
           ],
+          "iop.org": [
+            "unknown"
+          ],
           "ioppo.com.cn": [
             "unknown"
           ],
@@ -87315,6 +87369,9 @@
           "mdpda.com": [
             "unknown"
           ],
+          "mdpi.com": [
+            "unknown"
+          ],
           "me1.ltd": [
             "unknown"
           ],
@@ -88665,6 +88722,9 @@
           "nattest-china.com": [
             "unknown"
           ],
+          "nature.com": [
+            "unknown"
+          ],
           "nbd.com.cn": [
             "unknown"
           ],
@@ -88684,6 +88744,9 @@
             "unknown"
           ],
           "nbyzfeyy.com": [
+            "unknown"
+          ],
+          "ncbi.nlm.nih.gov": [
             "unknown"
           ],
           "ncss.cn": [
@@ -89389,6 +89452,9 @@
             "unknown"
           ],
           "openadapi.fancydsp.com": [
+            "unknown"
+          ],
+          "openalex.org": [
             "unknown"
           ],
           "openapp.run": [
@@ -90343,12 +90409,6 @@
             "unknown"
           ],
           "publisher-event.ads.prd.ie.internal.unity3d.com": [
-            "unknown"
-          ],
-          "pubs.acs.org": [
-            "unknown"
-          ],
-          "pubs.rsc.org": [
             "unknown"
           ],
           "pubyun.com": [
@@ -91401,6 +91461,9 @@
           "rrsp.com.cn": [
             "unknown"
           ],
+          "rsc.org": [
+            "unknown"
+          ],
           "rsproxy.cn": [
             "unknown"
           ],
@@ -91678,6 +91741,9 @@
             "unknown"
           ],
           "sciencedirect.com": [
+            "unknown"
+          ],
+          "sciencedirectassets.com": [
             "unknown"
           ],
           "sciencenet.cn": [

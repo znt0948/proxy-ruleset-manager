@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T04:09:13Z",
-  "base_commit": "791f4c15672e5a9db7a21bdc02ae77b60d8e785a",
-  "summary": "direct@light +8/-2, filter-downloadKeywords@!cn +3/-0",
+  "generated_at": "2026-12-07T04:58:24Z",
+  "base_commit": "c7168acfa9322c4170bbda2fc3e29299ce739058",
+  "summary": "direct@light +13/-2, filter-downloadKeywords@!cn +13/-2",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -359,63 +359,99 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 8,
+      "added_count": 13,
       "removed_count": 2,
       "fields": {
         "domain": {
-          "added": [
-            {
-              "value": "static.nyap2p.com",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tr.abir.ga",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tr.btube3.com",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.fastpeer.top",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tycho.sytes.net",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "tracker.flatuslifir.is",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.theoks.net",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "added_count": 5,
-          "removed_count": 2,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
           "added": [
+            {
+              "value": "acs.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "chemrxiv.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "chinesechemsoc.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "crossref.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "doi.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "europepmc.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "iop.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "mdpi.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "nature.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "ncbi.nlm.nih.gov",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "openalex.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "rsc.org",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "sciencedirectassets.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            }
+          ],
+          "removed": [
             {
               "value": "pubs.acs.org",
               "sources": [
@@ -427,17 +463,10 @@
               "sources": [
                 "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
               ]
-            },
-            {
-              "value": "wiley.com",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
             }
           ],
-          "removed": [],
-          "added_count": 3,
-          "removed_count": 0,
+          "added_count": 13,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -534,8 +563,8 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 3,
-      "removed_count": 0,
+      "added_count": 13,
+      "removed_count": 2,
       "fields": {
         "domain": {
           "added": [],
@@ -548,6 +577,86 @@
         "domain_suffix": {
           "added": [
             {
+              "value": "acs.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "chemrxiv.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "chinesechemsoc.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "crossref.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "doi.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "europepmc.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "iop.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mdpi.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "nature.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "ncbi.nlm.nih.gov",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "openalex.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "rsc.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "sciencedirectassets.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "removed": [
+            {
               "value": "pubs.acs.org",
               "sources": [
                 "unknown"
@@ -558,17 +667,10 @@
               "sources": [
                 "unknown"
               ]
-            },
-            {
-              "value": "wiley.com",
-              "sources": [
-                "unknown"
-              ]
             }
           ],
-          "removed": [],
-          "added_count": 3,
-          "removed_count": 0,
+          "added_count": 13,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },
