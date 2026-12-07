@@ -44,11 +44,16 @@
         "sciencedirect.com",
         "clarivate.com",
         "ieee.org",
-        "yang-1989.eu.org"
+        "yang-1989.eu.org",
+        "wiley.com",
+        "pubs.acs.org",
+        "pubs.rsc.org"
       ]
     },
     {
-      "domain_regex": ["^.*\\.fastly-edge\\.com$"]
+      "domain_regex": [
+        "^.*\\.fastly-edge\\.com$"
+      ]
     }
   ]
 }
