@@ -31,12 +31,21 @@ jobs:
       with:
         go-version-file: tools/srmatch/go.mod
         cache-dependency-path: tools/srmatch/go.sum
+    - name: Cache srmatch binary
+      id: cache-srmatch
+      uses: actions/cache@v4
+      with:
+        path: tools/srmatch/srmatch
+        key: srmatch-${{ runner.os }}-${{ hashFiles('tools/srmatch/**') }}
     - name: Build srmatch (sing-box rule engine, the version clients run)
+      if: steps.cache-srmatch.outputs.cache-hit != 'true'
       run: cd tools/srmatch && go build -o srmatch .
     - name: Set up Python3
       uses: actions/setup-python@v5
       with:
-        python-version: 3.x
+        python-version: '3.12'
+        cache: 'pip'
+        cache-dependency-path: requirements.txt
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
