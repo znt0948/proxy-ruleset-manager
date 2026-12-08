@@ -7976,7 +7976,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 1931
+      "carved_entries": 1933
     },
     {
       "pattern": {
@@ -8032,7 +8032,7 @@
       },
       "carved_from": "geosite-category-direct@light.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 904
+      "carved_entries": 906
     },
     {
       "pattern": {
@@ -11304,7 +11304,7 @@
     },
     "geosite-category-direct@light.json": {
       "removed": 43,
-      "carved": 1925
+      "carved": 1927
     },
     "geosite-category-download@!cn.json": {
       "removed": 3,
@@ -11312,7 +11312,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 10976
+      "carved": 10978
     }
   },
   "remaining": [],
@@ -20610,6 +20610,12 @@
     },
     {
       "name": "archive-beacon.carfax.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-beacon.logging.zozo.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -47526,6 +47532,12 @@
     },
     {
       "name": "archive-mashort.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-matk.temu.com",
       "before": "download",
       "after": null,
       "reason": "correction"

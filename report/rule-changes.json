@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T04:58:24Z",
-  "base_commit": "c7168acfa9322c4170bbda2fc3e29299ce739058",
-  "summary": "direct@light +13/-2, filter-downloadKeywords@!cn +13/-2",
+  "generated_at": "2026-12-08T02:28:55Z",
+  "base_commit": "3d526d21f0f9d6cb518db2c2d71dd3498bb7042f",
+  "summary": "adguard-blocker@mobile +2/-0, direct@light +2/-0, filter-downloadKeywords@!cn +2/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "status": "unchanged",
-      "added_count": 0,
+      "status": "changed",
+      "added_count": 2,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -19,9 +19,22 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
+          "added": [
+            {
+              "value": "beacon.logging.zozo.com",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            },
+            {
+              "value": "matk.temu.com",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 2,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -359,8 +372,8 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 13,
-      "removed_count": 2,
+      "added_count": 2,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -373,100 +386,21 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "acs.org",
+              "value": "beacon.logging.zozo.com",
               "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+                "unknown"
               ]
             },
             {
-              "value": "chemrxiv.org",
+              "value": "matk.temu.com",
               "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "chinesechemsoc.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "crossref.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "doi.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "europepmc.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "iop.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "mdpi.com",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "nature.com",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "ncbi.nlm.nih.gov",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "openalex.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "rsc.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "sciencedirectassets.com",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+                "unknown"
               ]
             }
           ],
-          "removed": [
-            {
-              "value": "pubs.acs.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            },
-            {
-              "value": "pubs.rsc.org",
-              "sources": [
-                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
-              ]
-            }
-          ],
-          "added_count": 13,
-          "removed_count": 2,
+          "removed": [],
+          "added_count": 2,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -563,8 +497,8 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 13,
-      "removed_count": 2,
+      "added_count": 2,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -577,100 +511,21 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "acs.org",
+              "value": "beacon.logging.zozo.com",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "chemrxiv.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "chinesechemsoc.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "crossref.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "doi.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "europepmc.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "iop.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "mdpi.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "nature.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ncbi.nlm.nih.gov",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "openalex.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "rsc.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sciencedirectassets.com",
+              "value": "matk.temu.com",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "removed": [
-            {
-              "value": "pubs.acs.org",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "pubs.rsc.org",
-              "sources": [
-                "unknown"
-              ]
-            }
-          ],
-          "added_count": 13,
-          "removed_count": 2,
+          "removed": [],
+          "added_count": 2,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },

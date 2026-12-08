@@ -9,8 +9,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
-          "raw_entries": 1381,
-          "normalized_entries": 1236
+          "raw_entries": 1383,
+          "normalized_entries": 1238
         },
         {
           "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
@@ -21,16 +21,16 @@
       "merge_deduplication": {},
       "output_entries_by_field": {
         "domain_regex": 129,
-        "domain_suffix": 1938
+        "domain_suffix": 1940
       },
       "provenance": {
-        "tracked_normalized_entries": 2083,
-        "published_entries": 2067,
+        "tracked_normalized_entries": 2085,
+        "published_entries": 2069,
         "published_entries_with_multiple_exact_sources": 74,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 74,
         "source_output_contribution": {
-          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1229,
+          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1231,
           "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt": 912
         },
         "source_pair_overlaps": [
@@ -446,8 +446,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 2067,
-        "output_entries": 2067,
+        "input_entries": 2069,
+        "output_entries": 2069,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -1832,6 +1832,9 @@
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "beacon.carfax.com": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+          ],
+          "beacon.logging.zozo.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "beacon.qq.com": [
@@ -3911,6 +3914,9 @@
           ],
           "masdkv6.3g.qq.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "matk.temu.com": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "matomo.podslink.net": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
@@ -39132,6 +39138,9 @@
           "beacon.carfax.com": [
             "unknown"
           ],
+          "beacon.logging.zozo.com": [
+            "unknown"
+          ],
           "beacon.qq.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -53099,6 +53108,9 @@
           ],
           "mashort.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "matk.temu.com": [
+            "unknown"
           ],
           "matomo.podslink.net": [
             "unknown"
@@ -73005,6 +73017,9 @@
           "beacon.carfax.com": [
             "unknown"
           ],
+          "beacon.logging.zozo.com": [
+            "unknown"
+          ],
           "beacon.qq.com": [
             "unknown"
           ],
@@ -87249,6 +87264,9 @@
           "mashort.cn": [
             "unknown"
           ],
+          "matk.temu.com": [
+            "unknown"
+          ],
           "matomo.podslink.net": [
             "unknown"
           ],
@@ -100798,10 +100816,10 @@
   "published_inventory": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "entries": 2067,
+      "entries": 2069,
       "entries_by_field": {
         "domain_regex": 129,
-        "domain_suffix": 1938
+        "domain_suffix": 1940
       }
     },
     {
