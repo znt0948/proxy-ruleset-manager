@@ -20615,12 +20615,6 @@
       "reason": "correction"
     },
     {
-      "name": "archive-beacon.logging.zozo.com",
-      "before": "download",
-      "after": null,
-      "reason": "correction"
-    },
-    {
       "name": "archive-beacon.shazam.com",
       "before": "download",
       "after": null,
@@ -46542,6 +46536,12 @@
     },
     {
       "name": "archive-logging.api.intuit.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-logging.zozo.com",
       "before": "download",
       "after": null,
       "reason": "correction"

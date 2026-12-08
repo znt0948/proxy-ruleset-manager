@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T02:28:55Z",
-  "base_commit": "3d526d21f0f9d6cb518db2c2d71dd3498bb7042f",
-  "summary": "adguard-blocker@mobile +2/-0, direct@light +2/-0, filter-downloadKeywords@!cn +2/-0",
+  "generated_at": "2026-12-08T23:46:44Z",
+  "base_commit": "88c699b95a29588f8a21217f1f46157a85c722af",
+  "summary": "adguard-blocker@mobile +1/-1, direct@light +3/-2, filter-downloadKeywords@!cn +1/-1",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
       "status": "changed",
-      "added_count": 2,
-      "removed_count": 0,
+      "added_count": 1,
+      "removed_count": 1,
       "fields": {
         "domain": {
           "added": [],
@@ -21,21 +21,22 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "beacon.logging.zozo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-              ]
-            },
-            {
-              "value": "matk.temu.com",
+              "value": "logging.zozo.com",
               "sources": [
                 "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
               ]
             }
           ],
-          "removed": [],
-          "added_count": 2,
-          "removed_count": 0,
+          "removed": [
+            {
+              "value": "beacon.logging.zozo.com",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            }
+          ],
+          "added_count": 1,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -372,35 +373,56 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 2,
-      "removed_count": 0,
+      "added_count": 3,
+      "removed_count": 2,
       "fields": {
         "domain": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "tracker.flatuslifir.is",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.theoks.net",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "tr3.ysagin.top",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "added_count": 2,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
           "added": [
             {
-              "value": "beacon.logging.zozo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "matk.temu.com",
+              "value": "logging.zozo.com",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "removed": [],
-          "added_count": 2,
-          "removed_count": 0,
+          "removed": [
+            {
+              "value": "beacon.logging.zozo.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "added_count": 1,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -497,8 +519,8 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 2,
-      "removed_count": 0,
+      "added_count": 1,
+      "removed_count": 1,
       "fields": {
         "domain": {
           "added": [],
@@ -511,21 +533,22 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "beacon.logging.zozo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "matk.temu.com",
+              "value": "logging.zozo.com",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "removed": [],
-          "added_count": 2,
-          "removed_count": 0,
+          "removed": [
+            {
+              "value": "beacon.logging.zozo.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "added_count": 1,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
