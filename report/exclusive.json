@@ -7976,7 +7976,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 1933
+      "carved_entries": 1935
     },
     {
       "pattern": {
@@ -8032,7 +8032,7 @@
       },
       "carved_from": "geosite-category-direct@light.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 906
+      "carved_entries": 908
     },
     {
       "pattern": {
@@ -11304,7 +11304,7 @@
     },
     "geosite-category-direct@light.json": {
       "removed": 43,
-      "carved": 1927
+      "carved": 1929
     },
     "geosite-category-download@!cn.json": {
       "removed": 3,
@@ -11312,7 +11312,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 10978
+      "carved": 10980
     }
   },
   "remaining": [],
@@ -25842,6 +25842,12 @@
     },
     {
       "name": "archive-clarivate.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-classify-app-in.allawnos.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -51264,6 +51270,12 @@
     },
     {
       "name": "archive-obricclouddw.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-obus-conf-in.heytapmobile.com",
       "before": "download",
       "after": null,
       "reason": "correction"

@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T23:46:44Z",
-  "base_commit": "88c699b95a29588f8a21217f1f46157a85c722af",
-  "summary": "adguard-blocker@mobile +1/-1, direct@light +3/-2, filter-downloadKeywords@!cn +1/-1",
+  "generated_at": "2026-12-10T03:30:38Z",
+  "base_commit": "635603e43ddaa28e5bfb5415fd3ab5fd6fbefdb5",
+  "summary": "adguard-blocker@mobile +2/-0, direct@light +5/-3, filter-downloadKeywords@!cn +2/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
       "status": "changed",
-      "added_count": 1,
-      "removed_count": 1,
+      "added_count": 2,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -21,22 +21,21 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "logging.zozo.com",
+              "value": "classify-app-in.allawnos.com",
               "sources": [
                 "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
               ]
-            }
-          ],
-          "removed": [
+            },
             {
-              "value": "beacon.logging.zozo.com",
+              "value": "obus-conf-in.heytapmobile.com",
               "sources": [
                 "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
               ]
             }
           ],
-          "added_count": 1,
-          "removed_count": 1,
+          "removed": [],
+          "added_count": 2,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -373,25 +372,23 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 3,
-      "removed_count": 2,
+      "added_count": 5,
+      "removed_count": 3,
       "fields": {
         "domain": {
           "added": [
             {
-              "value": "tracker.flatuslifir.is",
+              "value": "edgev.duckdns.org",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "tracker.theoks.net",
+              "value": "hidden.torrentonline.cc",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
-            }
-          ],
-          "removed": [
+            },
             {
               "value": "tr3.ysagin.top",
               "sources": [
@@ -399,30 +396,49 @@
               ]
             }
           ],
-          "added_count": 2,
-          "removed_count": 1,
+          "removed": [
+            {
+              "value": "retracker01-msk-virt.corbina.net",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tr.abir.ga",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.zhuqiy.com",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "added_count": 3,
+          "removed_count": 3,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
           "added": [
             {
-              "value": "logging.zozo.com",
+              "value": "classify-app-in.allawnos.com",
               "sources": [
                 "unknown"
               ]
-            }
-          ],
-          "removed": [
+            },
             {
-              "value": "beacon.logging.zozo.com",
+              "value": "obus-conf-in.heytapmobile.com",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "added_count": 1,
-          "removed_count": 1,
+          "removed": [],
+          "added_count": 2,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -519,8 +535,8 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 1,
-      "removed_count": 1,
+      "added_count": 2,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -533,22 +549,21 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "logging.zozo.com",
+              "value": "classify-app-in.allawnos.com",
               "sources": [
                 "unknown"
               ]
-            }
-          ],
-          "removed": [
+            },
             {
-              "value": "beacon.logging.zozo.com",
+              "value": "obus-conf-in.heytapmobile.com",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "added_count": 1,
-          "removed_count": 1,
+          "removed": [],
+          "added_count": 2,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
