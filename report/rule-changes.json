@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T06:05:23Z",
-  "base_commit": "a431966afc8c607c56b5d53e1b75dc5cde65f2ca",
-  "summary": "direct@light +3/-3",
+  "generated_at": "2026-12-12T06:04:45Z",
+  "base_commit": "8053bfbf8aab8f376740f022419fda8c31487fb8",
+  "summary": "direct@light +1/-2, filter-downloadKeywords@!cn +1/-2",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -359,60 +359,42 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 3,
-      "removed_count": 3,
+      "added_count": 1,
+      "removed_count": 2,
       "fields": {
         "domain": {
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
+          "added_truncated": false,
+          "removed_truncated": false
+        },
+        "domain_suffix": {
           "added": [
             {
-              "value": "retracker01-msk-virt.corbina.net",
+              "value": "qingtingfm.com",
               "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.xn--djrq4gl4hvoi.top",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "www.all4nothin.net",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             }
           ],
           "removed": [
             {
-              "value": "edgev.duckdns.org",
+              "value": "qwen.ai",
               "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             },
             {
-              "value": "tr3.ysagin.top",
+              "value": "qwenlm.ai",
               "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.cyberia.is",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             }
           ],
-          "added_count": 3,
-          "removed_count": 3,
-          "added_truncated": false,
-          "removed_truncated": false
-        },
-        "domain_suffix": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added_count": 1,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -508,9 +490,9 @@
     },
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
-      "status": "unchanged",
-      "added_count": 0,
-      "removed_count": 0,
+      "status": "changed",
+      "added_count": 1,
+      "removed_count": 2,
       "fields": {
         "domain": {
           "added": [],
@@ -521,10 +503,30 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "qingtingfm.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "qwen.ai",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "qwenlm.ai",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "added_count": 1,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },

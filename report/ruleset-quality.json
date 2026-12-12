@@ -32002,13 +32002,13 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "raw_entries": 9679,
-          "normalized_entries": 9679,
+          "raw_entries": 9684,
+          "normalized_entries": 9684,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 9679,
-            "output_entries": 9679,
+            "input_entries": 9684,
+            "output_entries": 9684,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32082,8 +32082,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10063,
-        "output_entries": 10063,
+        "input_entries": 10068,
+        "output_entries": 10068,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32093,18 +32093,18 @@
       "output_entries_by_field": {
         "domain": 664,
         "domain_regex": 10,
-        "domain_suffix": 8839
+        "domain_suffix": 8838
       },
       "provenance": {
-        "tracked_normalized_entries": 10063,
-        "published_entries": 10063,
+        "tracked_normalized_entries": 10068,
+        "published_entries": 10068,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
         "source_output_contribution": {
           "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 64,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs": 133,
-          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9679,
+          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9684,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
@@ -32202,12 +32202,12 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10043,
-        "output_entries": 9513,
-        "removed_entries": 530,
+        "input_entries": 10048,
+        "output_entries": 9512,
+        "removed_entries": 536,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 76,
-        "suffix_covered_by_suffix": 454,
+        "suffix_covered_by_suffix": 460,
         "cidr_collapsed": 0
       },
       "source_entries": {
@@ -36199,7 +36199,7 @@
             "unknown"
           ],
           "ad-cdn.qingting.fm": [
-            "unknown"
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "ad-cmp.hismarttv.com": [
             "unknown"
@@ -36289,7 +36289,7 @@
             "unknown"
           ],
           "ad.qingting.fm": [
-            "unknown"
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "ad.qq.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -56616,6 +56616,9 @@
           "qingtingai.net": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "qingtingfm.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "qingtingtrip.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -56908,12 +56911,6 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "qweatherapi.com": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
-          "qwen.ai": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
-          "qwenlm.ai": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "qwps.cn": [
@@ -90834,6 +90831,9 @@
           "qingtingai.net": [
             "unknown"
           ],
+          "qingtingfm.com": [
+            "unknown"
+          ],
           "qingtingtrip.com": [
             "unknown"
           ],
@@ -91126,12 +91126,6 @@
             "unknown"
           ],
           "qweatherapi.com": [
-            "unknown"
-          ],
-          "qwen.ai": [
-            "unknown"
-          ],
-          "qwenlm.ai": [
             "unknown"
           ],
           "qwps.cn": [
