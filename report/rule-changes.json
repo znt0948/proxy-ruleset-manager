@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T04:49:56Z",
-  "base_commit": "3c2e97cda1f54ecdfa62b39be105d4e2c8ae77c5",
-  "summary": "geoip-direct@light +122/-55, direct@light +1/-5",
+  "generated_at": "2026-12-13T08:57:20Z",
+  "base_commit": "12a6665bb53b9399d7b68b6234d0183a56cfe06c",
+  "summary": "direct@light +6/-5, download@!cn +3/-0, filter-downloadKeywords@!cn +3/-1",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -102,9 +102,9 @@
     },
     {
       "ruleset": "geoip-category-direct@light",
-      "status": "changed",
-      "added_count": 122,
-      "removed_count": 55,
+      "status": "unchanged",
+      "added_count": 0,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -139,1074 +139,10 @@
           "removed_truncated": false
         },
         "ip_cidr": {
-          "added": [
-            {
-              "value": "106.111.0.0/17",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.128.0/19",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.160.0/21",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.168.0/22",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.172.0/24",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.173.0/27",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.173.128/25",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.173.32/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.173.40/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.173.44/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.173.46/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.173.48/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.173.64/26",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.174.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.176.0/20",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.192.0/18",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.224.0.0/13",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.232.0.0/14",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.0.0/25",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.0.128/26",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.0.192/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.0.208/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.0.216/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.0.218/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.0.220/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.0.224/27",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.1.0/24",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.128.0/17",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.16.0/20",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.0/26",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.105/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.106/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.108/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.112/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.128/25",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.64/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.80/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.88/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.92/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.95/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.2.96/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.3.0/24",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.32.0/19",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.4.0/22",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.64.0/18",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.236.8.0/21",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.237.0.0/16",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.238.0.0/15",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.240.0.0/12",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.132.64/27",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.27.128/25",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "141.229.14.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "141.229.20.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "141.229.84.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2001:df7:d940::/48",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2001:df7:fd40::/48",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.224.0.0/12",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2402:8260::/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2402:8420::/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2402:8660::/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1000::/55",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1200::/64",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1202::/63",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1204::/62",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1208::/61",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1210::/60",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1220::/59",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1240::/58",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1280::/57",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1300::/56",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1400::/54",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:1800::/53",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:2000::/56",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:2100::/57",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:2180::/58",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:21c0::/59",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:21e0::/60",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:21f0::/64",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:21f2::/63",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:21f4::/62",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:21f8::/61",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:2200::/55",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:2400::/54",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:2800::/53",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3000::/53",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3800::/54",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3c00::/55",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3e00::/56",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3f00::/57",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3f80::/58",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3fc0::/60",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3fd1::/64",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3fd2::/63",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3fd4::/62",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3fd8::/61",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c:3fe0::/59",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c::/52",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2000::/53",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2800::/55",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2a00::/58",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2a40::/59",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2a60::/64",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2a62::/63",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2a64::/62",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2a68::/61",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2a70::/60",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2a80::/57",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2b00::/56",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:2c00::/54",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:3000::/52",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22:4000::/50",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22::/51",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2a13:7100::/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.0/25",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.128/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.136/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.139/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.140/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.144/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.160/27",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.192/26",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.21.0/24",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "103.158.190.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "103.170.210.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "103.218.24.0/24",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "103.218.26.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "103.237.94.0/24",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "106.111.0.0/16",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "114.224.0.0/11",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.132.64/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.132.67/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.132.68/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.132.72/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.132.80/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.27.128/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.27.136/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.27.139/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.27.140/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.27.144/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.27.160/27",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "117.93.27.192/26",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2001:df5:5f80::/48",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2001:df7:2b80::/48",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.224.0.0/14",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.228.0.0/15",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.230.0.0/16",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.0.0/18",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.128.0/17",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.64.0/20",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.80.0/22",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.84.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.86.0/24",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.87.0/25",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.87.128/27",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.87.160/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.87.168/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.87.170/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.87.172/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.87.176/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.87.192/26",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.88.0/22",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.92.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.94.0/26",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.94.112/30",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.94.116/31",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.94.119/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.94.120/29",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.94.128/25",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.94.64/27",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.94.96/28",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.95.0/24",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.231.96.0/19",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "221.232.0.0/13",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "2406:bdc0::/32",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c1c::/50",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "240e:3a5:8c22::/49",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            },
-            {
-              "value": "49.83.20.0/23",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"
-              ]
-            }
-          ],
-          "added_count": 122,
-          "removed_count": 55,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -1423,27 +359,13 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 1,
+      "added_count": 6,
       "removed_count": 5,
       "fields": {
         "domain": {
           "added": [
             {
-              "value": "tr3.ysagin.top",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "ipv6.govt.hu",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.farted.net",
+              "value": "tr.abir.ga",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
@@ -1453,30 +375,76 @@
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
-            },
+            }
+          ],
+          "removed": [
             {
-              "value": "tracker.k.vu",
+              "value": "hidden.torrentonline.cc",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "www.all4nothin.net",
+              "value": "opentracker.lain.moscow",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "opentracker2.lain.moscow",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.theoks.net",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "added_count": 1,
-          "removed_count": 5,
+          "added_count": 2,
+          "removed_count": 4,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "clngaa.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "d2xrbzn1zw92la.cloudfront.net",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "hygxbgd.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            },
+            {
+              "value": "zaimanhua.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "dl.steam.clngaa.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            }
+          ],
+          "added_count": 4,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -1516,22 +484,42 @@
     },
     {
       "ruleset": "geosite-category-download@!cn",
-      "status": "unchanged",
-      "added_count": 0,
+      "status": "changed",
+      "added_count": 3,
       "removed_count": 0,
       "fields": {
         "domain": {
-          "added": [],
+          "added": [
+            {
+              "value": "client-update.akamai.steamstatic.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json"
+              ]
+            },
+            {
+              "value": "client-update.fastly.steamstatic.com",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 2,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
+          "added": [
+            {
+              "value": "d2xrbzn1zw92la.cloudfront.net",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 1,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -1572,9 +560,9 @@
     },
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
-      "status": "unchanged",
-      "added_count": 0,
-      "removed_count": 0,
+      "status": "changed",
+      "added_count": 3,
+      "removed_count": 1,
       "fields": {
         "domain": {
           "added": [],
@@ -1585,10 +573,36 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "clngaa.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "hygxbgd.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "zaimanhua.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "dl.steam.clngaa.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "added_count": 3,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },

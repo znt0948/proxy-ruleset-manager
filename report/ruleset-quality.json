@@ -32171,13 +32171,13 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json",
-          "raw_entries": 65,
-          "normalized_entries": 64,
+          "raw_entries": 68,
+          "normalized_entries": 67,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 64,
-            "output_entries": 64,
+            "input_entries": 67,
+            "output_entries": 67,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32267,13 +32267,13 @@
         },
         {
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json",
-          "raw_entries": 119,
-          "normalized_entries": 119,
+          "raw_entries": 117,
+          "normalized_entries": 117,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 119,
-            "output_entries": 119,
+            "input_entries": 117,
+            "output_entries": 117,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32283,8 +32283,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10064,
-        "output_entries": 10064,
+        "input_entries": 10065,
+        "output_entries": 10065,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32292,24 +32292,24 @@
         "cidr_collapsed": 0
       },
       "output_entries_by_field": {
-        "domain": 660,
+        "domain": 658,
         "domain_regex": 10,
-        "domain_suffix": 8838
+        "domain_suffix": 8840
       },
       "provenance": {
-        "tracked_normalized_entries": 10064,
-        "published_entries": 10064,
+        "tracked_normalized_entries": 10065,
+        "published_entries": 10065,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
         "source_output_contribution": {
-          "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 64,
+          "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 67,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs": 133,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9684,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
-          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 119
+          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 117
         },
         "source_pair_overlaps": [
           {
@@ -32403,12 +32403,12 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10044,
+        "input_entries": 10045,
         "output_entries": 9508,
-        "removed_entries": 536,
+        "removed_entries": 537,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 76,
-        "suffix_covered_by_suffix": 460,
+        "suffix_covered_by_suffix": 461,
         "cidr_collapsed": 0
       },
       "source_entries": {
@@ -33157,9 +33157,6 @@
           "guzzoni.smoot.apple.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
-          "hidden.torrentonline.cc": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
           "ht.therarbg.to": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -33574,12 +33571,6 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "opentor.org": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "opentracker.lain.moscow": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "opentracker2.lain.moscow": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "oscdn.apple.com": [
@@ -34087,6 +34078,9 @@
           "tr.abiir.top": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
+          "tr.abir.ga": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
           "tr.btube3.com": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -34163,6 +34157,9 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.filemail.com": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
+          "tracker.flatuslifir.is": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.fnix.net": [
@@ -34244,9 +34241,6 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.t-rb.org": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "tracker.theoks.net": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.torrent.eu.org": [
@@ -42114,6 +42108,9 @@
           "clk1.top": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "clngaa.com": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
           "clog.miguvideo.com": [
             "unknown"
           ],
@@ -43446,6 +43443,9 @@
           "d.reddit.com": [
             "unknown"
           ],
+          "d2xrbzn1zw92la.cloudfront.net": [
+            "unknown"
+          ],
           "da.anythinktech.com": [
             "unknown"
           ],
@@ -44179,9 +44179,6 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "dl.delivery.mp.microsoft.com": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
-          "dl.steam.clngaa.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "dlgslb.cn": [
@@ -48757,6 +48754,9 @@
           ],
           "hye.comp.360os.com": [
             "unknown"
+          ],
+          "hygxbgd.com": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
           "hypercachenet.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -65388,6 +65388,9 @@
           "zaih.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "zaimanhua.com": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
           "zaixiankaoshi.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -66868,13 +66871,13 @@
         },
         {
           "url": "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json",
-          "raw_entries": 86,
-          "normalized_entries": 86,
+          "raw_entries": 89,
+          "normalized_entries": 89,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 86,
-            "output_entries": 86,
+            "input_entries": 89,
+            "output_entries": 89,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -66884,8 +66887,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 302,
-        "output_entries": 302,
+        "input_entries": 305,
+        "output_entries": 305,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -66893,12 +66896,12 @@
         "cidr_collapsed": 0
       },
       "output_entries_by_field": {
-        "domain": 107,
-        "domain_suffix": 176
+        "domain": 109,
+        "domain_suffix": 177
       },
       "provenance": {
-        "tracked_normalized_entries": 302,
-        "published_entries": 302,
+        "tracked_normalized_entries": 305,
+        "published_entries": 305,
         "published_entries_with_multiple_exact_sources": 3,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 3,
@@ -66918,7 +66921,7 @@
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-mega.srs": 7,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tmdb.srs": 4,
           "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/GoogleDrive.yaml": 4,
-          "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json": 86
+          "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json": 89
         },
         "source_pair_overlaps": [
           {
@@ -66957,8 +66960,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 290,
-        "output_entries": 283,
+        "input_entries": 293,
+        "output_entries": 286,
         "removed_entries": 7,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 7,
@@ -67035,6 +67038,12 @@
           ],
           "cf1.jmsooo.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-emby.srs"
+          ],
+          "client-update.akamai.steamstatic.com": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json"
+          ],
+          "client-update.fastly.steamstatic.com": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json"
           ],
           "cn.download.nvidia.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-nvidia.srs"
@@ -67379,6 +67388,9 @@
           ],
           "crates.io": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-rust.srs"
+          ],
+          "d2xrbzn1zw92la.cloudfront.net": [
+            "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json"
           ],
           "discordapp.net": [
             "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json"
@@ -76032,6 +76044,9 @@
           "clk1.top": [
             "unknown"
           ],
+          "clngaa.com": [
+            "unknown"
+          ],
           "clog.miguvideo.com": [
             "unknown"
           ],
@@ -78142,9 +78157,6 @@
             "unknown"
           ],
           "dl.delivery.mp.microsoft.com": [
-            "unknown"
-          ],
-          "dl.steam.clngaa.com": [
             "unknown"
           ],
           "dlgslb.cn": [
@@ -82780,6 +82792,9 @@
             "unknown"
           ],
           "hye.comp.360os.com": [
+            "unknown"
+          ],
+          "hygxbgd.com": [
             "unknown"
           ],
           "hypercachenet.com": [
@@ -99730,6 +99745,9 @@
             "unknown"
           ],
           "zaih.com": [
+            "unknown"
+          ],
+          "zaimanhua.com": [
             "unknown"
           ],
           "zaixiankaoshi.com": [
