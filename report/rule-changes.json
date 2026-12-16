@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T06:07:56Z",
-  "base_commit": "b4c20a9f858d2af84a1e4d84275676e413c6b0e0",
-  "summary": "direct@light +1/-1, filter-downloadKeywords@!cn +0/-1",
+  "generated_at": "2026-12-16T21:22:11Z",
+  "base_commit": "6a957c89bdefbb46f72d89ce0471f4a665cc7be0",
+  "summary": "adguard-blocker@mobile +3/-0, direct@light +7/-5, filter-downloadKeywords@!cn +3/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "status": "unchanged",
-      "added_count": 0,
+      "status": "changed",
+      "added_count": 3,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -19,9 +19,28 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
+          "added": [
+            {
+              "value": "dp-collect.elementagames.com",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            },
+            {
+              "value": "evt.red-conversion.com",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            },
+            {
+              "value": "log.elementagames.com",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 3,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -359,36 +378,97 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 1,
-      "removed_count": 1,
+      "added_count": 7,
+      "removed_count": 5,
       "fields": {
         "domain": {
           "added": [
             {
-              "value": "tr3.ysagin.top",
+              "value": "t1.torrentstream.org",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.cyberia.is",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.openface.co",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "www.all4nothin.net",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "removed": [],
-          "added_count": 1,
-          "removed_count": 0,
+          "removed": [
+            {
+              "value": "tr.abir.ga",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tr.burnabyhighstar.com",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.flatuslifir.is",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.xn--djrq4gl4hvoi.top",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "v2.iperson.xyz",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "added_count": 4,
+          "removed_count": 5,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
-          "removed": [
+          "added": [
             {
-              "value": "900.la",
+              "value": "dp-collect.elementagames.com",
               "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+                "unknown"
+              ]
+            },
+            {
+              "value": "evt.red-conversion.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "log.elementagames.com",
+              "sources": [
+                "unknown"
               ]
             }
           ],
-          "added_count": 0,
-          "removed_count": 1,
+          "removed": [],
+          "added_count": 3,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -485,8 +565,8 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 0,
-      "removed_count": 1,
+      "added_count": 3,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -497,17 +577,29 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
-          "removed": [
+          "added": [
             {
-              "value": "900.la",
+              "value": "dp-collect.elementagames.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "evt.red-conversion.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "log.elementagames.com",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "added_count": 0,
-          "removed_count": 1,
+          "removed": [],
+          "added_count": 3,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },

@@ -7967,7 +7967,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 1935
+      "carved_entries": 1938
     },
     {
       "pattern": {
@@ -8023,7 +8023,7 @@
       },
       "carved_from": "geosite-category-direct@light.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 908
+      "carved_entries": 911
     },
     {
       "pattern": {
@@ -11295,7 +11295,7 @@
     },
     "geosite-category-direct@light.json": {
       "removed": 43,
-      "carved": 1930
+      "carved": 1933
     },
     "geosite-category-download@!cn.json": {
       "removed": 3,
@@ -11303,7 +11303,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 10980
+      "carved": 10983
     }
   },
   "remaining": [],
@@ -30728,6 +30728,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-dp-collect.elementagames.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-dpfile.com",
       "before": "download",
       "after": null,
@@ -32625,6 +32631,12 @@
     },
     {
       "name": "archive-evt.mxplay.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-evt.red-conversion.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -46227,6 +46239,12 @@
     },
     {
       "name": "archive-log.easy39.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-log.elementagames.com",
       "before": "download",
       "after": null,
       "reason": "correction"

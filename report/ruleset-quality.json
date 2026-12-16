@@ -9,8 +9,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
-          "raw_entries": 1385,
-          "normalized_entries": 1240
+          "raw_entries": 1388,
+          "normalized_entries": 1243
         },
         {
           "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
@@ -21,16 +21,16 @@
       "merge_deduplication": {},
       "output_entries_by_field": {
         "domain_regex": 129,
-        "domain_suffix": 1942
+        "domain_suffix": 1945
       },
       "provenance": {
-        "tracked_normalized_entries": 2087,
-        "published_entries": 2071,
+        "tracked_normalized_entries": 2090,
+        "published_entries": 2074,
         "published_entries_with_multiple_exact_sources": 74,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 74,
         "source_output_contribution": {
-          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1233,
+          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1236,
           "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt": 912
         },
         "source_pair_overlaps": [
@@ -446,8 +446,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 2071,
-        "output_entries": 2071,
+        "input_entries": 2074,
+        "output_entries": 2074,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -2467,6 +2467,9 @@
           "downloadxml.changhong.upgrade2.huan.tv": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
+          "dp-collect.elementagames.com": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+          ],
           "dragate-in-dc.heytapmobile.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
@@ -2755,6 +2758,9 @@
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "evt.mxplay.com": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+          ],
+          "evt.red-conversion.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "experiment.pixverse.ai": [
@@ -3568,6 +3574,9 @@
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "log.easy39.com": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+          ],
+          "log.elementagames.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "log.espn.com": [
@@ -32267,13 +32276,13 @@
         },
         {
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json",
-          "raw_entries": 123,
-          "normalized_entries": 123,
+          "raw_entries": 122,
+          "normalized_entries": 122,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 123,
-            "output_entries": 123,
+            "input_entries": 122,
+            "output_entries": 122,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32283,8 +32292,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10070,
-        "output_entries": 10070,
+        "input_entries": 10069,
+        "output_entries": 10069,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32292,13 +32301,13 @@
         "cidr_collapsed": 0
       },
       "output_entries_by_field": {
-        "domain": 664,
+        "domain": 663,
         "domain_regex": 10,
         "domain_suffix": 8839
       },
       "provenance": {
-        "tracked_normalized_entries": 10070,
-        "published_entries": 10070,
+        "tracked_normalized_entries": 10069,
+        "published_entries": 10069,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
@@ -32309,7 +32318,7 @@
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
-          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 123
+          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 122
         },
         "source_pair_overlaps": [
           {
@@ -32403,8 +32412,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10050,
-        "output_entries": 9513,
+        "input_entries": 10049,
+        "output_entries": 9512,
         "removed_entries": 537,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 76,
@@ -34057,6 +34066,9 @@
           "t1.itrus.su": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
+          "t1.torrentstream.org": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
           "t2.itrus.su": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -34090,13 +34102,7 @@
           "tr.abiir.top": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
-          "tr.abir.ga": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
           "tr.btube3.com": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "tr.burnabyhighstar.com": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tr.highstar.shop": [
@@ -34144,6 +34150,9 @@
           "tracker.corpscorp.online": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
+          "tracker.cyberia.is": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
           "tracker.dhitechnical.com": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -34166,9 +34175,6 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.filemail.com": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "tracker.flatuslifir.is": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.fnix.net": [
@@ -34214,6 +34220,9 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.okade.pro": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
+          "tracker.openface.co": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.opentrackr.com": [
@@ -34274,9 +34283,6 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.willy.pro": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "tracker.xn--djrq4gl4hvoi.top": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.yume-hatsuyuki.moe": [
@@ -34348,9 +34354,6 @@
           "upp.itunes.apple.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
-          "v2.iperson.xyz": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
           "v6test.ipgg.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -34395,6 +34398,9 @@
           ],
           "www-googletagmanager.l.google.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "www.all4nothin.net": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "www.apple.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -44562,6 +44568,9 @@
           "downyi.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "dp-collect.elementagames.com": [
+            "unknown"
+          ],
           "dpfile.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -45526,6 +45535,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "evt.mxplay.com": [
+            "unknown"
+          ],
+          "evt.red-conversion.com": [
             "unknown"
           ],
           "ewdcloud.com": [
@@ -52621,6 +52633,9 @@
             "unknown"
           ],
           "log.easy39.com": [
+            "unknown"
+          ],
+          "log.elementagames.com": [
             "unknown"
           ],
           "log.espn.com": [
@@ -78540,6 +78555,9 @@
           "downyi.com": [
             "unknown"
           ],
+          "dp-collect.elementagames.com": [
+            "unknown"
+          ],
           "dpfile.com": [
             "unknown"
           ],
@@ -79552,6 +79570,9 @@
             "unknown"
           ],
           "evt.mxplay.com": [
+            "unknown"
+          ],
+          "evt.red-conversion.com": [
             "unknown"
           ],
           "ewdcloud.com": [
@@ -86731,6 +86752,9 @@
             "unknown"
           ],
           "log.easy39.com": [
+            "unknown"
+          ],
+          "log.elementagames.com": [
             "unknown"
           ],
           "log.espn.com": [
@@ -101050,10 +101074,10 @@
   "published_inventory": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "entries": 2071,
+      "entries": 2074,
       "entries_by_field": {
         "domain_regex": 129,
-        "domain_suffix": 1942
+        "domain_suffix": 1945
       }
     },
     {
