@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T10:19:36Z",
-  "base_commit": "865949171f236caedad90e9078f57fcf437cb9f1",
-  "summary": "direct@light +7/-2",
+  "generated_at": "2026-12-16T06:07:56Z",
+  "base_commit": "b4c20a9f858d2af84a1e4d84275676e413c6b0e0",
+  "summary": "direct@light +1/-1, filter-downloadKeywords@!cn +0/-1",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -359,78 +359,36 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 7,
-      "removed_count": 2,
+      "added_count": 1,
+      "removed_count": 1,
       "fields": {
         "domain": {
           "added": [
-            {
-              "value": "edgev.duckdns.org",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "hidden.torrentonline.cc",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "opentracker.lain.moscow",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "opentracker2.lain.moscow",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.linvk.com",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.zhuqiy.com",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "udp.tracker.linvk.com",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "removed": [
             {
               "value": "tr3.ysagin.top",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
-            },
-            {
-              "value": "tracker.alt.cx",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
             }
           ],
-          "added_count": 7,
-          "removed_count": 2,
+          "removed": [],
+          "added_count": 1,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
           "added": [],
-          "removed": [],
+          "removed": [
+            {
+              "value": "900.la",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            }
+          ],
           "added_count": 0,
-          "removed_count": 0,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -526,9 +484,9 @@
     },
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
-      "status": "unchanged",
+      "status": "changed",
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 1,
       "fields": {
         "domain": {
           "added": [],
@@ -540,9 +498,16 @@
         },
         "domain_suffix": {
           "added": [],
-          "removed": [],
+          "removed": [
+            {
+              "value": "900.la",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
           "added_count": 0,
-          "removed_count": 0,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },

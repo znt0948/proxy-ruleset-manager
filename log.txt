@@ -1,7 +1,7 @@
-2026-12-15 10:15:35,150 - INFO - adguard-blocker@mobile 跳过 84 条 sing-box DNS 规则不支持的 AdGuard 条目
-2026-12-15 10:15:35,151 - INFO - adguard-blocker@mobile AdGuard DNS 优化: 2380 -> 2071，完全重复 78，后缀覆盖精确规则 0，后缀覆盖后缀规则 84
-2026-12-15 10:15:35,621 - INFO - blocker-httpdns 规则整理完成:
-2026-12-15 10:15:35,621 - INFO - 类型: geosite
+2026-12-16 06:04:24,137 - INFO - adguard-blocker@mobile 跳过 84 条 sing-box DNS 规则不支持的 AdGuard 条目
+2026-12-16 06:04:24,137 - INFO - adguard-blocker@mobile AdGuard DNS 优化: 2380 -> 2071，完全重复 78，后缀覆盖精确规则 0，后缀覆盖后缀规则 84
+2026-12-16 06:04:24,620 - INFO - blocker-httpdns 规则整理完成:
+2026-12-16 06:04:24,620 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 34
 规则分析:
@@ -14,7 +14,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:35,621 - INFO - 类型: geoip
+2026-12-16 06:04:24,620 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 41
 规则分析:
@@ -27,8 +27,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:35,746 - INFO - blocker-trash@mobile 规则整理完成:
-2026-12-15 10:15:35,746 - INFO - 类型: geosite
+2026-12-16 06:04:24,741 - INFO - blocker-trash@mobile 规则整理完成:
+2026-12-16 06:04:24,741 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 30
 规则分析:
@@ -41,8 +41,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:35,747 - INFO - category-continuous 规则整理完成:
-2026-12-15 10:15:35,747 - INFO - 类型: geosite
+2026-12-16 06:04:24,742 - INFO - category-continuous 规则整理完成:
+2026-12-16 06:04:24,742 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 19
 规则分析:
@@ -55,13 +55,13 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:40,263 - INFO - category-direct@light 规则整理完成:
-2026-12-15 10:15:40,263 - INFO - 类型: geosite
+2026-12-16 06:04:26,286 - INFO - category-direct@light 规则整理完成:
+2026-12-16 06:04:26,286 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 10070
 规则分析:
-  domain 条目数: 759
-  domain_suffix 条目数: 9301
+  domain 条目数: 760
+  domain_suffix 条目数: 9300
   ip_cidr 条目数: 0
   process_name 条目数: 0
   domain_regex 条目数: 10
@@ -69,7 +69,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:40,263 - INFO - 类型: geoip
+2026-12-16 06:04:26,286 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 8168
 规则分析:
@@ -82,8 +82,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:42,541 - INFO - category-download@!cn 规则整理完成:
-2026-12-15 10:15:42,541 - INFO - 类型: geosite
+2026-12-16 06:04:28,614 - INFO - category-download@!cn 规则整理完成:
+2026-12-16 06:04:28,614 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 305
 规则分析:
@@ -96,7 +96,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:42,541 - INFO - 类型: geoip
+2026-12-16 06:04:28,614 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 1
 规则分析:
@@ -109,8 +109,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:42,694 - INFO - filter-downloadKeywords@!cn 规则整理完成:
-2026-12-15 10:15:42,694 - INFO - 类型: geosite
+2026-12-16 06:04:28,738 - INFO - filter-downloadKeywords@!cn 规则整理完成:
+2026-12-16 06:04:28,738 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 19
 规则分析:
@@ -123,18 +123,18 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-15 10:15:42,694 - INFO - 处理类别：geosite-category-continuous
-2026-12-15 10:15:42,694 - INFO - 跳过处理 geosite-category-continuous，因为没有 @cn 或 @!cn 文件
-2026-12-15 10:15:42,694 - INFO - 处理类别：geosite-category-direct
-2026-12-15 10:15:42,694 - INFO - 跳过处理 geosite-category-direct，因为没有全体文件
-2026-12-15 10:15:42,694 - INFO - 处理类别：geoip-category-direct
-2026-12-15 10:15:42,695 - INFO - 跳过处理 geoip-category-direct，因为没有全体文件
-2026-12-15 10:15:42,695 - INFO - 处理类别：geoip-category-download
-2026-12-15 10:15:42,695 - INFO - 跳过处理 geoip-category-download，因为没有全体文件
-2026-12-15 10:15:42,695 - INFO - 处理类别：geosite-category-download
-2026-12-15 10:15:42,695 - INFO - 跳过处理 geosite-category-download，因为没有全体文件
-2026-12-15 10:15:42,808 - INFO - [classification correction] geosite-category-direct@light.json: domain 删除 20 条，domain_suffix 删除 0 条
-2026-12-15 10:15:42,809 - INFO - [classification correction] geosite-filter-downloadKeywords@!cn.json: domain 删除 3 条，domain_suffix 删除 0 条
-2026-12-15 10:15:42,811 - INFO - [classification correction] geosite-category-download@!cn.json: domain 删除 2 条，domain_suffix 删除 10 条
-2026-12-15 10:17:04,477 - INFO - [classification correction] geosite-category-download@!cn.json: final exact-domain exclusions applied
-2026-12-15 10:19:36,696 - INFO - 规则变更报告已生成: direct@light +7/-2
+2026-12-16 06:04:28,739 - INFO - 处理类别：geosite-category-continuous
+2026-12-16 06:04:28,739 - INFO - 跳过处理 geosite-category-continuous，因为没有 @cn 或 @!cn 文件
+2026-12-16 06:04:28,739 - INFO - 处理类别：geosite-category-direct
+2026-12-16 06:04:28,739 - INFO - 跳过处理 geosite-category-direct，因为没有全体文件
+2026-12-16 06:04:28,739 - INFO - 处理类别：geoip-category-direct
+2026-12-16 06:04:28,739 - INFO - 跳过处理 geoip-category-direct，因为没有全体文件
+2026-12-16 06:04:28,739 - INFO - 处理类别：geoip-category-download
+2026-12-16 06:04:28,739 - INFO - 跳过处理 geoip-category-download，因为没有全体文件
+2026-12-16 06:04:28,739 - INFO - 处理类别：geosite-category-download
+2026-12-16 06:04:28,739 - INFO - 跳过处理 geosite-category-download，因为没有全体文件
+2026-12-16 06:04:28,835 - INFO - [classification correction] geosite-category-direct@light.json: domain 删除 20 条，domain_suffix 删除 0 条
+2026-12-16 06:04:28,836 - INFO - [classification correction] geosite-filter-downloadKeywords@!cn.json: domain 删除 3 条，domain_suffix 删除 0 条
+2026-12-16 06:04:28,838 - INFO - [classification correction] geosite-category-download@!cn.json: domain 删除 2 条，domain_suffix 删除 10 条
+2026-12-16 06:05:41,363 - INFO - [classification correction] geosite-category-download@!cn.json: final exact-domain exclusions applied
+2026-12-16 06:07:56,050 - INFO - 规则变更报告已生成: direct@light +1/-1, filter-downloadKeywords@!cn +0/-1
