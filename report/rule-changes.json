@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T18:05:13Z",
-  "base_commit": "d11fabea37c77e87b70bc7ba9432dd4a53ebbe8e",
-  "summary": "no changes",
+  "generated_at": "2026-12-18T17:54:04Z",
+  "base_commit": "765f1eccbaea06c00290c2478257a9dbe51c3fa5",
+  "summary": "adguard-blocker@mobile +2/-1, direct@light +11/-4, filter-downloadKeywords@!cn +5/-1",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "status": "unchanged",
-      "added_count": 0,
-      "removed_count": 0,
+      "status": "changed",
+      "added_count": 2,
+      "removed_count": 1,
       "fields": {
         "domain": {
           "added": [],
@@ -19,10 +19,24 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "hermes-api.learnings.ai",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "lklfwu-inapps.appsflyersdk.com",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            }
+          ],
+          "added_count": 1,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -35,9 +49,16 @@
           "removed_truncated": false
         },
         "domain_regex": {
-          "added": [],
+          "added": [
+            {
+              "value": "\\-inapps\\.appsflyersdk\\.com$",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 1,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -358,23 +379,111 @@
     },
     {
       "ruleset": "geosite-category-direct@light",
-      "status": "unchanged",
-      "added_count": 0,
-      "removed_count": 0,
+      "status": "changed",
+      "added_count": 11,
+      "removed_count": 4,
       "fields": {
         "domain": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "amp-api-edge.media.apple.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "sandbox.itunes.apple.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "tr.abir.ga",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tr.burnabyhighstar.com",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.plx.im",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.theoks.net",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "v2.iperson.xyz",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "edgev.duckdns.org",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "hidden.torrentonline.cc",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "www.all4nothin.net",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "added_count": 7,
+          "removed_count": 3,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "appmiaoda.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "moark.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "tabbit.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "lklfwu-inapps.appsflyersdk.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "added_count": 3,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -387,9 +496,16 @@
           "removed_truncated": false
         },
         "domain_regex": {
-          "added": [],
+          "added": [
+            {
+              "value": "\\-inapps\\.appsflyersdk\\.com$",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 1,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -470,9 +586,9 @@
     },
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
-      "status": "unchanged",
-      "added_count": 0,
-      "removed_count": 0,
+      "status": "changed",
+      "added_count": 5,
+      "removed_count": 1,
       "fields": {
         "domain": {
           "added": [],
@@ -483,10 +599,42 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "appmiaoda.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "hermes-api.learnings.ai",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "moark.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tabbit.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "lklfwu-inapps.appsflyersdk.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
+          "added_count": 4,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -499,9 +647,16 @@
           "removed_truncated": false
         },
         "domain_regex": {
-          "added": [],
+          "added": [
+            {
+              "value": "\\-inapps\\.appsflyersdk\\.com$",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 1,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false

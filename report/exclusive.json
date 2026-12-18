@@ -8007,7 +8007,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "geosite-category-direct@light.json",
-      "carved_entries": 8806
+      "carved_entries": 8809
     },
     {
       "pattern": {
@@ -8023,7 +8023,7 @@
       },
       "carved_from": "geosite-category-direct@light.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 911
+      "carved_entries": 910
     },
     {
       "pattern": {
@@ -8928,6 +8928,16 @@
     {
       "pattern": {
         "domain_regex": "\\-datareceiver\\.aki\\-game\\.net$"
+      },
+      "kept_in": "adguard-blocker@mobile.json",
+      "excluded_from": "geosite-category-direct@light.json",
+      "overlapping_pattern": {
+        "domain_regex": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+      }
+    },
+    {
+      "pattern": {
+        "domain_regex": "\\-inapps\\.appsflyersdk\\.com$"
       },
       "kept_in": "adguard-blocker@mobile.json",
       "excluded_from": "geosite-category-direct@light.json",
@@ -10781,6 +10791,16 @@
     },
     {
       "pattern": {
+        "domain_regex": "\\-inapps\\.appsflyersdk\\.com$"
+      },
+      "kept_in": "adguard-blocker@mobile.json",
+      "excluded_from": "geosite-filter-downloadKeywords@!cn.json",
+      "overlapping_pattern": {
+        "domain_keyword": "1fichier"
+      }
+    },
+    {
+      "pattern": {
         "domain_regex": "\\-logsdk\\.kwai\\-pro\\.com$"
       },
       "kept_in": "adguard-blocker@mobile.json",
@@ -11303,7 +11323,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 10983
+      "carved": 10987
     }
   },
   "remaining": [],
@@ -18921,6 +18941,12 @@
     },
     {
       "name": "archive-appmetrica.yandex.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-appmiaoda.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -37076,6 +37102,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-hermes-api.learnings.ai",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-hero.com",
       "before": "download",
       "after": null,
@@ -40185,12 +40217,6 @@
     },
     {
       "name": "archive-inapps.appsflyer.com",
-      "before": "download",
-      "after": null,
-      "reason": "correction"
-    },
-    {
-      "name": "archive-inapps.appsflyersdk.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -46028,12 +46054,6 @@
       "reason": "correction"
     },
     {
-      "name": "archive-lklfwu-inapps.appsflyersdk.com",
-      "before": "download",
-      "after": null,
-      "reason": "correction"
-    },
-    {
       "name": "archive-llsapp.com",
       "before": "download",
       "after": null,
@@ -48981,6 +49001,12 @@
     },
     {
       "name": "archive-moai-dev-samsung.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-moark.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -59115,6 +59141,12 @@
     },
     {
       "name": "archive-t9tms.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-tabbit.com",
       "before": "download",
       "after": null,
       "reason": "correction"
