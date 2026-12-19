@@ -8007,7 +8007,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "geosite-category-direct@light.json",
-      "carved_entries": 8809
+      "carved_entries": 8811
     },
     {
       "pattern": {
@@ -11323,7 +11323,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 10987
+      "carved": 10989
     }
   },
   "remaining": [],
@@ -33581,6 +33581,18 @@
     },
     {
       "name": "archive-fjsen.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-flashcat.cloud",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-flashduty.com",
       "before": "download",
       "after": null,
       "reason": "correction"
