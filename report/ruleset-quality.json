@@ -32215,13 +32215,13 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "raw_entries": 9690,
-          "normalized_entries": 9690,
+          "raw_entries": 9724,
+          "normalized_entries": 9724,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 9690,
-            "output_entries": 9690,
+            "input_entries": 9724,
+            "output_entries": 9724,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32295,8 +32295,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10079,
-        "output_entries": 10079,
+        "input_entries": 10113,
+        "output_entries": 10113,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32306,18 +32306,18 @@
       "output_entries_by_field": {
         "domain": 668,
         "domain_regex": 10,
-        "domain_suffix": 8844
+        "domain_suffix": 8876
       },
       "provenance": {
-        "tracked_normalized_entries": 10079,
-        "published_entries": 10079,
+        "tracked_normalized_entries": 10113,
+        "published_entries": 10113,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
         "source_output_contribution": {
           "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 67,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs": 133,
-          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9690,
+          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9724,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
@@ -32415,12 +32415,12 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10059,
-        "output_entries": 9522,
-        "removed_entries": 537,
+        "input_entries": 10093,
+        "output_entries": 9554,
+        "removed_entries": 539,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 76,
-        "suffix_covered_by_suffix": 461,
+        "suffix_covered_by_suffix": 463,
         "cidr_collapsed": 0
       },
       "source_entries": {
@@ -37962,6 +37962,12 @@
           "anfensi.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "anfutong.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "anfutong.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "anhuinews.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -39416,6 +39422,12 @@
           ],
           "beha.ksmobile.com": [
             "unknown"
+          ],
+          "beibao.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "beibao.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "beie.org": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -45999,6 +46011,9 @@
           "fimmu.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "financialsoccer.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "finchina.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -48078,6 +48093,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "hiu58.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "hivoice.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "hiwifi.com": [
@@ -53364,6 +53382,12 @@
           "mashort.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "mastercard.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "mastercard.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "matk.temu.com": [
             "unknown"
           ],
@@ -53915,6 +53939,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "mil.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "mimo.xiaomi.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "minapp.com": [
@@ -55896,6 +55923,24 @@
           "payload.adadapted.com": [
             "unknown"
           ],
+          "paypal.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "paypal.net.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "paypal.org.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "paypalcommunity.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "paypalhere.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "paypalhere.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "pbccrc.org.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -56376,10 +56421,25 @@
           "ppxvod.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "practicalmoneyskills.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "practicalmoneyskills.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "prestodb-china.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "prestodb.net.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "priceless.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "pricelessbeijing.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "pricelessbeijing.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "primeday.cn": [
@@ -59202,6 +59262,9 @@
           "steamserver.net": [
             "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
           ],
+          "stepfun.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "stg-apigw.samsungdmroute.com": [
             "unknown"
           ],
@@ -61179,6 +61242,9 @@
           "traveldaily.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "travelex.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "travelsky.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -61875,6 +61941,9 @@
           "unisoc.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "unisound.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "unispc.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -62342,6 +62411,24 @@
           ],
           "virusinfo-cloudscan-cn.heytapmobi.com": [
             "unknown"
+          ],
+          "visa.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "visa.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "visainfinite.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "visapay.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "visaplatinum.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "visaplatinum.com.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "vistopia.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -64329,6 +64416,9 @@
           "xn--9krt00a": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "xn--bnq297cix3a.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "xn--ces58mzziik1c.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -64372,6 +64462,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "xnpic.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "xoom.net.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "xopenbeta.com": [
@@ -65320,6 +65413,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "yunzhijia.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "yunzhisheng.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "yunzhuxue.com": [
@@ -71817,6 +71913,12 @@
           "anfensi.com": [
             "unknown"
           ],
+          "anfutong.cn": [
+            "unknown"
+          ],
+          "anfutong.com.cn": [
+            "unknown"
+          ],
           "anhuinews.com": [
             "unknown"
           ],
@@ -73342,6 +73444,12 @@
             "unknown"
           ],
           "beha.ksmobile.com": [
+            "unknown"
+          ],
+          "beibao.cn": [
+            "unknown"
+          ],
+          "beibao.com.cn": [
             "unknown"
           ],
           "beie.org": [
@@ -80052,6 +80160,9 @@
           "fimmu.com": [
             "unknown"
           ],
+          "financialsoccer.com.cn": [
+            "unknown"
+          ],
           "finchina.com": [
             "unknown"
           ],
@@ -82138,6 +82249,9 @@
             "unknown"
           ],
           "hiu58.cn": [
+            "unknown"
+          ],
+          "hivoice.cn": [
             "unknown"
           ],
           "hiwifi.com": [
@@ -87561,6 +87675,12 @@
           "mashort.cn": [
             "unknown"
           ],
+          "mastercard.cn": [
+            "unknown"
+          ],
+          "mastercard.com.cn": [
+            "unknown"
+          ],
           "matk.temu.com": [
             "unknown"
           ],
@@ -88132,6 +88252,9 @@
             "unknown"
           ],
           "mil.cn": [
+            "unknown"
+          ],
+          "mimo.xiaomi.com": [
             "unknown"
           ],
           "minapp.com": [
@@ -90129,6 +90252,24 @@
           "payload.adadapted.com": [
             "unknown"
           ],
+          "paypal.com.cn": [
+            "unknown"
+          ],
+          "paypal.net.cn": [
+            "unknown"
+          ],
+          "paypal.org.cn": [
+            "unknown"
+          ],
+          "paypalcommunity.cn": [
+            "unknown"
+          ],
+          "paypalhere.cn": [
+            "unknown"
+          ],
+          "paypalhere.com.cn": [
+            "unknown"
+          ],
           "pbccrc.org.cn": [
             "unknown"
           ],
@@ -90618,6 +90759,12 @@
           "ppxvod.com": [
             "unknown"
           ],
+          "practicalmoneyskills.cn": [
+            "unknown"
+          ],
+          "practicalmoneyskills.com.cn": [
+            "unknown"
+          ],
           "prebid-server-canary.ifunny.co": [
             "unknown"
           ],
@@ -90628,6 +90775,15 @@
             "unknown"
           ],
           "preview-collector.scopely.io": [
+            "unknown"
+          ],
+          "priceless.com.cn": [
+            "unknown"
+          ],
+          "pricelessbeijing.cn": [
+            "unknown"
+          ],
+          "pricelessbeijing.com.cn": [
             "unknown"
           ],
           "primeday.cn": [
@@ -93516,6 +93672,9 @@
           "steamserver.net": [
             "unknown"
           ],
+          "stepfun.com": [
+            "unknown"
+          ],
           "stg-apigw.samsungdmroute.com": [
             "unknown"
           ],
@@ -95541,6 +95700,9 @@
           "traveldaily.cn": [
             "unknown"
           ],
+          "travelex.com.cn": [
+            "unknown"
+          ],
           "travelsky.com.cn": [
             "unknown"
           ],
@@ -96228,6 +96390,9 @@
           "unisoc.com": [
             "unknown"
           ],
+          "unisound.com": [
+            "unknown"
+          ],
           "unispc.com": [
             "unknown"
           ],
@@ -96709,6 +96874,24 @@
             "unknown"
           ],
           "virusinfo-cloudscan-cn.heytapmobi.com": [
+            "unknown"
+          ],
+          "visa.cn": [
+            "unknown"
+          ],
+          "visa.com.cn": [
+            "unknown"
+          ],
+          "visainfinite.cn": [
+            "unknown"
+          ],
+          "visapay.cn": [
+            "unknown"
+          ],
+          "visaplatinum.cn": [
+            "unknown"
+          ],
+          "visaplatinum.com.cn": [
             "unknown"
           ],
           "visit-server.inmobi-choice.io": [
@@ -98712,6 +98895,9 @@
           "xn--9krt00a": [
             "unknown"
           ],
+          "xn--bnq297cix3a.cn": [
+            "unknown"
+          ],
           "xn--ces58mzziik1c.com": [
             "unknown"
           ],
@@ -98755,6 +98941,9 @@
             "unknown"
           ],
           "xnpic.com": [
+            "unknown"
+          ],
+          "xoom.net.cn": [
             "unknown"
           ],
           "xopenbeta.com": [
@@ -99703,6 +99892,9 @@
             "unknown"
           ],
           "yunzhijia.com": [
+            "unknown"
+          ],
+          "yunzhisheng.cn": [
             "unknown"
           ],
           "yunzhuxue.com": [

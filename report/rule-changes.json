@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T17:18:49Z",
-  "base_commit": "9575a0b4c4dae57e2bd48a72ae6d4bc65aceca8c",
-  "summary": "direct@light +6/-3, filter-downloadKeywords@!cn +2/-0",
+  "generated_at": "2026-12-20T17:32:21Z",
+  "base_commit": "258625ff8c61185298fd443b4a1338934e0db439",
+  "summary": "direct@light +32/-0, filter-downloadKeywords@!cn +32/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -359,78 +359,214 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 6,
-      "removed_count": 3,
+      "added_count": 32,
+      "removed_count": 0,
       "fields": {
         "domain": {
-          "added": [
-            {
-              "value": "edgev.duckdns.org",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "hidden.torrentonline.cc",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.flatuslifir.is",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.xn--djrq4gl4hvoi.top",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "anime-tracker.aruku.kro.kr",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.linvk.com",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.plx.im",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "added_count": 4,
-          "removed_count": 3,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
           "added": [
             {
-              "value": "flashcat.cloud",
+              "value": "anfutong.cn",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             },
             {
-              "value": "flashduty.com",
+              "value": "anfutong.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "beibao.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "beibao.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "financialsoccer.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "hivoice.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "mastercard.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "mastercard.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "mimo.xiaomi.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "paypal.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "paypal.net.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "paypal.org.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "paypalcommunity.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "paypalhere.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "paypalhere.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "practicalmoneyskills.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "practicalmoneyskills.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "priceless.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "pricelessbeijing.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "pricelessbeijing.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "stepfun.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "travelex.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "unisound.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "visa.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "visa.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "visainfinite.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "visapay.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "visaplatinum.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "visaplatinum.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xn--bnq297cix3a.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xoom.net.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yunzhisheng.cn",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             }
           ],
           "removed": [],
-          "added_count": 2,
+          "added_count": 32,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -528,7 +664,7 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 2,
+      "added_count": 32,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -542,20 +678,200 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "flashcat.cloud",
+              "value": "anfutong.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "flashduty.com",
+              "value": "anfutong.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "beibao.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "beibao.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "financialsoccer.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "hivoice.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mastercard.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mastercard.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mimo.xiaomi.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "paypal.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "paypal.net.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "paypal.org.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "paypalcommunity.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "paypalhere.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "paypalhere.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "practicalmoneyskills.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "practicalmoneyskills.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "priceless.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "pricelessbeijing.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "pricelessbeijing.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "stepfun.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "travelex.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "unisound.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "visa.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "visa.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "visainfinite.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "visapay.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "visaplatinum.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "visaplatinum.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xn--bnq297cix3a.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xoom.net.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yunzhisheng.cn",
               "sources": [
                 "unknown"
               ]
             }
           ],
           "removed": [],
-          "added_count": 2,
+          "added_count": 32,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
