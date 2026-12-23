@@ -1,14 +1,14 @@
-2026-12-22 18:38:42,911 - INFO - adguard-blocker@default AdGuard DNS 优化: 230221 -> 230212，完全重复 0，后缀覆盖精确规则 0，后缀覆盖后缀规则 0
-2026-12-22 18:39:03,972 - INFO - adguard-blocker@laptop AdGuard DNS 优化: 469555 -> 365553，完全重复 85955，后缀覆盖精确规则 0，后缀覆盖后缀规则 18024
-2026-12-22 18:39:05,853 - INFO - adguard-blocker@mobile 跳过 84 条 sing-box DNS 规则不支持的 AdGuard 条目
-2026-12-22 18:39:05,853 - INFO - adguard-blocker@mobile AdGuard DNS 优化: 2384 -> 2075，完全重复 78，后缀覆盖精确规则 0，后缀覆盖后缀规则 84
-2026-12-22 18:39:23,852 - INFO - adguard-blocker@pc AdGuard DNS 优化: 496509 -> 335662，完全重复 146573，后缀覆盖精确规则 0，后缀覆盖后缀规则 14247
-2026-12-22 18:39:27,475 - INFO - adguard-blocker@privacy 跳过 25228 条 sing-box DNS 规则不支持的 AdGuard 条目
-2026-12-22 18:39:27,475 - INFO - adguard-blocker@privacy AdGuard DNS 优化: 89522 -> 45595，完全重复 98，后缀覆盖精确规则 6，后缀覆盖后缀规则 28
-2026-12-22 18:39:51,627 - INFO - adguard-blocker@router 跳过 743 条 sing-box DNS 规则不支持的 AdGuard 条目
-2026-12-22 18:39:51,627 - INFO - adguard-blocker@router AdGuard DNS 优化: 607876 -> 461450，完全重复 126669，后缀覆盖精确规则 0，后缀覆盖后缀规则 18477
-2026-12-22 18:39:54,076 - INFO - blocker-httpdns 规则整理完成:
-2026-12-22 18:39:54,076 - INFO - 类型: geosite
+2026-12-23 18:32:42,561 - INFO - adguard-blocker@default AdGuard DNS 优化: 230219 -> 230210，完全重复 0，后缀覆盖精确规则 0，后缀覆盖后缀规则 0
+2026-12-23 18:33:02,661 - INFO - adguard-blocker@laptop AdGuard DNS 优化: 470119 -> 366259，完全重复 85823，后缀覆盖精确规则 0，后缀覆盖后缀规则 18014
+2026-12-23 18:33:04,377 - INFO - adguard-blocker@mobile 跳过 84 条 sing-box DNS 规则不支持的 AdGuard 条目
+2026-12-23 18:33:04,377 - INFO - adguard-blocker@mobile AdGuard DNS 优化: 2384 -> 2075，完全重复 78，后缀覆盖精确规则 0，后缀覆盖后缀规则 84
+2026-12-23 18:33:22,055 - INFO - adguard-blocker@pc AdGuard DNS 优化: 497078 -> 335929，完全重复 146734，后缀覆盖精确规则 0，后缀覆盖后缀规则 14388
+2026-12-23 18:33:25,931 - INFO - adguard-blocker@privacy 跳过 25242 条 sing-box DNS 规则不支持的 AdGuard 条目
+2026-12-23 18:33:25,931 - INFO - adguard-blocker@privacy AdGuard DNS 优化: 89548 -> 45605，完全重复 98，后缀覆盖精确规则 6，后缀覆盖后缀规则 28
+2026-12-23 18:33:49,545 - INFO - adguard-blocker@router 跳过 743 条 sing-box DNS 规则不支持的 AdGuard 条目
+2026-12-23 18:33:49,545 - INFO - adguard-blocker@router AdGuard DNS 优化: 608326 -> 460765，完全重复 127817，后缀覆盖精确规则 0，后缀覆盖后缀规则 18464
+2026-12-23 18:33:51,759 - INFO - blocker-httpdns 规则整理完成:
+2026-12-23 18:33:51,759 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 34
 规则分析:
@@ -21,7 +21,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:39:54,076 - INFO - 类型: geoip
+2026-12-23 18:33:51,759 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 41
 规则分析:
@@ -34,8 +34,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:39:54,445 - INFO - blocker-rejectApp@amos 规则整理完成:
-2026-12-22 18:39:54,445 - INFO - 类型: process
+2026-12-23 18:33:51,959 - INFO - blocker-rejectApp@amos 规则整理完成:
+2026-12-23 18:33:51,959 - INFO - 类型: process
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 31
 规则分析:
@@ -48,8 +48,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:39:56,991 - INFO - blocker-trash 规则整理完成:
-2026-12-22 18:39:56,991 - INFO - 类型: geosite
+2026-12-23 18:33:54,249 - INFO - blocker-trash 规则整理完成:
+2026-12-23 18:33:54,249 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 122795
 规则分析:
@@ -62,8 +62,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:39:57,088 - INFO - blocker-trash@mobile 规则整理完成:
-2026-12-22 18:39:57,088 - INFO - 类型: geosite
+2026-12-23 18:33:54,319 - INFO - blocker-trash@mobile 规则整理完成:
+2026-12-23 18:33:54,319 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 30
 规则分析:
@@ -76,13 +76,13 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:08,079 - INFO - category-direct 规则整理完成:
-2026-12-22 18:40:08,079 - INFO - 类型: geosite
+2026-12-23 18:34:06,518 - INFO - category-direct 规则整理完成:
+2026-12-23 18:34:06,518 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
-剩余规则总数: 144556
+剩余规则总数: 144509
 规则分析:
-  domain 条目数: 779
-  domain_suffix 条目数: 143767
+  domain 条目数: 778
+  domain_suffix 条目数: 143721
   ip_cidr 条目数: 0
   process_name 条目数: 0
   domain_regex 条目数: 10
@@ -90,7 +90,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:08,079 - INFO - 类型: geoip
+2026-12-23 18:34:06,518 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 10746
 规则分析:
@@ -103,12 +103,12 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:09,362 - INFO - category-direct@light 规则整理完成:
-2026-12-22 18:40:09,362 - INFO - 类型: geosite
+2026-12-23 18:34:07,440 - INFO - category-direct@light 规则整理完成:
+2026-12-23 18:34:07,440 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
-剩余规则总数: 10085
+剩余规则总数: 10084
 规则分析:
-  domain 条目数: 759
+  domain 条目数: 758
   domain_suffix 条目数: 9316
   ip_cidr 条目数: 0
   process_name 条目数: 0
@@ -117,7 +117,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:09,362 - INFO - 类型: geoip
+2026-12-23 18:34:07,440 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 8168
 规则分析:
@@ -130,8 +130,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:12,895 - INFO - category-download@!cn 规则整理完成:
-2026-12-22 18:40:12,895 - INFO - 类型: geosite
+2026-12-23 18:34:10,144 - INFO - category-download@!cn 规则整理完成:
+2026-12-23 18:34:10,144 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 292
 规则分析:
@@ -144,7 +144,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:12,895 - INFO - 类型: geoip
+2026-12-23 18:34:10,144 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 1
 规则分析:
@@ -157,8 +157,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:13,109 - INFO - category-nsfw@!cn 规则整理完成:
-2026-12-22 18:40:13,110 - INFO - 类型: geosite
+2026-12-23 18:34:10,399 - INFO - category-nsfw@!cn 规则整理完成:
+2026-12-23 18:34:10,399 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 6661
 规则分析:
@@ -171,13 +171,13 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:14,098 - INFO - category-proxy 规则整理完成:
-2026-12-22 18:40:14,098 - INFO - 类型: geosite
+2026-12-23 18:34:11,136 - INFO - category-proxy 规则整理完成:
+2026-12-23 18:34:11,136 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
-剩余规则总数: 24090
+剩余规则总数: 24091
 规则分析:
   domain 条目数: 256
-  domain_suffix 条目数: 23683
+  domain_suffix 条目数: 23684
   ip_cidr 条目数: 0
   process_name 条目数: 0
   domain_regex 条目数: 151
@@ -185,8 +185,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:19,104 - INFO - category-vpn@!cn 规则整理完成:
-2026-12-22 18:40:19,104 - INFO - 类型: geosite
+2026-12-23 18:34:15,397 - INFO - category-vpn@!cn 规则整理完成:
+2026-12-23 18:34:15,397 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 10379
 规则分析:
@@ -199,7 +199,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:19,104 - INFO - 类型: geoip
+2026-12-23 18:34:15,397 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 134
 规则分析:
@@ -212,8 +212,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:19,825 - INFO - category-vpn@hk 规则整理完成:
-2026-12-22 18:40:19,825 - INFO - 类型: geosite
+2026-12-23 18:34:15,760 - INFO - category-vpn@hk 规则整理完成:
+2026-12-23 18:34:15,760 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 16
 规则分析:
@@ -226,8 +226,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:20,699 - INFO - category-vpn@jp 规则整理完成:
-2026-12-22 18:40:20,699 - INFO - 类型: geosite
+2026-12-23 18:34:16,574 - INFO - category-vpn@jp 规则整理完成:
+2026-12-23 18:34:16,574 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 86
 规则分析:
@@ -240,9 +240,9 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:20,699 - INFO - category-vpn@my 规则整理完成:
-2026-12-22 18:40:20,962 - INFO - category-vpn@tw 规则整理完成:
-2026-12-22 18:40:20,962 - INFO - 类型: geosite
+2026-12-23 18:34:16,575 - INFO - category-vpn@my 规则整理完成:
+2026-12-23 18:34:16,640 - INFO - category-vpn@tw 规则整理完成:
+2026-12-23 18:34:16,640 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 5
 规则分析:
@@ -255,8 +255,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:21,348 - INFO - category-vpn@us 规则整理完成:
-2026-12-22 18:40:21,348 - INFO - 类型: geosite
+2026-12-23 18:34:16,871 - INFO - category-vpn@us 规则整理完成:
+2026-12-23 18:34:16,871 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 125
 规则分析:
@@ -269,8 +269,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:21,663 - INFO - filter-browser 规则整理完成:
-2026-12-22 18:40:21,663 - INFO - 类型: process
+2026-12-23 18:34:17,031 - INFO - filter-browser 规则整理完成:
+2026-12-23 18:34:17,031 - INFO - 类型: process
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 9
 规则分析:
@@ -283,8 +283,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:21,992 - INFO - filter-directApp 规则整理完成:
-2026-12-22 18:40:21,992 - INFO - 类型: process
+2026-12-23 18:34:17,198 - INFO - filter-directApp 规则整理完成:
+2026-12-23 18:34:17,198 - INFO - 类型: process
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 82
 规则分析:
@@ -297,8 +297,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:22,139 - INFO - filter-downloadApp@!cn 规则整理完成:
-2026-12-22 18:40:22,139 - INFO - 类型: process
+2026-12-23 18:34:17,355 - INFO - filter-downloadApp@!cn 规则整理完成:
+2026-12-23 18:34:17,355 - INFO - 类型: process
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 50
 规则分析:
@@ -311,8 +311,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:22,476 - INFO - filter-downloadKeywords@!cn 规则整理完成:
-2026-12-22 18:40:22,476 - INFO - 类型: geosite
+2026-12-23 18:34:17,509 - INFO - filter-downloadKeywords@!cn 规则整理完成:
+2026-12-23 18:34:17,509 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 19
 规则分析:
@@ -325,8 +325,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:23,026 - INFO - filter-fakeip 规则整理完成:
-2026-12-22 18:40:23,026 - INFO - 类型: geosite
+2026-12-23 18:34:18,030 - INFO - filter-fakeip 规则整理完成:
+2026-12-23 18:34:18,030 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 556
 规则分析:
@@ -339,13 +339,13 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:23,706 - INFO - geolocation-!cn 规则整理完成:
-2026-12-22 18:40:23,707 - INFO - 类型: geosite
+2026-12-23 18:34:18,595 - INFO - geolocation-!cn 规则整理完成:
+2026-12-23 18:34:18,595 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
-剩余规则总数: 24089
+剩余规则总数: 24090
 规则分析:
   domain 条目数: 255
-  domain_suffix 条目数: 23683
+  domain_suffix 条目数: 23684
   ip_cidr 条目数: 0
   process_name 条目数: 0
   domain_regex 条目数: 151
@@ -353,8 +353,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:23,836 - INFO - geolocation-eu 规则整理完成:
-2026-12-22 18:40:23,836 - INFO - 类型: geoip
+2026-12-23 18:34:18,761 - INFO - geolocation-eu 规则整理完成:
+2026-12-23 18:34:18,761 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 3
 规则分析:
@@ -367,8 +367,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:24,131 - INFO - geolocation-jp 规则整理完成:
-2026-12-22 18:40:24,131 - INFO - 类型: geosite
+2026-12-23 18:34:18,978 - INFO - geolocation-jp 规则整理完成:
+2026-12-23 18:34:18,978 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 3
 规则分析:
@@ -381,7 +381,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:24,131 - INFO - 类型: geoip
+2026-12-23 18:34:18,978 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 2
 规则分析:
@@ -394,105 +394,105 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-22 18:40:24,132 - INFO - 处理类别：geosite-category-vpn
-2026-12-22 18:40:24,132 - INFO - 跳过处理 geosite-category-vpn，因为没有全体文件
-2026-12-22 18:40:24,132 - INFO - 处理类别：geosite-category-proxy
-2026-12-22 18:40:24,134 - INFO - 跳过处理 geosite-category-proxy，因为没有 @cn 或 @!cn 文件
-2026-12-22 18:40:24,134 - INFO - 处理类别：geoip-category-vpn
-2026-12-22 18:40:24,134 - INFO - 跳过处理 geoip-category-vpn，因为没有全体文件
-2026-12-22 18:40:24,134 - INFO - 处理类别：geosite-category-download
-2026-12-22 18:40:24,134 - INFO - 跳过处理 geosite-category-download，因为没有全体文件
-2026-12-22 18:40:24,134 - INFO - 处理类别：geosite-category-direct
-2026-12-22 18:40:24,140 - INFO - 跳过处理 geosite-category-direct，因为没有 @cn 或 @!cn 文件
-2026-12-22 18:40:24,142 - INFO - 处理类别：geosite-category-nsfw
-2026-12-22 18:40:24,142 - INFO - 跳过处理 geosite-category-nsfw，因为没有全体文件
-2026-12-22 18:40:24,142 - INFO - 处理类别：geoip-category-direct
-2026-12-22 18:40:24,142 - INFO - 跳过处理 geoip-category-direct，因为没有 @cn 或 @!cn 文件
-2026-12-22 18:40:24,142 - INFO - 处理类别：geoip-category-download
-2026-12-22 18:40:24,142 - INFO - 跳过处理 geoip-category-download，因为没有全体文件
-2026-12-22 18:40:24,509 - INFO - [classification correction] geosite-category-direct.json: domain 删除 20 条，domain_suffix 删除 0 条
-2026-12-22 18:40:24,537 - INFO - [classification correction] geosite-category-direct@light.json: domain 删除 20 条，domain_suffix 删除 0 条
-2026-12-22 18:40:31,633 - INFO - 转换完成: ./rule/singbox/geoip-blocker-httpdns.json → ./rule/surge/geoip-blocker-httpdns.list, ./rule/shadowrocket/geoip-blocker-httpdns.list
-2026-12-22 18:40:31,636 - INFO - 转换完成: ./rule/singbox/geoip-category-direct.json → ./rule/surge/geoip-category-direct.list, ./rule/shadowrocket/geoip-category-direct.list
-2026-12-22 18:40:31,639 - INFO - 转换完成: ./rule/singbox/geoip-category-direct@light.json → ./rule/surge/geoip-category-direct@light.list, ./rule/shadowrocket/geoip-category-direct@light.list
-2026-12-22 18:40:31,640 - INFO - 转换完成: ./rule/singbox/geoip-category-download@!cn.json → ./rule/surge/geoip-category-download@!cn.list, ./rule/shadowrocket/geoip-category-download@!cn.list
-2026-12-22 18:40:31,640 - INFO - 转换完成: ./rule/singbox/geoip-category-vpn@!cn.json → ./rule/surge/geoip-category-vpn@!cn.list, ./rule/shadowrocket/geoip-category-vpn@!cn.list
-2026-12-22 18:40:31,641 - INFO - 转换完成: ./rule/singbox/geoip-geolocation-eu.json → ./rule/surge/geoip-geolocation-eu.list, ./rule/shadowrocket/geoip-geolocation-eu.list
-2026-12-22 18:40:31,641 - INFO - 转换完成: ./rule/singbox/geoip-geolocation-jp.json → ./rule/surge/geoip-geolocation-jp.list, ./rule/shadowrocket/geoip-geolocation-jp.list
-2026-12-22 18:40:31,641 - INFO - 转换完成: ./rule/singbox/geosite-blocker-httpdns.json → ./rule/surge/geosite-blocker-httpdns.list, ./rule/shadowrocket/geosite-blocker-httpdns.list
-2026-12-22 18:40:31,657 - INFO - 转换完成: ./rule/singbox/geosite-blocker-trash.json → ./rule/surge/geosite-blocker-trash.list, ./rule/shadowrocket/geosite-blocker-trash.list
-2026-12-22 18:40:31,660 - INFO - 转换完成: ./rule/singbox/geosite-blocker-trash@mobile.json → ./rule/surge/geosite-blocker-trash@mobile.list, ./rule/shadowrocket/geosite-blocker-trash@mobile.list
-2026-12-22 18:40:31,693 - INFO - 转换完成: ./rule/singbox/geosite-category-direct.json → ./rule/surge/geosite-category-direct.list, ./rule/shadowrocket/geosite-category-direct.list
-2026-12-22 18:40:31,701 - INFO - 转换完成: ./rule/singbox/geosite-category-direct@light.json → ./rule/surge/geosite-category-direct@light.list, ./rule/shadowrocket/geosite-category-direct@light.list
-2026-12-22 18:40:31,702 - INFO - 转换完成: ./rule/singbox/geosite-category-download@!cn.json → ./rule/surge/geosite-category-download@!cn.list, ./rule/shadowrocket/geosite-category-download@!cn.list
-2026-12-22 18:40:31,705 - INFO - 转换完成: ./rule/singbox/geosite-category-nsfw@!cn.json → ./rule/surge/geosite-category-nsfw@!cn.list, ./rule/shadowrocket/geosite-category-nsfw@!cn.list
-2026-12-22 18:40:31,712 - INFO - 转换完成: ./rule/singbox/geosite-category-proxy.json → ./rule/surge/geosite-category-proxy.list, ./rule/shadowrocket/geosite-category-proxy.list
-2026-12-22 18:40:31,717 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@!cn.json → ./rule/surge/geosite-category-vpn@!cn.list, ./rule/shadowrocket/geosite-category-vpn@!cn.list
-2026-12-22 18:40:31,717 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@hk.json → ./rule/surge/geosite-category-vpn@hk.list, ./rule/shadowrocket/geosite-category-vpn@hk.list
-2026-12-22 18:40:31,718 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@jp.json → ./rule/surge/geosite-category-vpn@jp.list, ./rule/shadowrocket/geosite-category-vpn@jp.list
-2026-12-22 18:40:31,718 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@tw.json → ./rule/surge/geosite-category-vpn@tw.list, ./rule/shadowrocket/geosite-category-vpn@tw.list
-2026-12-22 18:40:31,718 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@us.json → ./rule/surge/geosite-category-vpn@us.list, ./rule/shadowrocket/geosite-category-vpn@us.list
-2026-12-22 18:40:31,719 - INFO - 转换完成: ./rule/singbox/geosite-filter-downloadKeywords@!cn.json → ./rule/surge/geosite-filter-downloadKeywords@!cn.list, ./rule/shadowrocket/geosite-filter-downloadKeywords@!cn.list
-2026-12-22 18:40:31,719 - INFO - 转换完成: ./rule/singbox/geosite-filter-fakeip.json → ./rule/surge/geosite-filter-fakeip.list, ./rule/shadowrocket/geosite-filter-fakeip.list
-2026-12-22 18:40:31,726 - INFO - 转换完成: ./rule/singbox/geosite-geolocation-!cn.json → ./rule/surge/geosite-geolocation-!cn.list, ./rule/shadowrocket/geosite-geolocation-!cn.list
-2026-12-22 18:40:31,727 - INFO - 转换完成: ./rule/singbox/geosite-geolocation-jp.json → ./rule/surge/geosite-geolocation-jp.list, ./rule/shadowrocket/geosite-geolocation-jp.list
-2026-12-22 18:40:31,727 - INFO - 转换完成: ./rule/singbox/process-blocker-rejectApp@amos.json → ./rule/surge/process-blocker-rejectApp@amos.list, ./rule/shadowrocket/process-blocker-rejectApp@amos.list
-2026-12-22 18:40:31,727 - INFO - 转换完成: ./rule/singbox/process-filter-browser.json → ./rule/surge/process-filter-browser.list, ./rule/shadowrocket/process-filter-browser.list
-2026-12-22 18:40:31,728 - INFO - 转换完成: ./rule/singbox/process-filter-directApp.json → ./rule/surge/process-filter-directApp.list, ./rule/shadowrocket/process-filter-directApp.list
-2026-12-22 18:40:31,728 - INFO - 转换完成: ./rule/singbox/process-filter-downloadApp@!cn.json → ./rule/surge/process-filter-downloadApp@!cn.list, ./rule/shadowrocket/process-filter-downloadApp@!cn.list
-2026-12-22 18:40:31,728 - INFO - 成功转换: geoip-blocker-httpdns.json -> geoip-blocker-httpdns.yaml
-2026-12-22 18:40:31,731 - INFO - 成功转换: geoip-category-direct.json -> geoip-category-direct.yaml
-2026-12-22 18:40:31,733 - INFO - 成功转换: geoip-category-direct@light.json -> geoip-category-direct@light.yaml
-2026-12-22 18:40:31,734 - INFO - 成功转换: geoip-category-download@!cn.json -> geoip-category-download@!cn.yaml
-2026-12-22 18:40:31,734 - INFO - 成功转换: geoip-category-vpn@!cn.json -> geoip-category-vpn@!cn.yaml
-2026-12-22 18:40:31,734 - INFO - 成功转换: geoip-geolocation-eu.json -> geoip-geolocation-eu.yaml
-2026-12-22 18:40:31,734 - INFO - 成功转换: geoip-geolocation-jp.json -> geoip-geolocation-jp.yaml
-2026-12-22 18:40:31,735 - INFO - 成功转换: geosite-blocker-httpdns.json -> geosite-blocker-httpdns.yaml
-2026-12-22 18:40:31,789 - INFO - 成功转换: geosite-blocker-trash.json -> geosite-blocker-trash.yaml
-2026-12-22 18:40:31,792 - INFO - 成功转换: geosite-blocker-trash@mobile.json -> geosite-blocker-trash@mobile.yaml
-2026-12-22 18:40:31,855 - INFO - 成功转换: geosite-category-direct.json -> geosite-category-direct.yaml
-2026-12-22 18:40:31,864 - INFO - 成功转换: geosite-category-direct@light.json -> geosite-category-direct@light.yaml
-2026-12-22 18:40:31,866 - INFO - 成功转换: geosite-category-download@!cn.json -> geosite-category-download@!cn.yaml
-2026-12-22 18:40:31,869 - INFO - 成功转换: geosite-category-nsfw@!cn.json -> geosite-category-nsfw@!cn.yaml
-2026-12-22 18:40:31,883 - INFO - 成功转换: geosite-category-proxy.json -> geosite-category-proxy.yaml
-2026-12-22 18:40:31,889 - INFO - 成功转换: geosite-category-vpn@!cn.json -> geosite-category-vpn@!cn.yaml
-2026-12-22 18:40:31,889 - INFO - 成功转换: geosite-category-vpn@hk.json -> geosite-category-vpn@hk.yaml
-2026-12-22 18:40:31,890 - INFO - 成功转换: geosite-category-vpn@jp.json -> geosite-category-vpn@jp.yaml
-2026-12-22 18:40:31,890 - INFO - 成功转换: geosite-category-vpn@tw.json -> geosite-category-vpn@tw.yaml
-2026-12-22 18:40:31,890 - INFO - 成功转换: geosite-category-vpn@us.json -> geosite-category-vpn@us.yaml
-2026-12-22 18:40:31,891 - INFO - 成功转换: geosite-filter-downloadKeywords@!cn.json -> geosite-filter-downloadKeywords@!cn.yaml
-2026-12-22 18:40:31,891 - INFO - 成功转换: geosite-filter-fakeip.json -> geosite-filter-fakeip.yaml
-2026-12-22 18:40:31,903 - INFO - 成功转换: geosite-geolocation-!cn.json -> geosite-geolocation-!cn.yaml
-2026-12-22 18:40:31,903 - INFO - 成功转换: geosite-geolocation-jp.json -> geosite-geolocation-jp.yaml
-2026-12-22 18:40:31,904 - INFO - 成功转换: process-blocker-rejectApp@amos.json -> process-blocker-rejectApp@amos.yaml
-2026-12-22 18:40:31,904 - INFO - 成功转换: process-filter-browser.json -> process-filter-browser.yaml
-2026-12-22 18:40:31,904 - INFO - 成功转换: process-filter-directApp.json -> process-filter-directApp.yaml
-2026-12-22 18:40:31,904 - INFO - 成功转换: process-filter-downloadApp@!cn.json -> process-filter-downloadApp@!cn.yaml
-2026-12-22 18:40:31,986 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-blocker-httpdns.mrs
-2026-12-22 18:40:32,164 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-category-direct.mrs
-2026-12-22 18:40:32,333 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-category-direct@light.mrs
-2026-12-22 18:40:32,416 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-category-download@!cn.mrs
-2026-12-22 18:40:32,502 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-category-vpn@!cn.mrs
-2026-12-22 18:40:32,581 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-geolocation-eu.mrs
-2026-12-22 18:40:32,659 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-geolocation-jp.mrs
-2026-12-22 18:40:32,660 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-blocker-httpdns.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:33,539 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-blocker-trash.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:33,540 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-blocker-trash@mobile.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:35,510 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-direct.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:35,675 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-direct@light.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:35,764 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-category-download@!cn.mrs
-2026-12-22 18:40:35,864 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-nsfw@!cn.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:36,229 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-proxy.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:36,382 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-vpn@!cn.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:36,382 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-vpn@hk.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:36,463 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-category-vpn@jp.mrs
-2026-12-22 18:40:36,547 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-category-vpn@tw.mrs
-2026-12-22 18:40:36,550 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-vpn@us.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:36,550 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-filter-downloadKeywords@!cn.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:36,648 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-filter-fakeip.mrs
-2026-12-22 18:40:37,015 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-geolocation-!cn.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:37,097 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-geolocation-jp.mrs
-2026-12-22 18:40:37,098 - INFO - 跳过 MRS 文件 ./rule/clash/process-blocker-rejectApp@amos.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:37,098 - INFO - 跳过 MRS 文件 ./rule/clash/process-filter-browser.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:37,099 - INFO - 跳过 MRS 文件 ./rule/clash/process-filter-directApp.mrs: classical 规则集无法安全转换。
-2026-12-22 18:40:37,100 - INFO - 跳过 MRS 文件 ./rule/clash/process-filter-downloadApp@!cn.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:18,978 - INFO - 处理类别：geosite-category-vpn
+2026-12-23 18:34:18,978 - INFO - 跳过处理 geosite-category-vpn，因为没有全体文件
+2026-12-23 18:34:18,978 - INFO - 处理类别：geosite-category-proxy
+2026-12-23 18:34:18,980 - INFO - 跳过处理 geosite-category-proxy，因为没有 @cn 或 @!cn 文件
+2026-12-23 18:34:18,980 - INFO - 处理类别：geoip-category-vpn
+2026-12-23 18:34:18,980 - INFO - 跳过处理 geoip-category-vpn，因为没有全体文件
+2026-12-23 18:34:18,980 - INFO - 处理类别：geosite-category-download
+2026-12-23 18:34:18,980 - INFO - 跳过处理 geosite-category-download，因为没有全体文件
+2026-12-23 18:34:18,980 - INFO - 处理类别：geosite-category-direct
+2026-12-23 18:34:18,987 - INFO - 跳过处理 geosite-category-direct，因为没有 @cn 或 @!cn 文件
+2026-12-23 18:34:18,988 - INFO - 处理类别：geosite-category-nsfw
+2026-12-23 18:34:18,988 - INFO - 跳过处理 geosite-category-nsfw，因为没有全体文件
+2026-12-23 18:34:18,988 - INFO - 处理类别：geoip-category-direct
+2026-12-23 18:34:18,989 - INFO - 跳过处理 geoip-category-direct，因为没有 @cn 或 @!cn 文件
+2026-12-23 18:34:18,989 - INFO - 处理类别：geoip-category-download
+2026-12-23 18:34:18,989 - INFO - 跳过处理 geoip-category-download，因为没有全体文件
+2026-12-23 18:34:19,354 - INFO - [classification correction] geosite-category-direct.json: domain 删除 20 条，domain_suffix 删除 0 条
+2026-12-23 18:34:19,381 - INFO - [classification correction] geosite-category-direct@light.json: domain 删除 20 条，domain_suffix 删除 0 条
+2026-12-23 18:34:26,057 - INFO - 转换完成: ./rule/singbox/geoip-blocker-httpdns.json → ./rule/surge/geoip-blocker-httpdns.list, ./rule/shadowrocket/geoip-blocker-httpdns.list
+2026-12-23 18:34:26,060 - INFO - 转换完成: ./rule/singbox/geoip-category-direct.json → ./rule/surge/geoip-category-direct.list, ./rule/shadowrocket/geoip-category-direct.list
+2026-12-23 18:34:26,063 - INFO - 转换完成: ./rule/singbox/geoip-category-direct@light.json → ./rule/surge/geoip-category-direct@light.list, ./rule/shadowrocket/geoip-category-direct@light.list
+2026-12-23 18:34:26,064 - INFO - 转换完成: ./rule/singbox/geoip-category-download@!cn.json → ./rule/surge/geoip-category-download@!cn.list, ./rule/shadowrocket/geoip-category-download@!cn.list
+2026-12-23 18:34:26,064 - INFO - 转换完成: ./rule/singbox/geoip-category-vpn@!cn.json → ./rule/surge/geoip-category-vpn@!cn.list, ./rule/shadowrocket/geoip-category-vpn@!cn.list
+2026-12-23 18:34:26,064 - INFO - 转换完成: ./rule/singbox/geoip-geolocation-eu.json → ./rule/surge/geoip-geolocation-eu.list, ./rule/shadowrocket/geoip-geolocation-eu.list
+2026-12-23 18:34:26,065 - INFO - 转换完成: ./rule/singbox/geoip-geolocation-jp.json → ./rule/surge/geoip-geolocation-jp.list, ./rule/shadowrocket/geoip-geolocation-jp.list
+2026-12-23 18:34:26,065 - INFO - 转换完成: ./rule/singbox/geosite-blocker-httpdns.json → ./rule/surge/geosite-blocker-httpdns.list, ./rule/shadowrocket/geosite-blocker-httpdns.list
+2026-12-23 18:34:26,080 - INFO - 转换完成: ./rule/singbox/geosite-blocker-trash.json → ./rule/surge/geosite-blocker-trash.list, ./rule/shadowrocket/geosite-blocker-trash.list
+2026-12-23 18:34:26,082 - INFO - 转换完成: ./rule/singbox/geosite-blocker-trash@mobile.json → ./rule/surge/geosite-blocker-trash@mobile.list, ./rule/shadowrocket/geosite-blocker-trash@mobile.list
+2026-12-23 18:34:26,112 - INFO - 转换完成: ./rule/singbox/geosite-category-direct.json → ./rule/surge/geosite-category-direct.list, ./rule/shadowrocket/geosite-category-direct.list
+2026-12-23 18:34:26,119 - INFO - 转换完成: ./rule/singbox/geosite-category-direct@light.json → ./rule/surge/geosite-category-direct@light.list, ./rule/shadowrocket/geosite-category-direct@light.list
+2026-12-23 18:34:26,119 - INFO - 转换完成: ./rule/singbox/geosite-category-download@!cn.json → ./rule/surge/geosite-category-download@!cn.list, ./rule/shadowrocket/geosite-category-download@!cn.list
+2026-12-23 18:34:26,121 - INFO - 转换完成: ./rule/singbox/geosite-category-nsfw@!cn.json → ./rule/surge/geosite-category-nsfw@!cn.list, ./rule/shadowrocket/geosite-category-nsfw@!cn.list
+2026-12-23 18:34:26,128 - INFO - 转换完成: ./rule/singbox/geosite-category-proxy.json → ./rule/surge/geosite-category-proxy.list, ./rule/shadowrocket/geosite-category-proxy.list
+2026-12-23 18:34:26,132 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@!cn.json → ./rule/surge/geosite-category-vpn@!cn.list, ./rule/shadowrocket/geosite-category-vpn@!cn.list
+2026-12-23 18:34:26,132 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@hk.json → ./rule/surge/geosite-category-vpn@hk.list, ./rule/shadowrocket/geosite-category-vpn@hk.list
+2026-12-23 18:34:26,133 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@jp.json → ./rule/surge/geosite-category-vpn@jp.list, ./rule/shadowrocket/geosite-category-vpn@jp.list
+2026-12-23 18:34:26,133 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@tw.json → ./rule/surge/geosite-category-vpn@tw.list, ./rule/shadowrocket/geosite-category-vpn@tw.list
+2026-12-23 18:34:26,134 - INFO - 转换完成: ./rule/singbox/geosite-category-vpn@us.json → ./rule/surge/geosite-category-vpn@us.list, ./rule/shadowrocket/geosite-category-vpn@us.list
+2026-12-23 18:34:26,134 - INFO - 转换完成: ./rule/singbox/geosite-filter-downloadKeywords@!cn.json → ./rule/surge/geosite-filter-downloadKeywords@!cn.list, ./rule/shadowrocket/geosite-filter-downloadKeywords@!cn.list
+2026-12-23 18:34:26,134 - INFO - 转换完成: ./rule/singbox/geosite-filter-fakeip.json → ./rule/surge/geosite-filter-fakeip.list, ./rule/shadowrocket/geosite-filter-fakeip.list
+2026-12-23 18:34:26,140 - INFO - 转换完成: ./rule/singbox/geosite-geolocation-!cn.json → ./rule/surge/geosite-geolocation-!cn.list, ./rule/shadowrocket/geosite-geolocation-!cn.list
+2026-12-23 18:34:26,141 - INFO - 转换完成: ./rule/singbox/geosite-geolocation-jp.json → ./rule/surge/geosite-geolocation-jp.list, ./rule/shadowrocket/geosite-geolocation-jp.list
+2026-12-23 18:34:26,141 - INFO - 转换完成: ./rule/singbox/process-blocker-rejectApp@amos.json → ./rule/surge/process-blocker-rejectApp@amos.list, ./rule/shadowrocket/process-blocker-rejectApp@amos.list
+2026-12-23 18:34:26,141 - INFO - 转换完成: ./rule/singbox/process-filter-browser.json → ./rule/surge/process-filter-browser.list, ./rule/shadowrocket/process-filter-browser.list
+2026-12-23 18:34:26,142 - INFO - 转换完成: ./rule/singbox/process-filter-directApp.json → ./rule/surge/process-filter-directApp.list, ./rule/shadowrocket/process-filter-directApp.list
+2026-12-23 18:34:26,142 - INFO - 转换完成: ./rule/singbox/process-filter-downloadApp@!cn.json → ./rule/surge/process-filter-downloadApp@!cn.list, ./rule/shadowrocket/process-filter-downloadApp@!cn.list
+2026-12-23 18:34:26,142 - INFO - 成功转换: geoip-blocker-httpdns.json -> geoip-blocker-httpdns.yaml
+2026-12-23 18:34:26,145 - INFO - 成功转换: geoip-category-direct.json -> geoip-category-direct.yaml
+2026-12-23 18:34:26,147 - INFO - 成功转换: geoip-category-direct@light.json -> geoip-category-direct@light.yaml
+2026-12-23 18:34:26,147 - INFO - 成功转换: geoip-category-download@!cn.json -> geoip-category-download@!cn.yaml
+2026-12-23 18:34:26,147 - INFO - 成功转换: geoip-category-vpn@!cn.json -> geoip-category-vpn@!cn.yaml
+2026-12-23 18:34:26,148 - INFO - 成功转换: geoip-geolocation-eu.json -> geoip-geolocation-eu.yaml
+2026-12-23 18:34:26,148 - INFO - 成功转换: geoip-geolocation-jp.json -> geoip-geolocation-jp.yaml
+2026-12-23 18:34:26,148 - INFO - 成功转换: geosite-blocker-httpdns.json -> geosite-blocker-httpdns.yaml
+2026-12-23 18:34:26,173 - INFO - 成功转换: geosite-blocker-trash.json -> geosite-blocker-trash.yaml
+2026-12-23 18:34:26,181 - INFO - 成功转换: geosite-blocker-trash@mobile.json -> geosite-blocker-trash@mobile.yaml
+2026-12-23 18:34:26,266 - INFO - 成功转换: geosite-category-direct.json -> geosite-category-direct.yaml
+2026-12-23 18:34:26,275 - INFO - 成功转换: geosite-category-direct@light.json -> geosite-category-direct@light.yaml
+2026-12-23 18:34:26,276 - INFO - 成功转换: geosite-category-download@!cn.json -> geosite-category-download@!cn.yaml
+2026-12-23 18:34:26,279 - INFO - 成功转换: geosite-category-nsfw@!cn.json -> geosite-category-nsfw@!cn.yaml
+2026-12-23 18:34:26,291 - INFO - 成功转换: geosite-category-proxy.json -> geosite-category-proxy.yaml
+2026-12-23 18:34:26,296 - INFO - 成功转换: geosite-category-vpn@!cn.json -> geosite-category-vpn@!cn.yaml
+2026-12-23 18:34:26,296 - INFO - 成功转换: geosite-category-vpn@hk.json -> geosite-category-vpn@hk.yaml
+2026-12-23 18:34:26,296 - INFO - 成功转换: geosite-category-vpn@jp.json -> geosite-category-vpn@jp.yaml
+2026-12-23 18:34:26,297 - INFO - 成功转换: geosite-category-vpn@tw.json -> geosite-category-vpn@tw.yaml
+2026-12-23 18:34:26,297 - INFO - 成功转换: geosite-category-vpn@us.json -> geosite-category-vpn@us.yaml
+2026-12-23 18:34:26,297 - INFO - 成功转换: geosite-filter-downloadKeywords@!cn.json -> geosite-filter-downloadKeywords@!cn.yaml
+2026-12-23 18:34:26,298 - INFO - 成功转换: geosite-filter-fakeip.json -> geosite-filter-fakeip.yaml
+2026-12-23 18:34:26,308 - INFO - 成功转换: geosite-geolocation-!cn.json -> geosite-geolocation-!cn.yaml
+2026-12-23 18:34:26,308 - INFO - 成功转换: geosite-geolocation-jp.json -> geosite-geolocation-jp.yaml
+2026-12-23 18:34:26,309 - INFO - 成功转换: process-blocker-rejectApp@amos.json -> process-blocker-rejectApp@amos.yaml
+2026-12-23 18:34:26,309 - INFO - 成功转换: process-filter-browser.json -> process-filter-browser.yaml
+2026-12-23 18:34:26,309 - INFO - 成功转换: process-filter-directApp.json -> process-filter-directApp.yaml
+2026-12-23 18:34:26,309 - INFO - 成功转换: process-filter-downloadApp@!cn.json -> process-filter-downloadApp@!cn.yaml
+2026-12-23 18:34:26,391 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-blocker-httpdns.mrs
+2026-12-23 18:34:26,564 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-category-direct.mrs
+2026-12-23 18:34:26,729 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-category-direct@light.mrs
+2026-12-23 18:34:26,811 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-category-download@!cn.mrs
+2026-12-23 18:34:26,892 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-category-vpn@!cn.mrs
+2026-12-23 18:34:26,966 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-geolocation-eu.mrs
+2026-12-23 18:34:27,045 - INFO - 成功生成 MRS 文件: ./rule/clash/geoip-geolocation-jp.mrs
+2026-12-23 18:34:27,046 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-blocker-httpdns.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:27,934 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-blocker-trash.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:27,935 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-blocker-trash@mobile.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:29,925 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-direct.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:30,064 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-direct@light.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:30,149 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-category-download@!cn.mrs
+2026-12-23 18:34:30,247 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-nsfw@!cn.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:30,633 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-proxy.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:30,787 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-vpn@!cn.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:30,788 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-vpn@hk.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:30,869 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-category-vpn@jp.mrs
+2026-12-23 18:34:30,949 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-category-vpn@tw.mrs
+2026-12-23 18:34:30,951 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-category-vpn@us.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:30,951 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-filter-downloadKeywords@!cn.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:31,042 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-filter-fakeip.mrs
+2026-12-23 18:34:31,449 - INFO - 跳过 MRS 文件 ./rule/clash/geosite-geolocation-!cn.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:31,527 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-geolocation-jp.mrs
+2026-12-23 18:34:31,528 - INFO - 跳过 MRS 文件 ./rule/clash/process-blocker-rejectApp@amos.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:31,528 - INFO - 跳过 MRS 文件 ./rule/clash/process-filter-browser.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:31,529 - INFO - 跳过 MRS 文件 ./rule/clash/process-filter-directApp.mrs: classical 规则集无法安全转换。
+2026-12-23 18:34:31,530 - INFO - 跳过 MRS 文件 ./rule/clash/process-filter-downloadApp@!cn.mrs: classical 规则集无法安全转换。
