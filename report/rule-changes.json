@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T19:18:52Z",
-  "base_commit": "8a49b57289d00278f5cb57466fbbef6289d3a062",
-  "summary": "direct@light +3/-4",
+  "generated_at": "2026-12-24T19:07:57Z",
+  "base_commit": "a47b2ac62b72a13c8391d44baa0f66b6de5261ec",
+  "summary": "direct@light +1/-5",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -359,19 +359,21 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 3,
-      "removed_count": 4,
+      "added_count": 1,
+      "removed_count": 5,
       "fields": {
         "domain": {
           "added": [
             {
-              "value": "hidden.torrentonline.cc",
+              "value": "tracker.bluefrog.pw",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
-            },
+            }
+          ],
+          "removed": [
             {
-              "value": "t1.torrentstream.org",
+              "value": "hidden.torrentonline.cc",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
@@ -381,36 +383,28 @@
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
-            }
-          ],
-          "removed": [
+            },
             {
-              "value": "anime-tracker.aruku.kro.kr",
+              "value": "tr.burnabyhighstar.com",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "tracker.004430.xyz",
+              "value": "tracker.cyberia.is",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "tracker.nekomi.cn",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "www.all4nothin.net",
+              "value": "tracker.iperson.xyz",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "added_count": 3,
-          "removed_count": 4,
+          "added_count": 1,
+          "removed_count": 5,
           "added_truncated": false,
           "removed_truncated": false
         },
