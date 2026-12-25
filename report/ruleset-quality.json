@@ -9,8 +9,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
-          "raw_entries": 1389,
-          "normalized_entries": 1244
+          "raw_entries": 1390,
+          "normalized_entries": 1245
         },
         {
           "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
@@ -21,16 +21,16 @@
       "merge_deduplication": {},
       "output_entries_by_field": {
         "domain_regex": 130,
-        "domain_suffix": 1945
+        "domain_suffix": 1946
       },
       "provenance": {
-        "tracked_normalized_entries": 2091,
-        "published_entries": 2075,
+        "tracked_normalized_entries": 2092,
+        "published_entries": 2076,
         "published_entries_with_multiple_exact_sources": 74,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 74,
         "source_output_contribution": {
-          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1237,
+          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1238,
           "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt": 912
         },
         "source_pair_overlaps": [
@@ -446,8 +446,8 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 2075,
-        "output_entries": 2075,
+        "input_entries": 2076,
+        "output_entries": 2076,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -3902,6 +3902,9 @@
           ],
           "m-adnet.hiaiabc.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "m-tag.tver.jp": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "m.ad.zhangyue.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
@@ -87438,6 +87441,9 @@
           "m-now.cn": [
             "unknown"
           ],
+          "m-tag.tver.jp": [
+            "unknown"
+          ],
           "m.ad.zhangyue.com": [
             "unknown"
           ],
@@ -101287,10 +101293,10 @@
   "published_inventory": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "entries": 2075,
+      "entries": 2076,
       "entries_by_field": {
         "domain_regex": 130,
-        "domain_suffix": 1945
+        "domain_suffix": 1946
       }
     },
     {
