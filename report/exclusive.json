@@ -3163,6 +3163,15 @@
     },
     {
       "field": "domain_suffix",
+      "value": "ulog-sdk.ksapisrv.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "ksapisrv.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "ulog.ksapisrv.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -4369,6 +4378,15 @@
     },
     {
       "field": "domain_suffix",
+      "value": "c.gdt.qq.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "qq.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "c.gj.qq.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -4379,6 +4397,15 @@
     {
       "field": "domain_suffix",
       "value": "c2.gdt.qq.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "qq.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "c3.gdt.qq.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
@@ -4837,6 +4864,15 @@
     },
     {
       "field": "domain_suffix",
+      "value": "union.eff.qq.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "qq.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "up-hl.3g.qq.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -4847,6 +4883,15 @@
     {
       "field": "domain_suffix",
       "value": "us.l.qq.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "qq.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "v.gdt.qq.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
@@ -4874,6 +4919,15 @@
     {
       "field": "domain_suffix",
       "value": "v3.gdt.qq.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "qq.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "v3mi.gdt.qq.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
@@ -7967,7 +8021,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 1939
+      "carved_entries": 1950
     },
     {
       "pattern": {
@@ -7991,7 +8045,7 @@
       },
       "carved_from": "geosite-category-direct@light.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 70
+      "carved_entries": 72
     },
     {
       "pattern": {
@@ -8023,7 +8077,7 @@
       },
       "carved_from": "geosite-category-direct@light.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 910
+      "carved_entries": 913
     },
     {
       "pattern": {
@@ -11315,7 +11369,7 @@
     },
     "geosite-category-direct@light.json": {
       "removed": 43,
-      "carved": 1933
+      "carved": 1944
     },
     "geosite-category-download@!cn.json": {
       "removed": 3,
@@ -11323,7 +11377,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 11022
+      "carved": 11033
     }
   },
   "remaining": [],
@@ -15689,6 +15743,12 @@
     },
     {
       "name": "archive-ad.gameley.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-ad.nbxskeji.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -55192,6 +55252,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-report.shunchangzhixing.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-report.starshort.online",
       "before": "download",
       "after": null,
@@ -56153,6 +56219,12 @@
     },
     {
       "name": "archive-sdk-ab-config.qquanquan.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-sdk-adx.shanghailingye.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -61378,6 +61450,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-tm.sigmob.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-tm2a8.cn",
       "before": "download",
       "after": null,
@@ -62549,6 +62627,12 @@
     },
     {
       "name": "archive-tsparkling.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-tstatic.66mobi.com",
       "before": "download",
       "after": null,
       "reason": "correction"

@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T19:00:39Z",
-  "base_commit": "8bc095c2f11a7dc21a1c4ffb89faca9e4845cca5",
-  "summary": "adguard-blocker@mobile +1/-0, filter-downloadKeywords@!cn +1/-0",
+  "generated_at": "2026-12-26T17:50:54Z",
+  "base_commit": "979b446d594ed1d62d59e976a276555e60df2303",
+  "summary": "adguard-blocker@mobile +11/-0, direct@light +16/-1, filter-downloadKeywords@!cn +11/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
       "status": "changed",
-      "added_count": 1,
+      "added_count": 11,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -21,14 +21,74 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "m-tag.tver.jp",
+              "value": "ad.nbxskeji.com",
               "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "c.gdt.qq.com",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "c3.gdt.qq.com",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "report.shunchangzhixing.com",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "sdk-adx.shanghailingye.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "tm.sigmob.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "tstatic.66mobi.com",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "ulog-sdk.ksapisrv.com",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "union.eff.qq.com",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "v.gdt.qq.com",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "v3mi.gdt.qq.com",
+              "sources": [
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             }
           ],
           "removed": [],
-          "added_count": 1,
+          "added_count": 11,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -365,22 +425,127 @@
     },
     {
       "ruleset": "geosite-category-direct@light",
-      "status": "unchanged",
-      "added_count": 0,
-      "removed_count": 0,
+      "status": "changed",
+      "added_count": 16,
+      "removed_count": 1,
       "fields": {
         "domain": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "hidden.torrentonline.cc",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tr.abir.ga",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.kagami.blog",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.nekomi.cn",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "www.2600.com",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "tracker.flatuslifir.is",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "added_count": 5,
+          "removed_count": 1,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
+          "added": [
+            {
+              "value": "ad.nbxskeji.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "c.gdt.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "c3.gdt.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "report.shunchangzhixing.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "sdk-adx.shanghailingye.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tm.sigmob.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tstatic.66mobi.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "ulog-sdk.ksapisrv.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "union.eff.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "v.gdt.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "v3mi.gdt.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 11,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -478,7 +643,7 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 1,
+      "added_count": 11,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -492,14 +657,74 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "m-tag.tver.jp",
+              "value": "ad.nbxskeji.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "c.gdt.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "c3.gdt.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "report.shunchangzhixing.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "sdk-adx.shanghailingye.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tm.sigmob.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tstatic.66mobi.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "ulog-sdk.ksapisrv.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "union.eff.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "v.gdt.qq.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "v3mi.gdt.qq.com",
               "sources": [
                 "unknown"
               ]
             }
           ],
           "removed": [],
-          "added_count": 1,
+          "added_count": 11,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
