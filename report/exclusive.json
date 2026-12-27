@@ -8061,7 +8061,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "geosite-category-direct@light.json",
-      "carved_entries": 8843
+      "carved_entries": 8847
     },
     {
       "pattern": {
@@ -11377,7 +11377,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 11033
+      "carved": 11037
     }
   },
   "remaining": [],
@@ -35044,6 +35044,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-geevisit.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-geforce.cn",
       "before": "download",
       "after": null,
@@ -36071,6 +36077,12 @@
     },
     {
       "name": "archive-gseen.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-gsensebot.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -55121,6 +55133,18 @@
     },
     {
       "name": "archive-reaxys.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-recaptcha-cn.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-recaptcha.net",
       "before": "download",
       "after": null,
       "reason": "correction"

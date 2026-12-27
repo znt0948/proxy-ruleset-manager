@@ -32251,13 +32251,13 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "raw_entries": 9724,
-          "normalized_entries": 9724,
+          "raw_entries": 9727,
+          "normalized_entries": 9727,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 9724,
-            "output_entries": 9724,
+            "input_entries": 9727,
+            "output_entries": 9727,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32315,13 +32315,13 @@
         },
         {
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json",
-          "raw_entries": 119,
-          "normalized_entries": 119,
+          "raw_entries": 118,
+          "normalized_entries": 118,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 119,
-            "output_entries": 119,
+            "input_entries": 118,
+            "output_entries": 118,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32331,8 +32331,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10107,
-        "output_entries": 10107,
+        "input_entries": 10109,
+        "output_entries": 10109,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32340,24 +32340,24 @@
         "cidr_collapsed": 0
       },
       "output_entries_by_field": {
-        "domain": 662,
+        "domain": 657,
         "domain_regex": 10,
-        "domain_suffix": 8876
+        "domain_suffix": 8880
       },
       "provenance": {
-        "tracked_normalized_entries": 10107,
-        "published_entries": 10107,
+        "tracked_normalized_entries": 10109,
+        "published_entries": 10109,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
         "source_output_contribution": {
           "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 67,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs": 133,
-          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9724,
+          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9727,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
-          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 119
+          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 118
         },
         "source_pair_overlaps": [
           {
@@ -32451,12 +32451,12 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10087,
-        "output_entries": 9548,
-        "removed_entries": 539,
+        "input_entries": 10089,
+        "output_entries": 9547,
+        "removed_entries": 542,
         "exact_duplicates": 0,
-        "domain_covered_by_suffix": 76,
-        "suffix_covered_by_suffix": 463,
+        "domain_covered_by_suffix": 78,
+        "suffix_covered_by_suffix": 464,
         "cidr_collapsed": 0
       },
       "source_entries": {
@@ -33775,12 +33775,6 @@
           "radio.itunes.apple.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
-          "recaptcha-cn.net": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
-          "recaptcha.net": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
           "redirector.bdn.dev": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -34144,9 +34138,6 @@
           "tr.abiir.top": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
-          "tr.abir.ga": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
           "tr.highstar.shop": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -34190,6 +34181,9 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.corpscorp.online": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
+          "tracker.cyberia.is": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.dhitechnical.com": [
@@ -34435,9 +34429,6 @@
           "www-googletagmanager.l.google.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
-          "www.2600.com": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
           "www.apple.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -34454,12 +34445,6 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "www.pxcc.com": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
-          "www.recaptcha-cn.net": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
-          "www.recaptcha.net": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "www.routerlogin.com": [
@@ -46782,6 +46767,9 @@
           "geetest.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "geevisit.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "geforce.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
             "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
@@ -47325,6 +47313,9 @@
             "unknown"
           ],
           "gseen.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "gsensebot.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "gsgh.cn": [
@@ -57359,6 +57350,12 @@
           ],
           "reaxys.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs"
+          ],
+          "recaptcha-cn.net": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "recaptcha.net": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "recmd-cmp.hismarttv.com": [
             "unknown"
@@ -80967,6 +80964,9 @@
           "geetest.com": [
             "unknown"
           ],
+          "geevisit.com": [
+            "unknown"
+          ],
           "geforce.cn": [
             "unknown"
           ],
@@ -81511,6 +81511,9 @@
             "unknown"
           ],
           "gseen.com": [
+            "unknown"
+          ],
+          "gsensebot.com": [
             "unknown"
           ],
           "gsgh.cn": [
@@ -91744,6 +91747,12 @@
             "unknown"
           ],
           "reaxys.com": [
+            "unknown"
+          ],
+          "recaptcha-cn.net": [
+            "unknown"
+          ],
+          "recaptcha.net": [
             "unknown"
           ],
           "receiver-metis.infeng.site": [
