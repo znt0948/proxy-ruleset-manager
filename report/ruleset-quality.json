@@ -9,29 +9,29 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
-          "raw_entries": 1390,
-          "normalized_entries": 1245
+          "raw_entries": 1391,
+          "normalized_entries": 1246
         },
         {
           "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
-          "raw_entries": 1011,
-          "normalized_entries": 932
+          "raw_entries": 1029,
+          "normalized_entries": 950
         }
       ],
       "merge_deduplication": {},
       "output_entries_by_field": {
         "domain_regex": 130,
-        "domain_suffix": 1957
+        "domain_suffix": 1974
       },
       "provenance": {
-        "tracked_normalized_entries": 2103,
-        "published_entries": 2087,
-        "published_entries_with_multiple_exact_sources": 74,
+        "tracked_normalized_entries": 2121,
+        "published_entries": 2104,
+        "published_entries_with_multiple_exact_sources": 75,
         "published_entries_without_exact_source": 0,
-        "normalized_entries_shared_by_sources": 74,
+        "normalized_entries_shared_by_sources": 75,
         "source_output_contribution": {
-          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1238,
-          "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt": 923
+          "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt": 1239,
+          "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt": 940
         },
         "source_pair_overlaps": [
           {
@@ -39,7 +39,7 @@
               "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
               "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
             ],
-            "entry_count": 74
+            "entry_count": 75
           }
         ],
         "multi_source_samples": [
@@ -134,6 +134,14 @@
           {
             "field": "domain_suffix",
             "value": "analytics.tiktok.com",
+            "sources": [
+              "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
+              "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+            ]
+          },
+          {
+            "field": "domain_suffix",
+            "value": "analytics.us.tiktok.com",
             "sources": [
               "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
               "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
@@ -434,20 +442,12 @@
               "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
               "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
             ]
-          },
-          {
-            "field": "domain_suffix",
-            "value": "monitor.music.qq.com",
-            "sources": [
-              "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
-              "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-            ]
           }
         ]
       },
       "final_optimization": {
-        "input_entries": 2087,
-        "output_entries": 2087,
+        "input_entries": 2104,
+        "output_entries": 2104,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -824,9 +824,6 @@
           "ads.finance.yahoo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
-          "ads.google.cn": [
-            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-          ],
           "ads.huan.tv": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
@@ -911,9 +908,6 @@
           "adsebs.ximalaya.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
-          "adsense.google.cn": [
-            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-          ],
           "adserver.snapads.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
@@ -982,6 +976,9 @@
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "adstore-index-1252524079.file.myqcloud.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "adstrategy.biz.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "adstudio-assets.scdn.co": [
@@ -1314,6 +1311,9 @@
           "analytics.liveact-vault.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
+          "analytics.map.qq.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
           "analytics.metrix.ir": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
@@ -1402,7 +1402,8 @@
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "analytics.us.tiktok.com": [
-            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "analytics.wachanga.app": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
@@ -1827,6 +1828,9 @@
           "bdcdncnc.inter.71edge.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
+          "bdlog.tanx.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
           "bdtelemetry.amazon": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
@@ -1898,9 +1902,6 @@
           "bisrtb.vidazoo.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
-          "biz.weibo.com": [
-            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-          ],
           "bj-td-menta-01-callback.advlion.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
@@ -1923,10 +1924,16 @@
           "bootpreload.uve.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
+          "bootrealtime.uve.weibo.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
           "brahe.apptimize.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "brandadsstatic.vivo.com.cn": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "brandvideo.biz.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "braveglobal.tv": [
@@ -2066,6 +2073,9 @@
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "chat1.jd.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "cheka.biz.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "chiq-cloud.com": [
@@ -2643,6 +2653,9 @@
           "event.mwm-bs.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
+          "event.ssp.taxssp.com": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+          ],
           "event.togothermany.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
@@ -2772,6 +2785,9 @@
           "evt.red-conversion.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
+          "ex.m.jd.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
           "experiment.pixverse.ai": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
@@ -2877,9 +2893,6 @@
           ],
           "gem-log.sloegem.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-          ],
-          "gemini.yahoo.com": [
-            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "geo.go2s.co": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
@@ -3186,6 +3199,9 @@
           "ilyonanalytics.herokuapp.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
+          "im-x.jd.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
           "image-ad.sm.cn": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
@@ -3357,6 +3373,9 @@
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "jswebcollects.kugou.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "kadmimage.biz.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "kde.qq.com": [
@@ -4620,6 +4639,12 @@
           "prebid-server-canary.ifunny.co": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
+          "preload-click.uve.weibo.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "preload-impression.uve.weibo.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
           "preview-collector.scopely.io": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
@@ -5002,10 +5027,19 @@
           "sdk.out.usbla.net": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
+          "sdkaction.biz.weibo.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
           "sdkapp.uve.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "sdkauth.hpplay.cn": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "sdkclick.biz.weibo.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "sdkclick.uve.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "sdkconf.avlyun.com": [
@@ -5023,6 +5057,9 @@
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "sdkconfig.video.qq.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "sdkmonitor.biz.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "sdkoptedge.chinanetcenter.com": [
@@ -5106,6 +5143,9 @@
           ],
           "sg01.rayjump.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+          ],
+          "sh.jd.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "shihuo-new.log.shihuocdn.cn": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
@@ -5338,6 +5378,9 @@
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "success.ctobsnssdk.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "sugar.zhihu.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "supply.inmobicdn.net": [
@@ -6172,6 +6215,9 @@
           "volceapplog.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
+          "vs.biz.weibo.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
           "vsn-analytics.aparentmedia.com": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
@@ -6200,6 +6246,12 @@
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "watson.telemetry.microsoft.com": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "wbapp.mobile.sina.cn": [
+            "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+          ],
+          "wbapp.uve.weibo.com": [
             "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
           ],
           "wcp.taobao.com": [
@@ -6416,9 +6468,6 @@
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "(^|\\.).*register\\.appsflyersdk\\.com$": [
-            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-          ],
-          "(^|\\.)admob\\-app\\-id\\-.*\\.firebaseio\\.com$": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "(^|\\.)ali\\-bj\\-pcdn\\-.*\\.biliapi\\.net$": [
@@ -6641,6 +6690,9 @@
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "(^|\\.)tnc\\-va.*\\.capcutapi\\.com$": [
+            "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+          ],
+          "(^|\\.)tra\\-.*\\.free\\-reels\\.com$": [
             "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
           ],
           "(^|\\.)trace\\-.*\\.free\\-reels\\.com$": [
@@ -32251,13 +32303,13 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "raw_entries": 9727,
-          "normalized_entries": 9727,
+          "raw_entries": 9753,
+          "normalized_entries": 9753,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 9727,
-            "output_entries": 9727,
+            "input_entries": 9753,
+            "output_entries": 9753,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32315,13 +32367,13 @@
         },
         {
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json",
-          "raw_entries": 118,
-          "normalized_entries": 118,
+          "raw_entries": 116,
+          "normalized_entries": 116,
           "unsupported_rules": 0,
           "invalid_rules_or_values": 0,
           "deduplication": {
-            "input_entries": 118,
-            "output_entries": 118,
+            "input_entries": 116,
+            "output_entries": 116,
             "removed_entries": 0,
             "exact_duplicates": 0,
             "domain_covered_by_suffix": 0,
@@ -32331,8 +32383,8 @@
         }
       ],
       "merge_deduplication": {
-        "input_entries": 10109,
-        "output_entries": 10109,
+        "input_entries": 10133,
+        "output_entries": 10133,
         "removed_entries": 0,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 0,
@@ -32340,24 +32392,24 @@
         "cidr_collapsed": 0
       },
       "output_entries_by_field": {
-        "domain": 657,
+        "domain": 656,
         "domain_regex": 10,
-        "domain_suffix": 8880
+        "domain_suffix": 8903
       },
       "provenance": {
-        "tracked_normalized_entries": 10109,
-        "published_entries": 10109,
+        "tracked_normalized_entries": 10133,
+        "published_entries": 10133,
         "published_entries_with_multiple_exact_sources": 9,
         "published_entries_without_exact_source": 0,
         "normalized_entries_shared_by_sources": 9,
         "source_output_contribution": {
           "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json": 67,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs": 133,
-          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9727,
+          "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs": 9753,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs": 5,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs": 14,
           "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs": 54,
-          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 118
+          "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json": 116
         },
         "source_pair_overlaps": [
           {
@@ -32451,12 +32503,12 @@
         ]
       },
       "final_optimization": {
-        "input_entries": 10089,
-        "output_entries": 9547,
-        "removed_entries": 542,
+        "input_entries": 10113,
+        "output_entries": 9569,
+        "removed_entries": 544,
         "exact_duplicates": 0,
         "domain_covered_by_suffix": 78,
-        "suffix_covered_by_suffix": 464,
+        "suffix_covered_by_suffix": 466,
         "cidr_collapsed": 0
       },
       "source_entries": {
@@ -32893,6 +32945,9 @@
           "developer.microsoft.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "device-config.pcms.apple.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "devimages-cdn.apple.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -33207,9 +33262,6 @@
           ],
           "guzzoni.smoot.apple.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
-          "hidden.torrentonline.cc": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "ht.therarbg.to": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
@@ -34126,9 +34178,6 @@
           "tools.google.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
-          "torrent.tracker.durukanbal.com": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
           "torrentsmd.com": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
@@ -34136,6 +34185,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs"
           ],
           "tr.abiir.top": [
+            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+          ],
+          "tr.btube3.com": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tr.highstar.shop": [
@@ -34184,9 +34236,6 @@
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.cyberia.is": [
-            "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-          ],
-          "tracker.dhitechnical.com": [
             "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
           ],
           "tracker.dler.com": [
@@ -36771,9 +36820,6 @@
           "ads.finance.yahoo.com": [
             "unknown"
           ],
-          "ads.google.cn": [
-            "unknown"
-          ],
           "ads.huantest.com": [
             "unknown"
           ],
@@ -36858,9 +36904,6 @@
           "adsebs.ximalaya.com": [
             "unknown"
           ],
-          "adsense.google.cn": [
-            "unknown"
-          ],
           "adserver.snapads.com": [
             "unknown"
           ],
@@ -36928,6 +36971,9 @@
             "unknown"
           ],
           "adstore-index-1252524079.file.myqcloud.com": [
+            "unknown"
+          ],
+          "adstrategy.biz.weibo.com": [
             "unknown"
           ],
           "adsunflower.com": [
@@ -37602,6 +37648,24 @@
           "alloyteam.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "allsaints.group": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "allsaints.site": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "allsaints.tv": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "allsaintsapp.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "allsaintsm.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "allsaintsmusic.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "alltbcsp2p.baidu.com": [
             "unknown"
           ],
@@ -37855,6 +37919,9 @@
             "unknown"
           ],
           "analytics.liveact-vault.com": [
+            "unknown"
+          ],
+          "analytics.map.qq.com": [
             "unknown"
           ],
           "analytics.mobile.yandex.net": [
@@ -38589,6 +38656,21 @@
           "asmlink.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "asofme.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "asofme.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "asofone.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "asofone.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "asofone.xyz": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "aspect-upush.umeng.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -39303,6 +39385,9 @@
           "bdispatch.net": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "bdlog.tanx.com": [
+            "unknown"
+          ],
           "bdmozon.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -39786,9 +39871,6 @@
           "biyehome.net": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
-          "biz.weibo.com": [
-            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-          ],
           "bj-td-menta-01-callback.advlion.com": [
             "unknown"
           ],
@@ -39993,6 +40075,9 @@
           "bootpreload.uve.weibo.com": [
             "unknown"
           ],
+          "bootrealtime.uve.weibo.com": [
+            "unknown"
+          ],
           "bosc.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -40039,6 +40124,9 @@
             "unknown"
           ],
           "brandadsstatic.vivo.com.cn": [
+            "unknown"
+          ],
+          "brandvideo.biz.weibo.com": [
             "unknown"
           ],
           "brawlstars.cn": [
@@ -40851,6 +40939,9 @@
           "cd120.info": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "cddyjy.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "cdkeynogap.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -41442,6 +41533,9 @@
           "cgigc.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "cgsan.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "cgws.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -41579,6 +41673,9 @@
           ],
           "chei.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "cheka.biz.weibo.com": [
+            "unknown"
           ],
           "chelaile.net.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -44505,6 +44602,9 @@
           "doubao.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "doubao.link": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "doubaoapps.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -45486,6 +45586,9 @@
           "event.mwm-bs.com": [
             "unknown"
           ],
+          "event.ssp.taxssp.com": [
+            "unknown"
+          ],
           "event.togothermany.com": [
             "unknown"
           ],
@@ -45593,6 +45696,9 @@
           ],
           "ewww.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "ex.m.jd.com": [
+            "unknown"
           ],
           "example": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs"
@@ -46793,9 +46899,6 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "gem-log.sloegem.com": [
-            "unknown"
-          ],
-          "gemini.yahoo.com": [
             "unknown"
           ],
           "geo.yahoo.com": [
@@ -49467,6 +49570,9 @@
           "im-cc.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "im-x.jd.com": [
+            "unknown"
+          ],
           "im2maker.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -51102,6 +51208,9 @@
           "kada.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "kadmimage.biz.weibo.com": [
+            "unknown"
+          ],
           "kafan.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -51212,6 +51321,9 @@
           ],
           "kde.qq.com": [
             "unknown"
+          ],
+          "kdgalaxy.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "kdocs.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -53986,6 +54098,9 @@
           "mini-prog-drm.vodplayvideo.net": [
             "unknown"
           ],
+          "minimax.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "minimaxi.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -54233,6 +54348,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "modelers.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "modelscope.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "modernjs.cn": [
@@ -56445,6 +56563,12 @@
           "practicalmoneyskills.com.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "preload-click.uve.weibo.com": [
+            "unknown"
+          ],
+          "preload-impression.uve.weibo.com": [
+            "unknown"
+          ],
           "prestodb-china.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -56806,6 +56930,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "qianwenai.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "qianwenaiapi.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "qianxin.com": [
@@ -57987,10 +58114,19 @@
           "sdk.out.usbla.net": [
             "unknown"
           ],
+          "sdkaction.biz.weibo.com": [
+            "unknown"
+          ],
           "sdkapp.uve.weibo.com": [
             "unknown"
           ],
           "sdkauth.hpplay.cn": [
+            "unknown"
+          ],
+          "sdkclick.biz.weibo.com": [
+            "unknown"
+          ],
+          "sdkclick.uve.weibo.com": [
             "unknown"
           ],
           "sdkconf.avlyun.com": [
@@ -58006,6 +58142,9 @@
             "unknown"
           ],
           "sdkconfig.video.qq.com": [
+            "unknown"
+          ],
+          "sdkmonitor.biz.weibo.com": [
             "unknown"
           ],
           "sdkoptedge.chinanetcenter.com": [
@@ -58262,6 +58401,9 @@
           ],
           "sgyouxi.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "sh.jd.com": [
+            "unknown"
           ],
           "shanbay.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -58583,6 +58725,9 @@
           ],
           "signalprocessingsociety.org": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-ieee.srs"
+          ],
+          "siliconflow.cn": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "simei8.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -59368,6 +59513,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "success.ctobsnssdk.com": [
+            "unknown"
+          ],
+          "sugar.zhihu.com": [
             "unknown"
           ],
           "sui.com": [
@@ -60243,6 +60391,9 @@
           "tencentcloudcr.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "tencentcloudmaas.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "tencentcloudmarket.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -60295,6 +60446,9 @@
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "tencentidentity.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
+          "tencentmaas.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
           "tencentmiying.com": [
@@ -62985,6 +63139,9 @@
           "vrzwk.top": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "vs.biz.weibo.com": [
+            "unknown"
+          ],
           "vscenevideo.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -63137,6 +63294,12 @@
           ],
           "wawo.wiki": [
             "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-direct@selfhost.json"
+          ],
+          "wbapp.mobile.sina.cn": [
+            "unknown"
+          ],
+          "wbapp.uve.weibo.com": [
+            "unknown"
           ],
           "wbimg.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
@@ -64926,6 +65089,9 @@
           "yinzhaowang.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "yiqiaigc.com": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "yiqianbao.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -66087,6 +66253,9 @@
           "zjxhedu.com": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
+          "zjxingyun.xin": [
+            "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+          ],
           "zjytxd.cn": [
             "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
           ],
@@ -66418,9 +66587,6 @@
           "(^|\\.).*register\\.appsflyersdk\\.com$": [
             "unknown"
           ],
-          "(^|\\.)admob\\-app\\-id\\-.*\\.firebaseio\\.com$": [
-            "unknown"
-          ],
           "(^|\\.)ali\\-bj\\-pcdn\\-.*\\.biliapi\\.net$": [
             "unknown"
           ],
@@ -66641,6 +66807,9 @@
             "unknown"
           ],
           "(^|\\.)tnc\\-va.*\\.capcutapi\\.com$": [
+            "unknown"
+          ],
+          "(^|\\.)tra\\-.*\\.free\\-reels\\.com$": [
             "unknown"
           ],
           "(^|\\.)trace\\-.*\\.free\\-reels\\.com$": [
@@ -70707,9 +70876,6 @@
           "ads.finance.yahoo.com": [
             "unknown"
           ],
-          "ads.google.cn": [
-            "unknown"
-          ],
           "ads.huan.tv": [
             "unknown"
           ],
@@ -70797,9 +70963,6 @@
           "adsebs.ximalaya.com": [
             "unknown"
           ],
-          "adsense.google.cn": [
-            "unknown"
-          ],
           "adserver.snapads.com": [
             "unknown"
           ],
@@ -70867,6 +71030,9 @@
             "unknown"
           ],
           "adstore-index-1252524079.file.myqcloud.com": [
+            "unknown"
+          ],
+          "adstrategy.biz.weibo.com": [
             "unknown"
           ],
           "adstudio-assets.scdn.co": [
@@ -71550,6 +71716,24 @@
           "alloyteam.com": [
             "unknown"
           ],
+          "allsaints.group": [
+            "unknown"
+          ],
+          "allsaints.site": [
+            "unknown"
+          ],
+          "allsaints.tv": [
+            "unknown"
+          ],
+          "allsaintsapp.cn": [
+            "unknown"
+          ],
+          "allsaintsm.com": [
+            "unknown"
+          ],
+          "allsaintsmusic.com": [
+            "unknown"
+          ],
           "alltbcsp2p.baidu.com": [
             "unknown"
           ],
@@ -71830,6 +72014,9 @@
             "unknown"
           ],
           "analytics.liveact-vault.com": [
+            "unknown"
+          ],
+          "analytics.map.qq.com": [
             "unknown"
           ],
           "analytics.metrix.ir": [
@@ -72639,6 +72826,21 @@
           "asmlink.cn": [
             "unknown"
           ],
+          "asofme.cn": [
+            "unknown"
+          ],
+          "asofme.com": [
+            "unknown"
+          ],
+          "asofone.cn": [
+            "unknown"
+          ],
+          "asofone.com": [
+            "unknown"
+          ],
+          "asofone.xyz": [
+            "unknown"
+          ],
           "aspect-upush.umeng.com": [
             "unknown"
           ],
@@ -73362,6 +73564,9 @@
           "bdispatch.net": [
             "unknown"
           ],
+          "bdlog.tanx.com": [
+            "unknown"
+          ],
           "bdmozon.com": [
             "unknown"
           ],
@@ -73854,9 +74059,6 @@
           "biyehome.net": [
             "unknown"
           ],
-          "biz.weibo.com": [
-            "unknown"
-          ],
           "bj-td-menta-01-callback.advlion.com": [
             "unknown"
           ],
@@ -74061,6 +74263,9 @@
           "bootpreload.uve.weibo.com": [
             "unknown"
           ],
+          "bootrealtime.uve.weibo.com": [
+            "unknown"
+          ],
           "bosc.cn": [
             "unknown"
           ],
@@ -74107,6 +74312,9 @@
             "unknown"
           ],
           "brandadsstatic.vivo.com.cn": [
+            "unknown"
+          ],
+          "brandvideo.biz.weibo.com": [
             "unknown"
           ],
           "braveglobal.tv": [
@@ -74931,6 +75139,9 @@
           "cd120.info": [
             "unknown"
           ],
+          "cddyjy.com": [
+            "unknown"
+          ],
           "cdkeynogap.com": [
             "unknown"
           ],
@@ -75531,6 +75742,9 @@
           "cgigc.com.cn": [
             "unknown"
           ],
+          "cgsan.com": [
+            "unknown"
+          ],
           "cgws.com": [
             "unknown"
           ],
@@ -75667,6 +75881,9 @@
             "unknown"
           ],
           "chei.com.cn": [
+            "unknown"
+          ],
+          "cheka.biz.weibo.com": [
             "unknown"
           ],
           "chelaile.net.cn": [
@@ -78645,6 +78862,9 @@
           "doubao.com": [
             "unknown"
           ],
+          "doubao.link": [
+            "unknown"
+          ],
           "doubaoapps.com": [
             "unknown"
           ],
@@ -79635,6 +79855,9 @@
           "event.mwm-bs.com": [
             "unknown"
           ],
+          "event.ssp.taxssp.com": [
+            "unknown"
+          ],
           "event.togothermany.com": [
             "unknown"
           ],
@@ -79783,6 +80006,9 @@
             "unknown"
           ],
           "ewww.com.cn": [
+            "unknown"
+          ],
+          "ex.m.jd.com": [
             "unknown"
           ],
           "example": [
@@ -80989,9 +81215,6 @@
             "unknown"
           ],
           "gem-log.sloegem.com": [
-            "unknown"
-          ],
-          "gemini.yahoo.com": [
             "unknown"
           ],
           "geo.go2s.co": [
@@ -83676,6 +83899,9 @@
           "im-cc.com": [
             "unknown"
           ],
+          "im-x.jd.com": [
+            "unknown"
+          ],
           "im2maker.com": [
             "unknown"
           ],
@@ -85356,6 +85582,9 @@
           "kada.com": [
             "unknown"
           ],
+          "kadmimage.biz.weibo.com": [
+            "unknown"
+          ],
           "kafan.cn": [
             "unknown"
           ],
@@ -85465,6 +85694,9 @@
             "unknown"
           ],
           "kde.qq.com": [
+            "unknown"
+          ],
+          "kdgalaxy.com": [
             "unknown"
           ],
           "kdocs.cn": [
@@ -88347,6 +88579,9 @@
           "mini-prog-drm.vodplayvideo.net": [
             "unknown"
           ],
+          "minimax.cn": [
+            "unknown"
+          ],
           "minimaxi.com": [
             "unknown"
           ],
@@ -88606,6 +88841,9 @@
             "unknown"
           ],
           "modelers.cn": [
+            "unknown"
+          ],
+          "modelscope.cn": [
             "unknown"
           ],
           "modernjs.cn": [
@@ -90834,6 +91072,12 @@
           "prebid-server-canary.ifunny.co": [
             "unknown"
           ],
+          "preload-click.uve.weibo.com": [
+            "unknown"
+          ],
+          "preload-impression.uve.weibo.com": [
+            "unknown"
+          ],
           "prestodb-china.com": [
             "unknown"
           ],
@@ -91204,6 +91448,9 @@
             "unknown"
           ],
           "qianwenai.com": [
+            "unknown"
+          ],
+          "qianwenaiapi.com": [
             "unknown"
           ],
           "qianxin.com": [
@@ -92418,10 +92665,19 @@
           "sdk.out.usbla.net": [
             "unknown"
           ],
+          "sdkaction.biz.weibo.com": [
+            "unknown"
+          ],
           "sdkapp.uve.weibo.com": [
             "unknown"
           ],
           "sdkauth.hpplay.cn": [
+            "unknown"
+          ],
+          "sdkclick.biz.weibo.com": [
+            "unknown"
+          ],
+          "sdkclick.uve.weibo.com": [
             "unknown"
           ],
           "sdkconf.avlyun.com": [
@@ -92437,6 +92693,9 @@
             "unknown"
           ],
           "sdkconfig.video.qq.com": [
+            "unknown"
+          ],
+          "sdkmonitor.biz.weibo.com": [
             "unknown"
           ],
           "sdkoptedge.chinanetcenter.com": [
@@ -92707,6 +92966,9 @@
             "unknown"
           ],
           "sgyouxi.com": [
+            "unknown"
+          ],
+          "sh.jd.com": [
             "unknown"
           ],
           "shanbay.com": [
@@ -93022,6 +93284,9 @@
             "unknown"
           ],
           "signalprocessingsociety.org": [
+            "unknown"
+          ],
+          "siliconflow.cn": [
             "unknown"
           ],
           "simei8.com": [
@@ -93820,6 +94085,9 @@
             "unknown"
           ],
           "success.ctobsnssdk.com": [
+            "unknown"
+          ],
+          "sugar.zhihu.com": [
             "unknown"
           ],
           "sui.com": [
@@ -94713,6 +94981,9 @@
           "tencentcloudcr.com": [
             "unknown"
           ],
+          "tencentcloudmaas.com": [
+            "unknown"
+          ],
           "tencentcloudmarket.com": [
             "unknown"
           ],
@@ -94765,6 +95036,9 @@
             "unknown"
           ],
           "tencentidentity.com": [
+            "unknown"
+          ],
+          "tencentmaas.com": [
             "unknown"
           ],
           "tencentmiying.com": [
@@ -97506,6 +97780,9 @@
           "vrzwk.top": [
             "unknown"
           ],
+          "vs.biz.weibo.com": [
+            "unknown"
+          ],
           "vscenevideo.com": [
             "unknown"
           ],
@@ -97657,6 +97934,12 @@
             "unknown"
           ],
           "wawo.wiki": [
+            "unknown"
+          ],
+          "wbapp.mobile.sina.cn": [
+            "unknown"
+          ],
+          "wbapp.uve.weibo.com": [
             "unknown"
           ],
           "wbimg.cn": [
@@ -99453,6 +99736,9 @@
           "yinzhaowang.com": [
             "unknown"
           ],
+          "yiqiaigc.com": [
+            "unknown"
+          ],
           "yiqianbao.com": [
             "unknown"
           ],
@@ -100614,6 +100900,9 @@
           "zjxhedu.com": [
             "unknown"
           ],
+          "zjxingyun.xin": [
+            "unknown"
+          ],
           "zjytxd.cn": [
             "unknown"
           ],
@@ -100963,9 +101252,6 @@
           "(^|\\.).*register\\.appsflyersdk\\.com$": [
             "unknown"
           ],
-          "(^|\\.)admob\\-app\\-id\\-.*\\.firebaseio\\.com$": [
-            "unknown"
-          ],
           "(^|\\.)ali\\-bj\\-pcdn\\-.*\\.biliapi\\.net$": [
             "unknown"
           ],
@@ -101186,6 +101472,9 @@
             "unknown"
           ],
           "(^|\\.)tnc\\-va.*\\.capcutapi\\.com$": [
+            "unknown"
+          ],
+          "(^|\\.)tra\\-.*\\.free\\-reels\\.com$": [
             "unknown"
           ],
           "(^|\\.)trace\\-.*\\.free\\-reels\\.com$": [
@@ -101413,10 +101702,10 @@
   "published_inventory": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "entries": 2087,
+      "entries": 2104,
       "entries_by_field": {
         "domain_regex": 130,
-        "domain_suffix": 1957
+        "domain_suffix": 1974
       }
     },
     {

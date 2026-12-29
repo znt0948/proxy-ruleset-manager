@@ -2299,24 +2299,6 @@
     },
     {
       "field": "domain_suffix",
-      "value": "ads.google.cn",
-      "kept_in": "adguard-blocker@mobile.json",
-      "carved_from": "geosite-category-direct@light.json",
-      "covering": {
-        "domain_suffix": "google.cn"
-      }
-    },
-    {
-      "field": "domain_suffix",
-      "value": "adsense.google.cn",
-      "kept_in": "adguard-blocker@mobile.json",
-      "carved_from": "geosite-category-direct@light.json",
-      "covering": {
-        "domain_suffix": "google.cn"
-      }
-    },
-    {
-      "field": "domain_suffix",
       "value": "adsfs-sdkconfig.heytapimage.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -3010,6 +2992,24 @@
     },
     {
       "field": "domain_suffix",
+      "value": "ex.m.jd.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jd.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "im-x.jd.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jd.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "img-x.jd.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -3056,6 +3056,15 @@
     {
       "field": "domain_suffix",
       "value": "orbit.jd.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jd.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "sh.jd.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
@@ -4324,6 +4333,15 @@
     },
     {
       "field": "domain_suffix",
+      "value": "analytics.map.qq.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "qq.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "android.bugly.qq.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -5278,6 +5296,15 @@
     },
     {
       "field": "domain_suffix",
+      "value": "wbapp.mobile.sina.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "sina.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "ad4.sina.com.cn",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -5436,6 +5463,15 @@
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
         "domain_suffix": "tantanapp.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "bdlog.tanx.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "tanx.com"
       }
     },
     {
@@ -6403,7 +6439,7 @@
     },
     {
       "field": "domain_suffix",
-      "value": "biz.weibo.com",
+      "value": "adstrategy.biz.weibo.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
@@ -6421,6 +6457,33 @@
     },
     {
       "field": "domain_suffix",
+      "value": "bootrealtime.uve.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "brandvideo.biz.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "cheka.biz.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "datacollection.uve.weibo.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -6430,7 +6493,88 @@
     },
     {
       "field": "domain_suffix",
+      "value": "kadmimage.biz.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "preload-click.uve.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "preload-impression.uve.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "sdkaction.biz.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "sdkapp.uve.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "sdkclick.biz.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "sdkclick.uve.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "sdkmonitor.biz.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "vs.biz.weibo.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "weibo.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "wbapp.uve.weibo.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
@@ -7025,6 +7169,15 @@
     {
       "field": "domain_suffix",
       "value": "crash2.zhihu.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "zhihu.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "sugar.zhihu.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
@@ -8021,7 +8174,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 1950
+      "carved_entries": 1967
     },
     {
       "pattern": {
@@ -8061,7 +8214,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "geosite-category-direct@light.json",
-      "carved_entries": 8847
+      "carved_entries": 8870
     },
     {
       "pattern": {
@@ -8122,16 +8275,6 @@
     {
       "pattern": {
         "domain_regex": "(^|\\.).*register\\.appsflyersdk\\.com$"
-      },
-      "kept_in": "adguard-blocker@mobile.json",
-      "excluded_from": "geosite-category-direct@light.json",
-      "overlapping_pattern": {
-        "domain_regex": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
-      }
-    },
-    {
-      "pattern": {
-        "domain_regex": "(^|\\.)admob\\-app\\-id\\-.*\\.firebaseio\\.com$"
       },
       "kept_in": "adguard-blocker@mobile.json",
       "excluded_from": "geosite-category-direct@light.json",
@@ -8752,6 +8895,16 @@
     {
       "pattern": {
         "domain_regex": "(^|\\.)tnc\\-va.*\\.capcutapi\\.com$"
+      },
+      "kept_in": "adguard-blocker@mobile.json",
+      "excluded_from": "geosite-category-direct@light.json",
+      "overlapping_pattern": {
+        "domain_regex": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+      }
+    },
+    {
+      "pattern": {
+        "domain_regex": "(^|\\.)tra\\-.*\\.free\\-reels\\.com$"
       },
       "kept_in": "adguard-blocker@mobile.json",
       "excluded_from": "geosite-category-direct@light.json",
@@ -9835,16 +9988,6 @@
     },
     {
       "pattern": {
-        "domain_regex": "(^|\\.)admob\\-app\\-id\\-.*\\.firebaseio\\.com$"
-      },
-      "kept_in": "adguard-blocker@mobile.json",
-      "excluded_from": "geosite-filter-downloadKeywords@!cn.json",
-      "overlapping_pattern": {
-        "domain_keyword": "1fichier"
-      }
-    },
-    {
-      "pattern": {
         "domain_regex": "(^|\\.)ali\\-bj\\-pcdn\\-.*\\.biliapi\\.net$"
       },
       "kept_in": "adguard-blocker@mobile.json",
@@ -10576,6 +10719,16 @@
     {
       "pattern": {
         "domain_regex": "(^|\\.)tnc\\-va.*\\.capcutapi\\.com$"
+      },
+      "kept_in": "adguard-blocker@mobile.json",
+      "excluded_from": "geosite-filter-downloadKeywords@!cn.json",
+      "overlapping_pattern": {
+        "domain_keyword": "1fichier"
+      }
+    },
+    {
+      "pattern": {
+        "domain_regex": "(^|\\.)tra\\-.*\\.free\\-reels\\.com$"
       },
       "kept_in": "adguard-blocker@mobile.json",
       "excluded_from": "geosite-filter-downloadKeywords@!cn.json",
@@ -11369,7 +11522,7 @@
     },
     "geosite-category-direct@light.json": {
       "removed": 43,
-      "carved": 1944
+      "carved": 1961
     },
     "geosite-category-download@!cn.json": {
       "removed": 3,
@@ -11377,7 +11530,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 11037
+      "carved": 11077
     }
   },
   "remaining": [],
@@ -17332,6 +17485,42 @@
       "reason": "correction"
     },
     {
+      "name": "archive-allsaints.group",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-allsaints.site",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-allsaints.tv",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-allsaintsapp.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-allsaintsm.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-allsaintsmusic.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-allwinnertech.com",
       "before": "download",
       "after": null,
@@ -19193,6 +19382,36 @@
     },
     {
       "name": "archive-asmlink.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-asofme.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-asofme.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-asofone.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-asofone.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-asofone.xyz",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -23506,6 +23725,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-cddyjy.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-cdkeynogap.com",
       "before": "download",
       "after": null,
@@ -24653,6 +24878,12 @@
     },
     {
       "name": "archive-cgigc.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-cgsan.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -30634,6 +30865,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-doubao.link",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-doubaoapps.com",
       "before": "download",
       "after": null,
@@ -32471,6 +32708,12 @@
     },
     {
       "name": "archive-event.mwm-bs.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-event.ssp.taxssp.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -35093,12 +35336,6 @@
     },
     {
       "name": "archive-gem-log.sloegem.com",
-      "before": "download",
-      "after": null,
-      "reason": "correction"
-    },
-    {
-      "name": "archive-gemini.yahoo.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -43594,6 +43831,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-kdgalaxy.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-kdocs.cn",
       "before": "download",
       "after": null,
@@ -48868,6 +49111,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-minimax.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-minimaxi.com",
       "before": "download",
       "after": null,
@@ -49313,6 +49562,12 @@
     },
     {
       "name": "archive-modelers.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-modelscope.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -54076,6 +54331,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-qianwenaiapi.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-qianxin.com",
       "before": "download",
       "after": null,
@@ -57436,6 +57697,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-siliconflow.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-simei8.com",
       "before": "download",
       "after": null,
@@ -60544,6 +60811,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-tencentcloudmaas.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-tencentcloudmarket.com",
       "before": "download",
       "after": null,
@@ -60647,6 +60920,12 @@
     },
     {
       "name": "archive-tencentidentity.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-tencentmaas.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -69274,6 +69553,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-yiqiaigc.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-yiqianbao.com",
       "before": "download",
       "after": null,
@@ -71525,6 +71810,12 @@
     },
     {
       "name": "archive-zjxhedu.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-zjxingyun.xin",
       "before": "download",
       "after": null,
       "reason": "correction"
