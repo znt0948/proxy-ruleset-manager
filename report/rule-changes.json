@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T20:20:03Z",
-  "base_commit": "c2e915cfb1b0b2776bbf956950446ad6e0f174cc",
-  "summary": "adguard-blocker@mobile +22/-5, direct@light +47/-8, filter-downloadKeywords@!cn +45/-5",
+  "generated_at": "2026-12-30T23:33:46Z",
+  "base_commit": "ebfa96c9bde6c40ba8c33727d24491c0941431da",
+  "summary": "adguard-blocker@mobile +16/-2, direct@light +24/-0, filter-downloadKeywords@!cn +20/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
       "status": "changed",
-      "added_count": 22,
-      "removed_count": 5,
+      "added_count": 16,
+      "removed_count": 2,
       "fields": {
         "domain": {
           "added": [],
@@ -21,127 +21,98 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "adstrategy.biz.weibo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "analytics.map.qq.com",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "bdlog.tanx.com",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "bootrealtime.uve.weibo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "brandvideo.biz.weibo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "cheka.biz.weibo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "event.ssp.taxssp.com",
+              "value": "ali-stats.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
               ]
             },
             {
-              "value": "ex.m.jd.com",
+              "value": "bjuser.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "im-x.jd.com",
+              "value": "ce3e75d5-ipv6.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "kadmimage.biz.weibo.com",
+              "value": "ce3e75d5.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "preload-click.uve.weibo.com",
+              "value": "config.jpush.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
+                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+              ]
+            },
+            {
+              "value": "gd-stats.jpush.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            },
+            {
+              "value": "im64.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "preload-impression.uve.weibo.com",
+              "value": "report-stats.ad.jiguang.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
+              ]
+            },
+            {
+              "value": "s.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "sdkaction.biz.weibo.com",
+              "value": "sis-ipv6.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "sdkclick.biz.weibo.com",
+              "value": "ssp-sdk-api.jiguang.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "sdkclick.uve.weibo.com",
+              "value": "ssp-sdk-status.jiguang.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "sdkmonitor.biz.weibo.com",
+              "value": "stats-ipv6.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "sh.jd.com",
+              "value": "stats.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "sugar.zhihu.com",
+              "value": "tsis.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "vs.biz.weibo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "wbapp.mobile.sina.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "wbapp.uve.weibo.com",
+              "value": "user.jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
@@ -149,32 +120,20 @@
           ],
           "removed": [
             {
-              "value": "ads.google.cn",
+              "value": "jiguang.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             },
             {
-              "value": "adsense.google.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "biz.weibo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "gemini.yahoo.com",
+              "value": "jpush.cn",
               "sources": [
                 "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
               ]
             }
           ],
-          "added_count": 21,
-          "removed_count": 4,
+          "added_count": 16,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -187,24 +146,10 @@
           "removed_truncated": false
         },
         "domain_regex": {
-          "added": [
-            {
-              "value": "(^|\\.)tra\\-.*\\.free\\-reels\\.com$",
-              "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "(^|\\.)admob\\-app\\-id\\-.*\\.firebaseio\\.com$",
-              "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-              ]
-            }
-          ],
-          "added_count": 1,
-          "removed_count": 1,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -525,25 +470,11 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 47,
-      "removed_count": 8,
+      "added_count": 24,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [
-            {
-              "value": "device-config.pcms.apple.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "tr.btube3.com",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            }
-          ],
-          "removed": [
             {
               "value": "hidden.torrentonline.cc",
               "sources": [
@@ -551,318 +482,156 @@
               ]
             },
             {
-              "value": "torrent.tracker.durukanbal.com",
+              "value": "tr.abir.ga",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "tracker.dhitechnical.com",
+              "value": "tracker.2550505.my",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.iperson.xyz",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "added_count": 2,
-          "removed_count": 3,
+          "removed": [],
+          "added_count": 4,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
           "added": [
             {
-              "value": "adstrategy.biz.weibo.com",
+              "value": "aipage.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "ali-stats.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "allsaints.group",
+              "value": "baiduyijian.com",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             },
             {
-              "value": "allsaints.site",
+              "value": "bcehost.com",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             },
             {
-              "value": "allsaints.tv",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "allsaintsapp.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "allsaintsm.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "allsaintsmusic.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "analytics.map.qq.com",
+              "value": "bjuser.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "asofme.cn",
+              "value": "ce3e75d5-ipv6.jpush.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "ce3e75d5.jpush.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "config.jpush.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cysuo.com",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             },
             {
-              "value": "asofme.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "asofone.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "asofone.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "asofone.xyz",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "bdlog.tanx.com",
+              "value": "gd-stats.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "bootrealtime.uve.weibo.com",
+              "value": "im64.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "brandvideo.biz.weibo.com",
+              "value": "report-stats.ad.jiguang.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "cddyjy.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "cgsan.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "cheka.biz.weibo.com",
+              "value": "s.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "doubao.link",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "event.ssp.taxssp.com",
+              "value": "sis-ipv6.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "ex.m.jd.com",
+              "value": "ssp-sdk-api.jiguang.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "im-x.jd.com",
+              "value": "ssp-sdk-status.jiguang.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "kadmimage.biz.weibo.com",
+              "value": "stats-ipv6.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "kdgalaxy.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "minimax.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "modelscope.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "preload-click.uve.weibo.com",
+              "value": "stats.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "preload-impression.uve.weibo.com",
+              "value": "tsis.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "qianwenaiapi.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "sdkaction.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sdkclick.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sdkclick.uve.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sdkmonitor.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sh.jd.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "siliconflow.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "sugar.zhihu.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "tencentcloudmaas.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "tencentmaas.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "vs.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "wbapp.mobile.sina.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "wbapp.uve.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "yiqiaigc.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "zjxingyun.xin",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "ads.google.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "adsense.google.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "biz.weibo.com",
-              "sources": [
-                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "gemini.yahoo.com",
+              "value": "user.jpush.cn",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "added_count": 44,
-          "removed_count": 4,
+          "removed": [],
+          "added_count": 20,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -875,24 +644,10 @@
           "removed_truncated": false
         },
         "domain_regex": {
-          "added": [
-            {
-              "value": "(^|\\.)tra\\-.*\\.free\\-reels\\.com$",
-              "sources": [
-                "unknown"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "(^|\\.)admob\\-app\\-id\\-.*\\.firebaseio\\.com$",
-              "sources": [
-                "unknown"
-              ]
-            }
-          ],
-          "added_count": 1,
-          "removed_count": 1,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -973,8 +728,8 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 45,
-      "removed_count": 5,
+      "added_count": 20,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -987,298 +742,129 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "adstrategy.biz.weibo.com",
+              "value": "aipage.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "allsaints.group",
+              "value": "ali-stats.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "allsaints.site",
+              "value": "baiduyijian.com",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "allsaints.tv",
+              "value": "bcehost.com",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "allsaintsapp.cn",
+              "value": "bjuser.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "allsaintsm.com",
+              "value": "ce3e75d5-ipv6.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "allsaintsmusic.com",
+              "value": "ce3e75d5.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "analytics.map.qq.com",
+              "value": "config.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "asofme.cn",
+              "value": "cysuo.com",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "asofme.com",
+              "value": "gd-stats.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "asofone.cn",
+              "value": "im64.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "asofone.com",
+              "value": "report-stats.ad.jiguang.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "asofone.xyz",
+              "value": "s.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "bdlog.tanx.com",
+              "value": "sis-ipv6.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "bootrealtime.uve.weibo.com",
+              "value": "ssp-sdk-api.jiguang.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "brandvideo.biz.weibo.com",
+              "value": "ssp-sdk-status.jiguang.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "cddyjy.com",
+              "value": "stats-ipv6.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "cgsan.com",
+              "value": "stats.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "cheka.biz.weibo.com",
+              "value": "tsis.jpush.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "doubao.link",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "event.ssp.taxssp.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ex.m.jd.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "im-x.jd.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "kadmimage.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "kdgalaxy.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "minimax.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "modelscope.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "preload-click.uve.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "preload-impression.uve.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "qianwenaiapi.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sdkaction.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sdkclick.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sdkclick.uve.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sdkmonitor.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sh.jd.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "siliconflow.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sugar.zhihu.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "tencentcloudmaas.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "tencentmaas.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "vs.biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "wbapp.mobile.sina.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "wbapp.uve.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "yiqiaigc.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "zjxingyun.xin",
+              "value": "user.jpush.cn",
               "sources": [
                 "unknown"
               ]
             }
           ],
-          "removed": [
-            {
-              "value": "ads.google.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "adsense.google.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "biz.weibo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "gemini.yahoo.com",
-              "sources": [
-                "unknown"
-              ]
-            }
-          ],
-          "added_count": 44,
-          "removed_count": 4,
+          "removed": [],
+          "added_count": 20,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -1291,24 +877,10 @@
           "removed_truncated": false
         },
         "domain_regex": {
-          "added": [
-            {
-              "value": "(^|\\.)tra\\-.*\\.free\\-reels\\.com$",
-              "sources": [
-                "unknown"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "(^|\\.)admob\\-app\\-id\\-.*\\.firebaseio\\.com$",
-              "sources": [
-                "unknown"
-              ]
-            }
-          ],
-          "added_count": 1,
-          "removed_count": 1,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },

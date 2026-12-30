@@ -86,18 +86,6 @@
     },
     {
       "field": "domain_suffix",
-      "value": "jiguang.cn",
-      "kept_in": "adguard-blocker@mobile.json",
-      "removed_from": "geosite-category-direct@light.json"
-    },
-    {
-      "field": "domain_suffix",
-      "value": "jpush.cn",
-      "kept_in": "adguard-blocker@mobile.json",
-      "removed_from": "geosite-category-direct@light.json"
-    },
-    {
-      "field": "domain_suffix",
       "value": "jpush.io",
       "kept_in": "adguard-blocker@mobile.json",
       "removed_from": "geosite-category-direct@light.json"
@@ -3105,6 +3093,150 @@
       "carved_from": "geosite-category-direct@light.json",
       "covering": {
         "domain_suffix": "jd.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "report-stats.ad.jiguang.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jiguang.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "ssp-sdk-api.jiguang.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jiguang.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "ssp-sdk-status.jiguang.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jiguang.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "ali-stats.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "bjuser.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "ce3e75d5-ipv6.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "ce3e75d5.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "config.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "gd-stats.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "im64.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "s.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "sis-ipv6.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "stats-ipv6.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "stats.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "tsis.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
+      }
+    },
+    {
+      "field": "domain_suffix",
+      "value": "user.jpush.cn",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "jpush.cn"
       }
     },
     {
@@ -8174,7 +8306,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 1967
+      "carved_entries": 1981
     },
     {
       "pattern": {
@@ -8198,7 +8330,7 @@
       },
       "carved_from": "geosite-category-direct@light.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 72
+      "carved_entries": 70
     },
     {
       "pattern": {
@@ -8214,7 +8346,7 @@
       },
       "carved_from": "geosite-filter-downloadKeywords@!cn.json",
       "entries_of": "geosite-category-direct@light.json",
-      "carved_entries": 8870
+      "carved_entries": 8876
     },
     {
       "pattern": {
@@ -11521,8 +11653,8 @@
       "carved": 43
     },
     "geosite-category-direct@light.json": {
-      "removed": 43,
-      "carved": 1961
+      "removed": 41,
+      "carved": 1975
     },
     "geosite-category-download@!cn.json": {
       "removed": 3,
@@ -11530,7 +11662,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 11077
+      "carved": 11097
     }
   },
   "remaining": [],
@@ -16681,6 +16813,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-aipage.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-aipage.com",
       "before": "download",
       "after": null,
@@ -20239,6 +20377,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-baiduyijian.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-baiduyuncdn.cn",
       "before": "download",
       "after": null,
@@ -20636,6 +20780,12 @@
     },
     {
       "name": "archive-bcebos.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-bcehost.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -28922,6 +29072,12 @@
     },
     {
       "name": "archive-cyol.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-cysuo.com",
       "before": "download",
       "after": null,
       "reason": "correction"

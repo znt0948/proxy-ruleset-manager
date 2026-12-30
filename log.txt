@@ -1,7 +1,7 @@
-2026-12-29 20:17:21,551 - INFO - adguard-blocker@mobile 跳过 84 条 sing-box DNS 规则不支持的 AdGuard 条目
-2026-12-29 20:17:21,551 - INFO - adguard-blocker@mobile AdGuard DNS 优化: 2420 -> 2104，完全重复 81，后缀覆盖精确规则 0，后缀覆盖后缀规则 88
-2026-12-29 20:17:22,108 - INFO - blocker-httpdns 规则整理完成:
-2026-12-29 20:17:22,108 - INFO - 类型: geosite
+2026-12-30 23:29:40,668 - INFO - adguard-blocker@mobile 跳过 84 条 sing-box DNS 规则不支持的 AdGuard 条目
+2026-12-30 23:29:40,668 - INFO - adguard-blocker@mobile AdGuard DNS 优化: 2431 -> 2118，完全重复 82，后缀覆盖精确规则 0，后缀覆盖后缀规则 84
+2026-12-30 23:29:41,145 - INFO - blocker-httpdns 规则整理完成:
+2026-12-30 23:29:41,145 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 34
 规则分析:
@@ -14,7 +14,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:22,108 - INFO - 类型: geoip
+2026-12-30 23:29:41,145 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 41
 规则分析:
@@ -27,8 +27,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:22,240 - INFO - blocker-trash@mobile 规则整理完成:
-2026-12-29 20:17:22,240 - INFO - 类型: geosite
+2026-12-30 23:29:41,251 - INFO - blocker-trash@mobile 规则整理完成:
+2026-12-30 23:29:41,251 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 30
 规则分析:
@@ -41,8 +41,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:22,241 - INFO - category-continuous 规则整理完成:
-2026-12-29 20:17:22,241 - INFO - 类型: geosite
+2026-12-30 23:29:41,252 - INFO - category-continuous 规则整理完成:
+2026-12-30 23:29:41,252 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 19
 规则分析:
@@ -55,13 +55,13 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:23,612 - INFO - category-direct@light 规则整理完成:
-2026-12-29 20:17:23,612 - INFO - 类型: geosite
+2026-12-30 23:29:42,609 - INFO - category-direct@light 规则整理完成:
+2026-12-30 23:29:42,609 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
-剩余规则总数: 10133
+剩余规则总数: 10143
 规则分析:
-  domain 条目数: 754
-  domain_suffix 条目数: 9369
+  domain 条目数: 758
+  domain_suffix 条目数: 9375
   ip_cidr 条目数: 0
   process_name 条目数: 0
   domain_regex 条目数: 10
@@ -69,7 +69,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:23,612 - INFO - 类型: geoip
+2026-12-30 23:29:42,609 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 8168
 规则分析:
@@ -82,8 +82,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:25,918 - INFO - category-download@!cn 规则整理完成:
-2026-12-29 20:17:25,918 - INFO - 类型: geosite
+2026-12-30 23:29:44,936 - INFO - category-download@!cn 规则整理完成:
+2026-12-30 23:29:44,936 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 305
 规则分析:
@@ -96,7 +96,7 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:25,918 - INFO - 类型: geoip
+2026-12-30 23:29:44,936 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 1
 规则分析:
@@ -109,8 +109,8 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:26,048 - INFO - filter-downloadKeywords@!cn 规则整理完成:
-2026-12-29 20:17:26,048 - INFO - 类型: geosite
+2026-12-30 23:29:45,063 - INFO - filter-downloadKeywords@!cn 规则整理完成:
+2026-12-30 23:29:45,063 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 19
 规则分析:
@@ -123,18 +123,18 @@ domain 被过滤掉的条目数量: 0
   无效规则/值数量: 0
   失败的必需上游数: 0
 --------------------------------------------------
-2026-12-29 20:17:26,048 - INFO - 处理类别：geosite-category-continuous
-2026-12-29 20:17:26,048 - INFO - 跳过处理 geosite-category-continuous，因为没有 @cn 或 @!cn 文件
-2026-12-29 20:17:26,048 - INFO - 处理类别：geoip-category-download
-2026-12-29 20:17:26,048 - INFO - 跳过处理 geoip-category-download，因为没有全体文件
-2026-12-29 20:17:26,048 - INFO - 处理类别：geosite-category-direct
-2026-12-29 20:17:26,048 - INFO - 跳过处理 geosite-category-direct，因为没有全体文件
-2026-12-29 20:17:26,048 - INFO - 处理类别：geosite-category-download
-2026-12-29 20:17:26,048 - INFO - 跳过处理 geosite-category-download，因为没有全体文件
-2026-12-29 20:17:26,048 - INFO - 处理类别：geoip-category-direct
-2026-12-29 20:17:26,048 - INFO - 跳过处理 geoip-category-direct，因为没有全体文件
-2026-12-29 20:17:26,121 - INFO - [classification correction] geosite-category-direct@light.json: domain 删除 20 条，domain_suffix 删除 0 条
-2026-12-29 20:17:26,122 - INFO - [classification correction] geosite-category-download@!cn.json: domain 删除 2 条，domain_suffix 删除 10 条
-2026-12-29 20:17:26,122 - INFO - [classification correction] geosite-filter-downloadKeywords@!cn.json: domain 删除 3 条，domain_suffix 删除 0 条
-2026-12-29 20:18:21,333 - INFO - [classification correction] geosite-category-download@!cn.json: final exact-domain exclusions applied
-2026-12-29 20:20:03,285 - INFO - 规则变更报告已生成: adguard-blocker@mobile +22/-5, direct@light +47/-8, filter-downloadKeywords@!cn +45/-5
+2026-12-30 23:29:45,063 - INFO - 处理类别：geosite-category-continuous
+2026-12-30 23:29:45,063 - INFO - 跳过处理 geosite-category-continuous，因为没有 @cn 或 @!cn 文件
+2026-12-30 23:29:45,063 - INFO - 处理类别：geosite-category-download
+2026-12-30 23:29:45,063 - INFO - 跳过处理 geosite-category-download，因为没有全体文件
+2026-12-30 23:29:45,063 - INFO - 处理类别：geosite-category-direct
+2026-12-30 23:29:45,063 - INFO - 跳过处理 geosite-category-direct，因为没有全体文件
+2026-12-30 23:29:45,063 - INFO - 处理类别：geoip-category-direct
+2026-12-30 23:29:45,063 - INFO - 跳过处理 geoip-category-direct，因为没有全体文件
+2026-12-30 23:29:45,063 - INFO - 处理类别：geoip-category-download
+2026-12-30 23:29:45,063 - INFO - 跳过处理 geoip-category-download，因为没有全体文件
+2026-12-30 23:29:45,126 - INFO - [classification correction] geosite-filter-downloadKeywords@!cn.json: domain 删除 3 条，domain_suffix 删除 0 条
+2026-12-30 23:29:45,128 - INFO - [classification correction] geosite-category-download@!cn.json: domain 删除 2 条，domain_suffix 删除 10 条
+2026-12-30 23:29:45,178 - INFO - [classification correction] geosite-category-direct@light.json: domain 删除 20 条，domain_suffix 删除 0 条
+2026-12-30 23:31:10,551 - INFO - [classification correction] geosite-category-download@!cn.json: final exact-domain exclusions applied
+2026-12-30 23:33:46,479 - INFO - 规则变更报告已生成: adguard-blocker@mobile +16/-2, direct@light +24/-0, filter-downloadKeywords@!cn +20/-0
