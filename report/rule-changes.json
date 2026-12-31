@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T23:33:46Z",
-  "base_commit": "ebfa96c9bde6c40ba8c33727d24491c0941431da",
-  "summary": "adguard-blocker@mobile +16/-2, direct@light +24/-0, filter-downloadKeywords@!cn +20/-0",
+  "generated_at": "2026-12-31T09:07:58Z",
+  "base_commit": "eb7e514b733add373266a1e0512db676d9a3d4ae",
+  "summary": "direct@light +4/-3, download@!cn +1/-0, filter-downloadKeywords@!cn +4/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
-      "status": "changed",
-      "added_count": 16,
-      "removed_count": 2,
+      "status": "unchanged",
+      "added_count": 0,
+      "removed_count": 0,
       "fields": {
         "domain": {
           "added": [],
@@ -19,121 +19,10 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [
-            {
-              "value": "ali-stats.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-              ]
-            },
-            {
-              "value": "bjuser.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "ce3e75d5-ipv6.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "ce3e75d5.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "config.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt",
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "gd-stats.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-              ]
-            },
-            {
-              "value": "im64.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "report-stats.ad.jiguang.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt"
-              ]
-            },
-            {
-              "value": "s.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "sis-ipv6.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "ssp-sdk-api.jiguang.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "ssp-sdk-status.jiguang.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "stats-ipv6.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "stats.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "tsis.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "user.jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            }
-          ],
-          "removed": [
-            {
-              "value": "jiguang.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            },
-            {
-              "value": "jpush.cn",
-              "sources": [
-                "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
-              ]
-            }
-          ],
-          "added_count": 16,
-          "removed_count": 2,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
         },
@@ -470,167 +359,65 @@
     {
       "ruleset": "geosite-category-direct@light",
       "status": "changed",
-      "added_count": 24,
-      "removed_count": 0,
+      "added_count": 4,
+      "removed_count": 3,
       "fields": {
         "domain": {
-          "added": [
+          "added": [],
+          "removed": [
             {
-              "value": "hidden.torrentonline.cc",
+              "value": "announce.augrains.com",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "tr.abir.ga",
+              "value": "tracker.augrains.com",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             },
             {
-              "value": "tracker.2550505.my",
-              "sources": [
-                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
-              ]
-            },
-            {
-              "value": "tracker.iperson.xyz",
+              "value": "tracker.fnix.net",
               "sources": [
                 "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
               ]
             }
           ],
-          "removed": [],
-          "added_count": 4,
-          "removed_count": 0,
+          "added_count": 0,
+          "removed_count": 3,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
           "added": [
             {
-              "value": "aipage.cn",
+              "value": "cass.cn",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             },
             {
-              "value": "ali-stats.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "baiduyijian.com",
+              "value": "effirst.com",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             },
             {
-              "value": "bcehost.com",
+              "value": "ngarihealth.com",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
               ]
             },
             {
-              "value": "bjuser.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ce3e75d5-ipv6.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ce3e75d5.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "config.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "cysuo.com",
+              "value": "oschina.cn",
               "sources": [
                 "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
-              ]
-            },
-            {
-              "value": "gd-stats.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "im64.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "report-stats.ad.jiguang.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "s.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sis-ipv6.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ssp-sdk-api.jiguang.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ssp-sdk-status.jiguang.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "stats-ipv6.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "stats.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "tsis.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "user.jpush.cn",
-              "sources": [
-                "unknown"
               ]
             }
           ],
           "removed": [],
-          "added_count": 20,
+          "added_count": 4,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -671,14 +458,21 @@
     },
     {
       "ruleset": "geosite-category-download@!cn",
-      "status": "unchanged",
-      "added_count": 0,
+      "status": "changed",
+      "added_count": 1,
       "removed_count": 0,
       "fields": {
         "domain": {
-          "added": [],
+          "added": [
+            {
+              "value": "file1.assrt.net",
+              "sources": [
+                "https://raw.githubusercontent.com/znt0948/proxy-ruleset-manager/refs/heads/lite/self-host/geosite-download@selfhost.json"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 1,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -728,7 +522,7 @@
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
       "status": "changed",
-      "added_count": 20,
+      "added_count": 4,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -742,128 +536,32 @@
         "domain_suffix": {
           "added": [
             {
-              "value": "aipage.cn",
+              "value": "cass.cn",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "ali-stats.jpush.cn",
+              "value": "effirst.com",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "baiduyijian.com",
+              "value": "ngarihealth.com",
               "sources": [
                 "unknown"
               ]
             },
             {
-              "value": "bcehost.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "bjuser.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ce3e75d5-ipv6.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ce3e75d5.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "config.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "cysuo.com",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "gd-stats.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "im64.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "report-stats.ad.jiguang.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "s.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "sis-ipv6.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ssp-sdk-api.jiguang.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "ssp-sdk-status.jiguang.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "stats-ipv6.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "stats.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "tsis.jpush.cn",
-              "sources": [
-                "unknown"
-              ]
-            },
-            {
-              "value": "user.jpush.cn",
+              "value": "oschina.cn",
               "sources": [
                 "unknown"
               ]
             }
           ],
           "removed": [],
-          "added_count": 20,
+          "added_count": 4,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
