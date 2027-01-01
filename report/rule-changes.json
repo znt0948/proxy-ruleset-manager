@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T20:07:18Z",
-  "base_commit": "6c5de03659e1a5bfe90eeab2170979e3501f5a22",
-  "summary": "no changes",
+  "generated_at": "2027-01-01T20:18:54Z",
+  "base_commit": "47b5d4021810fe48047acc5277f2007b5fae762e",
+  "summary": "direct@light +149/-2, filter-downloadKeywords@!cn +147/-0",
   "rule_sets": [
     {
       "ruleset": "adguard-blocker@mobile",
@@ -358,22 +358,931 @@
     },
     {
       "ruleset": "geosite-category-direct@light",
-      "status": "unchanged",
-      "added_count": 0,
-      "removed_count": 0,
+      "status": "changed",
+      "added_count": 149,
+      "removed_count": 2,
       "fields": {
         "domain": {
-          "added": [],
-          "removed": [],
-          "added_count": 0,
-          "removed_count": 0,
+          "added": [
+            {
+              "value": "tracker.enitin.xyz",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.swarm.vrma.dev",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "value": "tr.btube3.com",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            },
+            {
+              "value": "tracker.iperson.xyz",
+              "sources": [
+                "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset-compatible/trackerslist.json"
+              ]
+            }
+          ],
+          "added_count": 2,
+          "removed_count": 2,
           "added_truncated": false,
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
+          "added": [
+            {
+              "value": "21wecan.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "263xmail.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "360che.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "3imx.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "5i5j.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "abchina.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "aibank.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "aidaxue.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "aifuwus.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "apusic.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "autoreview.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "bestcem.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "bestcem.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "bigdataxy.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "btg.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "bydauto.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "bydglobal.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "bydoceanauto.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "c-ncap.org.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "caam.org.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "caiwennews.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cargeer.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "catarc.ac.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "catarc.org.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "catarc.tech",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cb.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cbjai.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cbndata.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cbnet.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cbnweek.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "changhong.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "citicaibank.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cnfin.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cnii.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cnledw.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "cpcn.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "crbank.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "crc.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "d1ev.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "didipayment.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "dramx.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "droi.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "droitong.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "dtcj.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "duiba.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "ezijing.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "fangchengbao.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "gaotu.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "gaotu100.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "go2yd.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "gsxcdn.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "gsxtj.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "guanyiyun.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "gwy.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "hrloo.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "hsbank.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "hstong.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "hyhudong.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "ichemsafe.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "idiaoyan.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "iflydocs.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "iflyhealth.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "iflynote.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "iflypix.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "iflyresearch.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "italent.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "jdy.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "jhnews.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "jinhua.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "jsbchina.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "kcimg.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "kdfpy.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "kdzwy.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "kefutoutiao.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "kingdeect.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "kingdeepay.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "konka.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "leyoujia.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "lfppt.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "lmtw.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "lockin.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "manjuu.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "meethome.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "meiling.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "mengya.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "mingluji.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "mipay.net",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "mixiaojin.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "mt.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "nbcb.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "net263.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "nfncb.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "nfnews.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "nfzmy.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "nucc.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "oafimg.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "occpay.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "openatom.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "openeuler.org",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "openloongarch.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "openstorage.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "qiandai.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "qizhidao.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "qmail.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "redocn.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "rmlt.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "rtxapp.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "sae-china.org",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "shuidi.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "spsspro.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "sumg.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "suzhoubank.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "szhome.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "szhomeimg.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "tencentmeeting.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "tencentmeeting.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "tencentsuite.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "tengshiauto.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "touchev.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "trendforce.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "tujiacdn.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "tukuppt.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "udeskcs.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "wenjuan.pub",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "whb.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "wojiacloud.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "wxworklive.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "wykw.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xcar.com.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xcarimg.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xf-yun.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xfb365.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xfinfr.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xfyousheng.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xinfei.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xueshu.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "xunfeihealthcare.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yangcong345.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yangcongxueyuan.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yangwangauto.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yeelight.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yemacaijing.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yidianzixun.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yohipay.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yonsuite.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "yundeeiot.com",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            },
+            {
+              "value": "zhihuiji.cn",
+              "sources": [
+                "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 147,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false
@@ -470,8 +1379,8 @@
     },
     {
       "ruleset": "geosite-filter-downloadKeywords@!cn",
-      "status": "unchanged",
-      "added_count": 0,
+      "status": "changed",
+      "added_count": 147,
       "removed_count": 0,
       "fields": {
         "domain": {
@@ -483,9 +1392,892 @@
           "removed_truncated": false
         },
         "domain_suffix": {
-          "added": [],
+          "added": [
+            {
+              "value": "21wecan.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "263xmail.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "360che.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "3imx.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "5i5j.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "abchina.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "aibank.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "aidaxue.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "aifuwus.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "apusic.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "autoreview.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "bestcem.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "bestcem.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "bigdataxy.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "btg.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "bydauto.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "bydglobal.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "bydoceanauto.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "c-ncap.org.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "caam.org.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "caiwennews.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cargeer.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "catarc.ac.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "catarc.org.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "catarc.tech",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cb.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cbjai.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cbndata.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cbnet.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cbnweek.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "changhong.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "citicaibank.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cnfin.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cnii.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cnledw.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "cpcn.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "crbank.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "crc.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "d1ev.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "didipayment.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "dramx.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "droi.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "droitong.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "dtcj.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "duiba.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "ezijing.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "fangchengbao.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "gaotu.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "gaotu100.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "go2yd.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "gsxcdn.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "gsxtj.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "guanyiyun.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "gwy.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "hrloo.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "hsbank.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "hstong.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "hyhudong.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "ichemsafe.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "idiaoyan.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "iflydocs.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "iflyhealth.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "iflynote.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "iflypix.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "iflyresearch.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "italent.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "jdy.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "jhnews.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "jinhua.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "jsbchina.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "kcimg.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "kdfpy.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "kdzwy.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "kefutoutiao.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "kingdeect.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "kingdeepay.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "konka.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "leyoujia.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "lfppt.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "lmtw.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "lockin.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "manjuu.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "meethome.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "meiling.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mengya.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mingluji.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mipay.net",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mixiaojin.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "mt.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "nbcb.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "net263.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "nfncb.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "nfnews.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "nfzmy.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "nucc.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "oafimg.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "occpay.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "openatom.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "openeuler.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "openloongarch.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "openstorage.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "qiandai.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "qizhidao.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "qmail.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "redocn.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "rmlt.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "rtxapp.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "sae-china.org",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "shuidi.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "spsspro.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "sumg.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "suzhoubank.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "szhome.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "szhomeimg.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tencentmeeting.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tencentmeeting.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tencentsuite.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tengshiauto.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "touchev.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "trendforce.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tujiacdn.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "tukuppt.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "udeskcs.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "wenjuan.pub",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "whb.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "wojiacloud.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "wxworklive.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "wykw.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xcar.com.cn",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xcarimg.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xf-yun.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xfb365.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xfinfr.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xfyousheng.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xinfei.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xueshu.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "xunfeihealthcare.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yangcong345.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yangcongxueyuan.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yangwangauto.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yeelight.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yemacaijing.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yidianzixun.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yohipay.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yonsuite.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "yundeeiot.com",
+              "sources": [
+                "unknown"
+              ]
+            },
+            {
+              "value": "zhihuiji.cn",
+              "sources": [
+                "unknown"
+              ]
+            }
+          ],
           "removed": [],
-          "added_count": 0,
+          "added_count": 147,
           "removed_count": 0,
           "added_truncated": false,
           "removed_truncated": false

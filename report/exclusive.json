@@ -3286,6 +3286,15 @@
     },
     {
       "field": "domain_suffix",
+      "value": "adsmart.konka.com",
+      "kept_in": "adguard-blocker@mobile.json",
+      "carved_from": "geosite-category-direct@light.json",
+      "covering": {
+        "domain_suffix": "konka.com"
+      }
+    },
+    {
+      "field": "domain_suffix",
       "value": "slb-p2p.vcloud.ks-live.com",
       "kept_in": "adguard-blocker@mobile.json",
       "carved_from": "geosite-category-direct@light.json",
@@ -8342,14 +8351,6 @@
     },
     {
       "pattern": {
-        "domain_keyword": "1fichier"
-      },
-      "carved_from": "geosite-filter-downloadKeywords@!cn.json",
-      "entries_of": "geosite-category-direct@light.json",
-      "carved_entries": 8880
-    },
-    {
-      "pattern": {
         "domain_regex": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
       },
       "carved_from": "geosite-category-direct@light.json",
@@ -8358,11 +8359,19 @@
     },
     {
       "pattern": {
+        "domain_keyword": "1fichier"
+      },
+      "carved_from": "geosite-filter-downloadKeywords@!cn.json",
+      "entries_of": "geosite-category-direct@light.json",
+      "carved_entries": 9027
+    },
+    {
+      "pattern": {
         "domain_regex": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
       },
       "carved_from": "geosite-category-direct@light.json",
       "entries_of": "adguard-blocker@mobile.json",
-      "carved_entries": 913
+      "carved_entries": 912
     },
     {
       "pattern": {
@@ -11662,7 +11671,7 @@
     },
     "geosite-filter-downloadKeywords@!cn.json": {
       "removed": 0,
-      "carved": 11101
+      "carved": 11248
     }
   },
   "remaining": [],
@@ -13201,6 +13210,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-21wecan.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-22.172.in-addr.arpa",
       "before": "download",
       "after": null,
@@ -13304,6 +13319,12 @@
     },
     {
       "name": "archive-263.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-263xmail.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -13574,6 +13595,12 @@
     },
     {
       "name": "archive-360buyinternational.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-360che.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -13958,6 +13985,12 @@
     },
     {
       "name": "archive-3ili6.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-3imx.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -14714,6 +14747,12 @@
     },
     {
       "name": "archive-5gzm.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-5i5j.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -15721,6 +15760,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-abchina.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-abdf002.com",
       "before": "download",
       "after": null,
@@ -16381,12 +16426,6 @@
       "reason": "correction"
     },
     {
-      "name": "archive-adsmart.konka.com",
-      "before": "download",
-      "after": null,
-      "reason": "correction"
-    },
-    {
       "name": "archive-adsmartget.datads.cn",
       "before": "download",
       "after": null,
@@ -16735,6 +16774,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-aibank.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-aicdn.com",
       "before": "download",
       "after": null,
@@ -16753,6 +16798,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-aidaxue.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-aidream.website",
       "before": "download",
       "after": null,
@@ -16760,6 +16811,12 @@
     },
     {
       "name": "archive-aiemy.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-aifuwus.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -19405,6 +19462,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-apusic.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-aqueduct-collector-prod.alar.my",
       "before": "download",
       "after": null,
@@ -19676,6 +19739,12 @@
     },
     {
       "name": "archive-autonavi.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-autoreview.com.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -21283,6 +21352,18 @@
       "reason": "correction"
     },
     {
+      "name": "archive-bestcem.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-bestcem.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-bestcrossborder.com",
       "before": "download",
       "after": null,
@@ -21518,6 +21599,12 @@
     },
     {
       "name": "archive-bigdatacq.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-bigdataxy.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -22405,6 +22492,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-btg.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-btghotels.com",
       "before": "download",
       "after": null,
@@ -22574,6 +22667,24 @@
     },
     {
       "name": "archive-byd.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-bydauto.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-bydglobal.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-bydoceanauto.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -23323,6 +23434,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-c-ncap.org.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-c-t.work",
       "before": "download",
       "after": null,
@@ -23348,6 +23465,12 @@
     },
     {
       "name": "archive-c.evidon.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-caam.org.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -23426,6 +23549,12 @@
     },
     {
       "name": "archive-cainiaoyizhan.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-caiwennews.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -23581,6 +23710,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-cargeer.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-carnoc.com",
       "before": "download",
       "after": null,
@@ -23611,6 +23746,30 @@
       "reason": "correction"
     },
     {
+      "name": "archive-catarc.ac.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-catarc.org.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-catarc.tech",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-cb.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-cbern.com.cn",
       "before": "download",
       "after": null,
@@ -23623,6 +23782,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-cbjai.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-cbjq.com",
       "before": "download",
       "after": null,
@@ -23630,6 +23795,24 @@
     },
     {
       "name": "archive-cbn.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-cbndata.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-cbnet.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-cbnweek.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -25111,6 +25294,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-changhong.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-changxie.com",
       "before": "download",
       "after": null,
@@ -26216,6 +26405,12 @@
     },
     {
       "name": "archive-citic-prudential.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-citicaibank.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -27397,6 +27592,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-cnfin.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-cnfol.com",
       "before": "download",
       "after": null,
@@ -27433,6 +27634,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-cnii.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-cnindex.com.cn",
       "before": "download",
       "after": null,
@@ -27464,6 +27671,12 @@
     },
     {
       "name": "archive-cnlaw.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-cnledw.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -28165,6 +28378,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-cpcn.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-cpic.com.cn",
       "before": "download",
       "after": null,
@@ -28328,6 +28547,18 @@
     },
     {
       "name": "archive-cravatar.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-crbank.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-crc.com.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -29150,6 +29381,12 @@
     },
     {
       "name": "archive-d.reddit.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-d1ev.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -30295,6 +30532,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-didipayment.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-didistatic.com",
       "before": "download",
       "after": null,
@@ -31267,6 +31510,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-dramx.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-dratio.com",
       "before": "download",
       "after": null,
@@ -31292,6 +31541,18 @@
     },
     {
       "name": "archive-drivergenius.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-droi.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-droitong.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -31334,6 +31595,12 @@
     },
     {
       "name": "archive-dt.beyla.site",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-dtcj.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -31424,6 +31691,12 @@
     },
     {
       "name": "archive-dui88.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-duiba.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -33223,6 +33496,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-ezijing.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-eziot.com",
       "before": "download",
       "after": null,
@@ -33332,6 +33611,12 @@
     },
     {
       "name": "archive-fang.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-fangchengbao.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -35299,6 +35584,18 @@
       "reason": "correction"
     },
     {
+      "name": "archive-gaotu.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-gaotu100.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-gaoxiaojob.com",
       "before": "download",
       "after": null,
@@ -36037,6 +36334,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-go2yd.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-gobasearcher.com",
       "before": "download",
       "after": null,
@@ -36535,6 +36838,18 @@
       "reason": "correction"
     },
     {
+      "name": "archive-gsxcdn.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-gsxtj.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-gszq.com",
       "before": "download",
       "after": null,
@@ -36656,6 +36971,12 @@
     },
     {
       "name": "archive-guanyierp.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-guanyiyun.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -36824,6 +37145,12 @@
     },
     {
       "name": "archive-gwm.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-gwy.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -38401,6 +38728,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-hrloo.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-hrsec.com.cn",
       "before": "download",
       "after": null,
@@ -38408,6 +38741,12 @@
     },
     {
       "name": "archive-hrsecn.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-hsbank.com.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -38438,6 +38777,12 @@
     },
     {
       "name": "archive-hsqh.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-hstong.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -39361,6 +39706,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-hyhudong.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-hypercachenet.com",
       "before": "download",
       "after": null,
@@ -39757,6 +40108,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-ichemsafe.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-iciba.com",
       "before": "download",
       "after": null,
@@ -39896,6 +40253,12 @@
     },
     {
       "name": "archive-idea123.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-idiaoyan.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -40309,13 +40672,43 @@
       "reason": "correction"
     },
     {
+      "name": "archive-iflydocs.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-iflyhealth.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-iflyink.com",
       "before": "download",
       "after": null,
       "reason": "correction"
     },
     {
+      "name": "archive-iflynote.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-iflypix.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-iflyrec.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-iflyresearch.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -41491,6 +41884,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-italent.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-itc.cn",
       "before": "download",
       "after": null,
@@ -42415,6 +42814,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-jdy.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-jdzj.com",
       "before": "download",
       "after": null,
@@ -42470,6 +42875,12 @@
     },
     {
       "name": "archive-jhgtgb.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-jhnews.com.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -42788,6 +43199,12 @@
     },
     {
       "name": "archive-jingxiaoling.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-jinhua.com.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -43322,6 +43739,12 @@
     },
     {
       "name": "archive-jsbc.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-jsbchina.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -43987,6 +44410,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-kcimg.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-kcttpa.com",
       "before": "download",
       "after": null,
@@ -43994,6 +44423,12 @@
     },
     {
       "name": "archive-kd100.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-kdfpy.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -44012,6 +44447,12 @@
     },
     {
       "name": "archive-kdslife.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-kdzwy.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -44054,6 +44495,12 @@
     },
     {
       "name": "archive-keepcdn.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-kefutoutiao.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -44246,6 +44693,18 @@
     },
     {
       "name": "archive-kingdee.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-kingdeect.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-kingdeepay.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -44468,6 +44927,12 @@
     },
     {
       "name": "archive-kongfz.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-konka.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -46069,6 +46534,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-leyoujia.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-leyuansu.com",
       "before": "download",
       "after": null,
@@ -46088,6 +46559,12 @@
     },
     {
       "name": "archive-lf127.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-lfppt.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -46609,6 +47086,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-lmtw.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-lnlib.net",
       "before": "download",
       "after": null,
@@ -46622,6 +47105,12 @@
     },
     {
       "name": "archive-local-ip.online",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-lockin.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -47995,6 +48484,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-manjuu.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-manmanbuy.com",
       "before": "download",
       "after": null,
@@ -48451,6 +48946,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-meethome.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-megawords.cc",
       "before": "download",
       "after": null,
@@ -48494,6 +48995,12 @@
     },
     {
       "name": "archive-meika360.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-meiling.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -48644,6 +49151,12 @@
     },
     {
       "name": "archive-mengtuoshi.wang",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-mengya.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -49249,6 +49762,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-mingluji.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-mingxuan.store",
       "before": "download",
       "after": null,
@@ -49339,6 +49858,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-mipay.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-mipcdn.com",
       "before": "download",
       "after": null,
@@ -49412,6 +49937,12 @@
     },
     {
       "name": "archive-miwifi.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-mixiaojin.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -50257,6 +50788,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-mt.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-mthreads.com",
       "before": "download",
       "after": null,
@@ -50893,6 +51430,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-nbcb.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-nbd.com.cn",
       "before": "download",
       "after": null,
@@ -51068,6 +51611,12 @@
     },
     {
       "name": "archive-nesc.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-net263.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -51265,7 +51814,25 @@
       "reason": "correction"
     },
     {
+      "name": "archive-nfncb.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-nfnews.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-nfpeople.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-nfzmy.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -51757,6 +52324,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-nucc.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-nuomi.com",
       "before": "download",
       "after": null,
@@ -51865,6 +52438,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-oafimg.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-obriccloud.com",
       "before": "download",
       "after": null,
@@ -51884,6 +52463,12 @@
     },
     {
       "name": "archive-obus-in.dc.heytapmobile.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-occpay.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -52285,7 +52870,19 @@
       "reason": "correction"
     },
     {
+      "name": "archive-openatom.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-openbcs.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-openeuler.org",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -52339,7 +52936,19 @@
       "reason": "correction"
     },
     {
+      "name": "archive-openloongarch.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-openmidas.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-openstorage.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -54457,6 +55066,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-qiandai.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-qiangbus.com",
       "before": "download",
       "after": null,
@@ -54919,6 +55534,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-qizhidao.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-qizuang.com",
       "before": "download",
       "after": null,
@@ -54980,6 +55601,12 @@
     },
     {
       "name": "archive-qmai.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-qmail.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -55639,6 +56266,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-redocn.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-regi.di.atlas.samsung.com",
       "before": "download",
       "after": null,
@@ -55826,6 +56459,12 @@
     },
     {
       "name": "archive-rmbgame.net",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-rmlt.com.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -56101,6 +56740,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-rtxapp.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-ruan8.com",
       "before": "download",
       "after": null,
@@ -56288,6 +56933,12 @@
     },
     {
       "name": "archive-saduck.top",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-sae-china.org",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -57715,6 +58366,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-shuidi.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-shuidichou.com",
       "before": "download",
       "after": null,
@@ -58705,6 +59362,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-spsspro.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-sptcc.com",
       "before": "download",
       "after": null,
@@ -59299,6 +59962,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-sumg.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-sumkoo.cn",
       "before": "download",
       "after": null,
@@ -59503,6 +60172,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-suzhoubank.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-suzuki-china.com",
       "before": "download",
       "after": null,
@@ -59654,6 +60329,18 @@
     },
     {
       "name": "archive-szhk.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-szhome.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-szhomeimg.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -61111,6 +61798,18 @@
       "reason": "correction"
     },
     {
+      "name": "archive-tencentmeeting.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-tencentmeeting.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-tencentmiying.com",
       "before": "download",
       "after": null,
@@ -61136,6 +61835,12 @@
     },
     {
       "name": "archive-tencentstart.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-tencentsuite.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -61196,6 +61901,12 @@
     },
     {
       "name": "archive-tengmed.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-tengshiauto.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -62203,6 +62914,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-touchev.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-touqikan.com",
       "before": "download",
       "after": null,
@@ -62947,6 +63664,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-trendforce.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-tripcdn.cn",
       "before": "download",
       "after": null,
@@ -63224,6 +63947,18 @@
     },
     {
       "name": "archive-tujia.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-tujiacdn.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-tukuppt.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -63734,6 +64469,12 @@
     },
     {
       "name": "archive-udesk.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-udeskcs.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -66649,6 +67390,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-wenjuan.pub",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-wenkeju.com",
       "before": "download",
       "after": null,
@@ -66794,6 +67541,12 @@
     },
     {
       "name": "archive-whatismyip.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-whb.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -67136,6 +67889,12 @@
     },
     {
       "name": "archive-wohst8.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-wojiacloud.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -67681,7 +68440,19 @@
       "reason": "correction"
     },
     {
+      "name": "archive-wxworklive.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-wxzq.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-wykw.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -67784,6 +68555,18 @@
     },
     {
       "name": "archive-xboxlive.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-xcar.com.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-xcarimg.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -67897,13 +68680,37 @@
       "reason": "correction"
     },
     {
+      "name": "archive-xf-yun.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-xfb365.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-xfdown.com",
       "before": "download",
       "after": null,
       "reason": "correction"
     },
     {
+      "name": "archive-xfinfr.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-xflowedge.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-xfyousheng.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -68503,6 +69310,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-xinfei.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-xingjiesj.com",
       "before": "download",
       "after": null,
@@ -69043,6 +69856,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-xueshu.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-xuetangx.com",
       "before": "download",
       "after": null,
@@ -69092,6 +69911,12 @@
     },
     {
       "name": "archive-xunfei.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-xunfeihealthcare.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -69307,6 +70132,18 @@
       "reason": "correction"
     },
     {
+      "name": "archive-yangcong345.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-yangcongxueyuan.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-yangct.cn",
       "before": "download",
       "after": null,
@@ -69326,6 +70163,12 @@
     },
     {
       "name": "archive-yangtse.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-yangwangauto.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -69445,7 +70288,19 @@
       "reason": "correction"
     },
     {
+      "name": "archive-yeelight.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-yeepay.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-yemacaijing.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -69596,6 +70451,12 @@
     },
     {
       "name": "archive-yidianliulan.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-yidianzixun.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -69955,6 +70816,12 @@
       "reason": "correction"
     },
     {
+      "name": "archive-yohipay.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
       "name": "archive-yokagames.com",
       "before": "download",
       "after": null,
@@ -69968,6 +70835,12 @@
     },
     {
       "name": "archive-yoma.cn",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-yonsuite.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -70628,6 +71501,12 @@
     },
     {
       "name": "archive-yundasys.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-yundeeiot.com",
       "before": "download",
       "after": null,
       "reason": "correction"
@@ -71534,6 +72413,12 @@
     },
     {
       "name": "archive-zhihu.com",
+      "before": "download",
+      "after": null,
+      "reason": "correction"
+    },
+    {
+      "name": "archive-zhihuiji.cn",
       "before": "download",
       "after": null,
       "reason": "correction"
